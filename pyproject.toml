@@ -1,0 +1,26 @@
+[build-system]
+requires = [
+    "scikit-build-core>=0.10",
+    "pybind11>=2.11",
+]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "all_retrieval"
+version = "0.1.0"
+description = "Python + C++/CUDA extension with editable install"
+requires-python = ">=3.10"
+dependencies = ["torch"]
+
+[tool.scikit-build]
+cmake.version = ">=3.22"
+cmake.args = ["-G", "Ninja"]
+build-dir = "build/{wheel_tag}"
+wheel.packages = ["src/all_retrieval"]
+# Automatically run an incremental rebuild when the installed package is
+# imported after a source change (editable install only).
+editable.rebuild = true
+editable.verbose = false
+
+[tool.scikit-build.cmake.define]
+# e.g. CMAKE_CUDA_ARCHITECTURES = "86"
