@@ -7,3 +7,5 @@ __pycache__/
 *.so
 
 /data
+
+/exam/**/*.{jpg,npy,json,csv}

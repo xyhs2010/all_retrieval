@@ -1,0 +1,54 @@
+branch normal: 32/32 done
+branch sqrt: 32/32 done
+branch ratio: 4/32 done
+branch pow03: 1/32 done
+loading model...
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  51%|█████▏    | 526/1026 [00:00<00:00, 5253.97it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 3665.72it/s]
+loaded in 1.0s
+converted layer 00: neurons=76815 size min/max=95/1012
+converted layer 01: neurons=128919 size min/max=226/1344
+converted layer 02: neurons=130120 size min/max=279/1422
+converted layer 03: neurons=130702 size min/max=225/1532
+converted layer 04: neurons=130891 size min/max=318/1477
+converted layer 05: neurons=131054 size min/max=287/1544
+converted layer 06: neurons=131070 size min/max=292/1853
+converted layer 07: neurons=131070 size min/max=278/1317
+converted layer 08: neurons=131048 size min/max=190/1596
+converted layer 09: neurons=131043 size min/max=260/2206
+converted layer 10: neurons=131071 size min/max=241/1436
+converted layer 11: neurons=130860 size min/max=242/1520
+converted layer 12: neurons=131072 size min/max=259/1424
+converted layer 13: neurons=131038 size min/max=242/1352
+converted layer 14: neurons=131042 size min/max=226/1117
+converted layer 15: neurons=131063 size min/max=272/1150
+converted layer 16: neurons=131065 size min/max=229/1189
+converted layer 17: neurons=131037 size min/max=272/1490
+converted layer 18: neurons=131063 size min/max=212/1479
+converted layer 19: neurons=131072 size min/max=243/1262
+converted layer 20: neurons=131048 size min/max=161/1673
+converted layer 21: neurons=131043 size min/max=230/1709
+converted layer 22: neurons=131071 size min/max=299/1773
+converted layer 23: neurons=130860 size min/max=278/1405
+converted layer 24: neurons=131072 size min/max=191/1465
+converted layer 25: neurons=131038 size min/max=230/1325
+converted layer 26: neurons=131042 size min/max=274/1412
+converted layer 27: neurons=131063 size min/max=288/1566
+converted layer 28: neurons=131065 size min/max=285/1443
+converted layer 29: neurons=131037 size min/max=208/1503
+converted layer 30: neurons=131063 size min/max=239/1176
+converted layer 31: neurons=131072 size min/max=192/1346
+converted layer 32: neurons=131056 size min/max=213/1525
+converted layer 33: neurons=131069 size min/max=175/1757
+converted layer 34: neurons=131072 size min/max=176/2297
+converted layer 35: neurons=131072 size min/max=93/1408
+converted layer 36: neurons=131070 size min/max=121/2116
+converted layer 37: neurons=130974 size min/max=133/2619
+converted layer 38: neurons=131067 size min/max=154/2749
+converted layer 39: neurons=130818 size min/max=78/2175
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+ratio sample 4 (23.2s) mean=-5.0675
+ratio sample 5 (20.3s) mean=-4.6867
+ratio sample 6 (25.7s) mean=-4.2703
+ratio sample 7 (20.2s) mean=-4.8719
+ratio sample 8 (21.7s) mean=-5.0260
