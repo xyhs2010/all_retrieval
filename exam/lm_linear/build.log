@@ -1,0 +1,29 @@
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  52%|█████▏    | 536/1026 [00:00<00:00, 5355.06it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 4963.81it/s]
+loaded in 0.7s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+topN picked in 34.5s
+token 0/1023 (1.1s)
+token 100/1023 (5.8s)
+token 200/1023 (11.2s)
+token 300/1023 (18.6s)
+token 400/1023 (25.3s)
+token 500/1023 (30.9s)
+token 600/1023 (38.2s)
+token 700/1023 (45.5s)
+token 800/1023 (51.8s)
+token 900/1023 (59.3s)
+token 1000/1023 (66.5s)
+{
+  "exact": {
+    "order_match": 0.0,
+    "spearman_mean": 0.9982198550787373,
+    "rel_err_mean": 0.002421248414010203
+  },
+  "saved_fp16": {
+    "order_match": 0.0,
+    "spearman_mean": 0.9982175504823351,
+    "rel_err_mean": 0.002430109170612352
+  }
+}
+saved /root/all_retrieval/data/lm_linear (70.6s)
