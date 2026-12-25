@@ -1,0 +1,32 @@
+===== layer 39
+teacher topk ready (0.6s)
+expert c stats: min=0.000349072 mean=0.00390625 max=0.0195629
+init=expert_mean W1 shape=(131072, 2048) params=268.4M
+init val: {'recall_at_k': 0.36169612407684326, 'top1_match': 0.119140625, 'top10_recall': 0.882031261920929}
+/root/all_retrieval/exam/tune/exam3_fit_gate.py:172: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  print(f"step {step:4d} loss={loss_val:.4f} ce={float(loss_ce):.4f} "
+step    1 loss=12.4655 ce=11.7733 pair=0.6922 (0.2s)
+step   50 loss=9.1230 ce=8.8538 pair=0.2692 (2.2s)
+step  100 loss=8.5652 ce=8.3892 pair=0.1761 (4.3s)
+step  150 loss=8.3156 ce=8.1761 pair=0.1395 (6.4s)
+step  200 loss=8.1127 ce=8.0011 pair=0.1116 (8.5s)
+step  250 loss=7.9485 ce=7.8552 pair=0.0934 (10.6s)
+step  300 loss=7.8479 ce=7.7687 pair=0.0792 (12.7s)
+step  350 loss=7.7773 ce=7.7026 pair=0.0747 (14.7s)
+step  400 loss=7.6959 ce=7.6340 pair=0.0619 (16.8s)
+step  450 loss=7.6776 ce=7.6187 pair=0.0589 (18.9s)
+step  500 loss=7.6218 ce=7.5672 pair=0.0547 (20.9s)
+step  550 loss=7.5870 ce=7.5356 pair=0.0514 (23.1s)
+step  600 loss=7.5496 ce=7.5049 pair=0.0447 (25.1s)
+step  650 loss=7.5322 ce=7.4872 pair=0.0450 (27.2s)
+step  700 loss=7.4982 ce=7.4545 pair=0.0438 (29.2s)
+step  750 loss=7.4766 ce=7.4372 pair=0.0394 (31.3s)
+step  800 loss=7.4728 ce=7.4337 pair=0.0391 (33.4s)
+step  850 loss=7.4447 ce=7.4089 pair=0.0358 (35.5s)
+step  900 loss=7.4450 ce=7.4101 pair=0.0350 (37.6s)
+step  950 loss=7.4233 ce=7.3899 pair=0.0334 (39.6s)
+step 1000 loss=7.4188 ce=7.3865 pair=0.0323 (41.7s)
+norm val: {'recall_at_k': 0.6890732049942017, 'top1_match': 0.03125, 'top10_recall': 0.995312511920929}
+train time 41.7s (0.042s/step)
+===== layer 38
