@@ -153,7 +153,7 @@ def main():
     np.save(out / "topN_idx.npy", top_idx)
     np.save(out / "normal_top_logits.npy", normal_top)
     np.save(out / "router_topk.npy", ri.cpu().numpy().astype(np.int16))
-    np.save(out / "router_w.npy", rw.half().cpu().numpy())
+    np.save(out / "router_w.npy", router_probs.half().cpu().numpy())
 
     barew_half = barew.half().cpu().numpy()
     np.save(out / "barew.npy", barew_half)
