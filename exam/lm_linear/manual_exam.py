@@ -76,5 +76,36 @@ def sparse_bw_exam():
   ipdb.set_trace()
 
 
+def sparse_bw_exam2():
+  import os
+
+  rw = router_w
+  bw = bare_w.astype(np.float32)
+  rw = rw ** 2
+  rw = rw / np.sum(rw, axis=-1, keepdims=True)
+  ww = bw * rw.repeat(512, axis=-1)
+  ww = np.maximum(ww - 0.01, 0)
+  ww = ww.astype(np.float32)
+  logits = C + sparse_linear(base, ww)
+
+  mean_b_path = "data/lm_linear/mean_base.npy"
+  if os.path.exists(mean_b_path):
+    mean_b = np.load(mean_b_path)
+  else:
+    mean_b = base.reshape((1023, 128, 256, 512)).mean(axis=-1)
+    np.save(mean_b_path, mean_b)
+  sum_bw = np.minimum(bare_w, 0).astype(np.float32).reshape((1023, 256, 512)).sum(axis=-1)
+  logits1 = logits + 2 * np.sum(mean_b * sum_bw[:, None, :] * rw[:, None, :], axis=-1)
+
+  score = lambda _: np.mean(_ < _[:, :1])
+  print(score(old_logits))
+  print(score(logits))
+  print(score(logits1))
+
+  import ipdb
+  ipdb.set_trace()
+
+
 # all_expert_exam()
-sparse_bw_exam()
+# sparse_bw_exam()
+sparse_bw_exam2()

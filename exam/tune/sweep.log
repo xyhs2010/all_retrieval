@@ -1,0 +1,90 @@
+cache loaded
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  62%|██████▏   | 637/1026 [00:00<00:00, 6332.13it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 5560.46it/s]
+model loaded 1.0s
+normal: {'mean': 72.41642228739003, 'median': 0.0, 'p90': 10.0, 'p99': 1709.7999999999997, 'soft_mean': -1.5695297718048096, 'top1': 0.6647116324535679, 'top10': 0.895405669599218, 'top128': 0.9648093841642229, 'top1000': 0.9853372434017595}
+k=01 shared      : mean=    72.4 med=      0 top128=0.9609 soft=-1.674
+k=01 dense_softmax: mean=   201.4 med=      0 top128=0.9550 soft=-1.960
+k=01 dense_square: mean=   180.0 med=      0 top128=0.9570 soft=-1.884
+k=1 done: layers=0.3s total=0.5s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+k=02 shared      : mean=    82.9 med=      0 top128=0.9521 soft=-1.783
+k=02 dense_softmax: mean=   356.2 med=      1 top128=0.9042 soft=-3.927
+k=02 dense_square: mean=   296.1 med=      1 top128=0.9130 soft=-3.701
+k=2 done: layers=0.3s total=0.4s
+k=03 shared      : mean=    96.1 med=      0 top128=0.9492 soft=-1.881
+k=03 dense_softmax: mean=   573.6 med=      2 top128=0.8495 soft=-5.397
+k=03 dense_square: mean=   411.9 med=      2 top128=0.8671 soft=-4.930
+k=3 done: layers=0.3s total=0.4s
+k=04 shared      : mean=    97.0 med=      0 top128=0.9433 soft=-1.964
+k=04 dense_softmax: mean=   724.3 med=      3 top128=0.8260 soft=-6.084
+k=04 dense_square: mean=   498.9 med=      2 top128=0.8504 soft=-5.471
+k=4 done: layers=0.4s total=0.5s
+k=05 shared      : mean=   111.5 med=      0 top128=0.9316 soft=-2.127
+k=05 dense_softmax: mean=   862.1 med=      4 top128=0.8016 soft=-6.393
+k=05 dense_square: mean=   527.2 med=      3 top128=0.8358 soft=-5.629
+k=5 done: layers=0.5s total=0.6s
+k=06 shared      : mean=   127.6 med=      0 top128=0.9228 soft=-2.249
+k=06 dense_softmax: mean=  1130.2 med=      5 top128=0.7898 soft=-6.890
+k=06 dense_square: mean=   590.2 med=      3 top128=0.8280 soft=-5.877
+k=6 done: layers=0.6s total=0.7s
+k=07 shared      : mean=   155.1 med=      0 top128=0.9159 soft=-2.353
+k=07 dense_softmax: mean=  1354.8 med=      5 top128=0.7849 soft=-7.191
+k=07 dense_square: mean=   575.5 med=      3 top128=0.8338 soft=-6.014
+k=7 done: layers=2.0s total=2.1s
+k=08 shared      : mean=   182.1 med=      0 top128=0.9081 soft=-2.438
+k=08 dense_softmax: mean=  1460.5 med=      6 top128=0.7820 soft=-7.591
+k=08 dense_square: mean=   592.2 med=      3 top128=0.8348 soft=-6.105
+k=8 done: layers=3.5s total=3.6s
+k=09 shared      : mean=   200.6 med=      0 top128=0.9003 soft=-2.491
+k=09 dense_softmax: mean=  1490.8 med=      7 top128=0.7771 soft=-7.740
+k=09 dense_square: mean=   584.5 med=      4 top128=0.8299 soft=-6.227
+k=9 done: layers=4.9s total=5.0s
+k=10 shared      : mean=   206.9 med=      0 top128=0.8954 soft=-2.545
+k=10 dense_softmax: mean=  1338.3 med=      7 top128=0.7674 soft=-7.818
+k=10 dense_square: mean=   607.4 med=      4 top128=0.8270 soft=-6.208
+k=10 done: layers=6.3s total=6.4s
+k=11 shared      : mean=   214.1 med=      0 top128=0.8935 soft=-2.585
+k=11 dense_softmax: mean=  1485.3 med=      9 top128=0.7507 soft=-8.123
+k=11 dense_square: mean=   668.9 med=      4 top128=0.8289 soft=-6.217
+k=11 done: layers=8.1s total=8.2s
+k=12 shared      : mean=   223.3 med=      0 top128=0.8925 soft=-2.612
+k=12 dense_softmax: mean=  1442.0 med=      9 top128=0.7449 soft=-8.004
+k=12 dense_square: mean=   653.9 med=      4 top128=0.8338 soft=-6.212
+k=12 done: layers=8.9s total=9.0s
+k=13 shared      : mean=   228.1 med=      0 top128=0.8905 soft=-2.630
+k=13 dense_softmax: mean=  1401.1 med=      9 top128=0.7449 soft=-8.195
+k=13 dense_square: mean=   635.1 med=      4 top128=0.8319 soft=-6.197
+k=13 done: layers=10.3s total=10.4s
+k=14 shared      : mean=   230.4 med=      0 top128=0.8905 soft=-2.644
+k=14 dense_softmax: mean=  1572.0 med=     11 top128=0.7263 soft=-8.407
+k=14 dense_square: mean=   761.7 med=      4 top128=0.8319 soft=-6.287
+k=14 done: layers=11.8s total=11.9s
+k=15 shared      : mean=   228.4 med=      0 top128=0.8886 soft=-2.648
+k=15 dense_softmax: mean=  1509.6 med=     10 top128=0.7273 soft=-8.272
+k=15 dense_square: mean=   680.7 med=      4 top128=0.8309 soft=-6.211
+k=15 done: layers=13.9s total=14.0s
+k=16 shared      : mean=   229.1 med=      0 top128=0.8866 soft=-2.669
+k=16 dense_softmax: mean=  1515.0 med=     10 top128=0.7224 soft=-8.337
+k=16 dense_square: mean=   722.0 med=      4 top128=0.8260 soft=-6.296
+k=16 done: layers=15.3s total=15.4s
+k=17 shared      : mean=   226.9 med=      0 top128=0.8856 soft=-2.689
+k=17 dense_softmax: mean=  1627.9 med=     11 top128=0.7195 soft=-8.401
+k=17 dense_square: mean=   688.4 med=      4 top128=0.8299 soft=-6.269
+k=17 done: layers=20.2s total=20.3s
+k=18 shared      : mean=   239.5 med=      0 top128=0.8827 soft=-2.711
+k=18 dense_softmax: mean=  1810.2 med=     12 top128=0.7107 soft=-8.451
+k=18 dense_square: mean=   742.6 med=      4 top128=0.8289 soft=-6.315
+k=18 done: layers=17.4s total=17.5s
+k=19 shared      : mean=   256.1 med=      0 top128=0.8768 soft=-2.730
+k=19 dense_softmax: mean=  1986.8 med=     14 top128=0.7107 soft=-8.569
+k=19 dense_square: mean=   797.8 med=      5 top128=0.8250 soft=-6.429
+k=19 done: layers=22.3s total=22.4s
+k=20 shared      : mean=   258.4 med=      0 top128=0.8749 soft=-2.738
+k=20 dense_softmax: mean=  1957.9 med=     16 top128=0.6999 soft=-8.749
+k=20 dense_square: mean=   731.5 med=      5 top128=0.8240 soft=-6.466
+k=20 done: layers=21.8s total=21.9s
+k=21 shared      : mean=   260.8 med=      0 top128=0.8759 soft=-2.739
+k=21 dense_softmax: mean=  2002.8 med=     15 top128=0.7067 soft=-8.640
+k=21 dense_square: mean=   764.8 med=      4 top128=0.8240 soft=-6.438
+k=21 done: layers=29.2s total=29.3s
