@@ -116,3 +116,9 @@ k=37 done 52.2s
 k=38 sparse_only : top1=0.6080 mean=    79.7 top128=0.9472 soft=-1.922
 k=38 sparse_diff : top1=0.6393 mean=    68.0 top128=0.9531 soft=-1.853
 k=38 done 55.5s
+k=39 sparse_only : top1=0.6051 mean=    82.8 top128=0.9472 soft=-1.937
+k=39 sparse_diff : top1=0.6354 mean=    67.0 top128=0.9531 soft=-1.861
+k=39 done 60.3s
+k=40 sparse_only : top1=0.6022 mean=    81.4 top128=0.9462 soft=-1.942
+k=40 sparse_diff : top1=0.6373 mean=    67.4 top128=0.9521 soft=-1.862
+k=40 done 63.8s

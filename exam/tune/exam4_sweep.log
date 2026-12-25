@@ -1,0 +1,31 @@
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  33%|███▎      | 335/1026 [00:00<00:00, 3306.11it/s]Loading weights:  65%|██████▍   | 666/1026 [00:00<00:00, 2353.99it/s]Loading weights:  89%|████████▉ | 918/1026 [00:00<00:00, 2183.13it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 2445.87it/s]
+normal top1= 0.6647116324535679
+k=01 gate1: top1=0.0528 mean=  7384.1 top128=0.3607 soft=-8.967 (1.7s)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+k=02 gate1: top1=0.2845 mean=  2361.3 top128=0.8280 soft=-5.047 (2.7s)
+k=03 gate1: top1=0.1085 mean= 16057.8 top128=0.3627 soft=-8.744 (1.9s)
+k=04 gate1: top1=0.0068 mean= 63208.0 top128=0.0606 soft=-12.273 (2.1s)
+k=05 gate1: top1=0.0000 mean= 64288.3 top128=0.0342 soft=-12.482 (2.0s)
+k=06 gate1: top1=0.0235 mean= 23758.7 top128=0.2776 soft=-9.575 (2.0s)
+k=07 gate1: top1=0.0020 mean= 70955.0 top128=0.0196 soft=-12.548 (4.4s)
+k=08 gate1: top1=0.0000 mean= 46887.2 top128=0.0440 soft=-12.023 (5.6s)
+k=09 gate1: top1=0.0010 mean= 69329.4 top128=0.0283 soft=-12.756 (6.5s)
+k=10 gate1: top1=0.0000 mean= 68477.1 top128=0.0029 soft=-12.974 (7.9s)
+k=11 gate1: top1=0.0000 mean= 88803.8 top128=0.0039 soft=-13.690 (9.5s)
+k=12 gate1: top1=0.0000 mean=109720.2 top128=0.0010 soft=-14.458 (11.0s)
+k=13 gate1: top1=0.0000 mean=108800.8 top128=0.0010 soft=-14.306 (14.6s)
+k=14 gate1: top1=0.0000 mean= 91008.2 top128=0.0156 soft=-13.683 (16.6s)
+k=15 gate1: top1=0.0020 mean= 88983.4 top128=0.0186 soft=-13.632 (16.1s)
+k=16 gate1: top1=0.0010 mean= 76413.0 top128=0.0342 soft=-13.167 (17.9s)
+k=17 gate1: top1=0.0049 mean= 70577.2 top128=0.0352 soft=-12.950 (17.5s)
+k=18 gate1: top1=0.0000 mean= 82776.5 top128=0.0059 soft=-13.438 (20.5s)
+k=19 gate1: top1=0.0000 mean= 84247.0 top128=0.0098 soft=-13.570 (20.2s)
+k=20 gate1: top1=0.0000 mean= 79709.5 top128=0.0176 soft=-13.330 (23.5s)
+Traceback (most recent call last):
+  File "/root/all_retrieval/exam/tune/exam4_sweep.py", line 186, in <module>
+    main()
+  File "/root/all_retrieval/exam/tune/exam4_sweep.py", line 152, in main
+    down = mlp.experts.down_proj.detach().permute(0, 2, 1).reshape(NK, HIDDEN).contiguous()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 512.00 MiB. GPU 0 has a total capacity of 23.56 GiB of which 287.06 MiB is free. Including non-PyTorch memory, this process has 23.27 GiB memory in use. Of the allocated memory 22.96 GiB is allocated by PyTorch, and 7.27 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

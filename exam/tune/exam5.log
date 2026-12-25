@@ -1,0 +1,10 @@
+before: {'top1': 0.055, 'mean_rank': 7583.57, 'median_rank': 408.5, 'soft_mean': -8.923682026863098, 'top128': 0.365}
+step 1 loss=9.1239 (0.1s)
+step 50 loss=0.7735 (2.3s)
+step 100 loss=0.3080 (4.5s)
+step 150 loss=0.1933 (6.7s)
+step 200 loss=0.0355 (8.9s)
+step 250 loss=0.0276 (11.1s)
+step 300 loss=0.0157 (13.3s)
+after: {'top1': 0.56, 'mean_rank': 51.11, 'median_rank': 0.0, 'soft_mean': -2.6257780146598817, 'top128': 0.94}
+train 13.5s

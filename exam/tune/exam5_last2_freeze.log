@@ -1,0 +1,26 @@
+loaded 24 samples
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  48%|████▊     | 494/1026 [00:00<00:00, 4934.43it/s]Loading weights:  96%|█████████▋| 988/1026 [00:00<00:00, 4480.91it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 4540.93it/s]
+before: {'top1': 0.2191780821917808, 'mean_rank': 1404.4510763209394, 'median_rank': 8.0, 'soft_mean': -5.415223121643066, 'top128': 0.7847358121330724}
+step 1 loss=5.3816 (0.2s)
+step 20 loss=4.7933 (2.8s)
+step 40 loss=4.1929 (5.6s)
+  val@50: top1=0.3249 soft=-4.0950 mean=410.6
+step 60 loss=3.7459 (8.6s)
+step 80 loss=3.4663 (11.4s)
+step 100 loss=3.2290 (14.2s)
+  val@100: top1=0.3571 soft=-3.8007 mean=335.2
+step 120 loss=3.9141 (17.2s)
+step 140 loss=2.3850 (20.0s)
+  val@150: top1=0.3728 soft=-3.6240 mean=278.7
+step 160 loss=3.3921 (23.0s)
+step 180 loss=2.8444 (25.8s)
+step 200 loss=2.7591 (28.6s)
+  val@200: top1=0.3870 soft=-3.5008 mean=236.1
+step 220 loss=2.7054 (31.7s)
+step 240 loss=3.5012 (34.5s)
+  val@250: top1=0.3933 soft=-3.4034 mean=212.4
+step 260 loss=2.6166 (37.5s)
+step 280 loss=2.7902 (40.3s)
+step 300 loss=2.1470 (43.1s)
+  val@300: top1=0.4026 soft=-3.3312 mean=188.8
+after: {'top1': 0.4026418786692759, 'mean_rank': 188.8238747553816, 'median_rank': 1.0, 'soft_mean': -3.331171989440918, 'top128': 0.9060665362035225}

@@ -20,3 +20,6 @@
 
 ## exam4
 - 用 linear(gate1_w, x) 代替原来的 bw * rw，看最后 logit 表现
+
+## exam5
+- 在 exam4 基础上，用 gt logit  finetune 一下看看能不能更好

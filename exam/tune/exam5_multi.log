@@ -1,0 +1,29 @@
+loaded 6 samples, tokens=6138
+before: {'top1': 0.026392961876832845, 'mean_rank': 5395.0508308895405, 'median_rank': 440.0, 'soft_mean': -9.009734153747559, 'top128': 0.34506353861192574}
+step 1 loss=8.6314 (0.1s)
+step 50 loss=2.8483 (1.9s)
+step 100 loss=1.5353 (3.8s)
+step 150 loss=1.3159 (5.7s)
+step 200 loss=1.0393 (7.6s)
+  val@200: top1=0.5122 soft=-2.6627 mean=100.9
+step 250 loss=0.7466 (9.6s)
+step 300 loss=0.4884 (11.5s)
+step 350 loss=0.2845 (13.4s)
+step 400 loss=0.2673 (15.3s)
+  val@400: top1=0.5083 soft=-2.5287 mean=76.5
+step 450 loss=0.4311 (17.3s)
+step 500 loss=0.0524 (19.2s)
+step 550 loss=0.3542 (21.1s)
+step 600 loss=0.1322 (23.0s)
+  val@600: top1=0.5024 soft=-2.5640 mean=76.0
+step 650 loss=0.2292 (25.0s)
+step 700 loss=0.0495 (26.9s)
+step 750 loss=0.0567 (28.8s)
+step 800 loss=0.1166 (30.7s)
+  val@800: top1=0.5093 soft=-2.5971 mean=85.6
+step 850 loss=0.2666 (32.7s)
+step 900 loss=0.0184 (34.6s)
+step 950 loss=0.1166 (36.5s)
+step 1000 loss=0.0232 (38.4s)
+  val@1000: top1=0.5044 soft=-2.6634 mean=81.2
+after: {'top1': 0.5043988269794721, 'mean_rank': 81.21212121212122, 'median_rank': 0.0, 'soft_mean': -2.6634304523468018, 'top128': 0.9472140762463344}

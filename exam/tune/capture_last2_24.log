@@ -1,0 +1,28 @@
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  50%|█████     | 514/1026 [00:00<00:00, 5125.24it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 4402.59it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+sample 0 done 13.7s
+sample 1 done 13.2s
+sample 2 done 12.6s
+sample 3 done 12.9s
+sample 4 done 12.8s
+sample 5 done 11.9s
+sample 6 done 11.7s
+sample 7 done 11.7s
+sample 8 done 11.9s
+sample 9 done 12.8s
+sample 10 done 12.2s
+sample 11 done 12.5s
+sample 12 done 11.9s
+sample 13 done 11.9s
+sample 14 done 12.8s
+sample 15 done 12.9s
+sample 16 done 11.2s
+sample 17 done 13.1s
+sample 18 done 12.5s
+sample 19 done 12.8s
+sample 20 done 11.9s
+sample 21 done 11.8s
+sample 22 done 12.6s
+sample 23 done 13.0s
+saved /root/all_retrieval/data/tune/cache_last2_24samples.npz total 303.1s
