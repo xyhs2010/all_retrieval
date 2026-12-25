@@ -1,0 +1,41 @@
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  55%|█████▌    | 565/1026 [00:00<00:00, 5635.41it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 6350.92it/s]
+normal top1= 0.6647116324535679
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=2 l=38 0.5s
+  k=2 l=39 0.1s
+k=02 exam11+diff: top1=0.6354 mean=    86.0 top128=0.9560 soft=-1.794 (0.7s)
+  k=3 l=37 0.1s
+  k=3 l=39 0.1s
+k=03 exam11+diff: top1=0.6325 mean=   257.4 top128=0.9521 soft=-1.794 (0.5s)
+  k=4 l=36 1.5s
+  k=4 l=39 0.1s
+k=04 exam11+diff: top1=0.6237 mean=   312.1 top128=0.9453 soft=-1.866 (2.0s)
+  k=5 l=35 1.7s
+  k=5 l=39 0.1s
+k=05 exam11+diff: top1=0.6109 mean=   330.0 top128=0.9453 soft=-1.934 (3.5s)
+  k=6 l=34 1.7s
+  k=6 l=39 0.1s
+k=06 exam11+diff: top1=0.6129 mean=   614.0 top128=0.9413 soft=-2.023 (5.1s)
+  k=7 l=33 1.8s
+  k=7 l=39 0.1s
+k=07 exam11+diff: top1=0.6041 mean=   845.0 top128=0.9335 soft=-2.113 (6.9s)
+  k=8 l=32 1.9s
+  k=8 l=39 0.1s
+k=08 exam11+diff: top1=0.5963 mean=   816.1 top128=0.9296 soft=-2.186 (8.2s)
+  k=9 l=31 1.8s
+  k=9 l=39 0.1s
+k=09 exam11+diff: top1=0.5904 mean=   802.9 top128=0.9286 soft=-2.226 (9.1s)
+  k=10 l=30 2.3s
+  k=10 l=39 0.1s
+k=10 exam11+diff: top1=0.5816 mean=   887.0 top128=0.9296 soft=-2.265 (10.7s)
+  k=11 l=29 1.9s
+  k=11 l=39 0.1s
+k=11 exam11+diff: top1=0.5777 mean=   941.7 top128=0.9247 soft=-2.275 (11.6s)
+  k=12 l=28 2.0s
+  k=12 l=39 0.1s
+k=12 exam11+diff: top1=0.5826 mean=   933.9 top128=0.9238 soft=-2.291 (13.1s)
+  k=13 l=27 2.1s
+  k=13 l=39 0.1s
+k=13 exam11+diff: top1=0.5797 mean=   927.2 top128=0.9218 soft=-2.300 (16.3s)
+  k=14 l=26 2.4s

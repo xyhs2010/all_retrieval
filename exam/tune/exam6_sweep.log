@@ -1,0 +1,149 @@
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  47%|████▋     | 487/1026 [00:00<00:00, 4840.45it/s]Loading weights:  95%|█████████▍| 972/1026 [00:00<00:00, 3999.61it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 4161.07it/s]
+normal top1= 0.6647116324535679
+  k=1 l=39 2.6s
+k=01 gate1     : top1=0.6540 mean=    72.5 top128=0.9589 soft=-1.649
+k=01 gate1_diff: top1=0.6598 mean=    71.9 top128=0.9599 soft=-1.638
+k=1 done 2.7s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=2 l=38 2.5s
+  k=2 l=39 0.2s
+k=02 gate1     : top1=0.6383 mean=    77.9 top128=0.9560 soft=-1.742
+k=02 gate1_diff: top1=0.6373 mean=    75.6 top128=0.9560 soft=-1.724
+k=2 done 2.7s
+  k=3 l=37 1.9s
+  k=3 l=39 0.2s
+k=03 gate1     : top1=0.6266 mean=    88.4 top128=0.9482 soft=-1.830
+k=03 gate1_diff: top1=0.6325 mean=    83.8 top128=0.9462 soft=-1.814
+k=3 done 2.4s
+  k=4 l=36 3.3s
+  k=4 l=39 0.2s
+k=04 gate1     : top1=0.6168 mean=    88.0 top128=0.9443 soft=-1.898
+k=04 gate1_diff: top1=0.6227 mean=    84.8 top128=0.9413 soft=-1.879
+k=4 done 3.9s
+  k=5 l=35 3.8s
+  k=5 l=39 0.2s
+k=05 gate1     : top1=0.6031 mean=    95.8 top128=0.9374 soft=-2.008
+k=05 gate1_diff: top1=0.6158 mean=    89.4 top128=0.9384 soft=-1.989
+k=5 done 7.0s
+  k=6 l=34 3.9s
+  k=6 l=39 0.2s
+k=06 gate1     : top1=0.5973 mean=   108.0 top128=0.9316 soft=-2.116
+k=06 gate1_diff: top1=0.5992 mean=   102.4 top128=0.9296 soft=-2.103
+k=6 done 10.1s
+  k=7 l=33 3.2s
+  k=7 l=39 0.2s
+k=07 gate1     : top1=0.5943 mean=   136.6 top128=0.9228 soft=-2.206
+k=07 gate1_diff: top1=0.5894 mean=   128.5 top128=0.9228 soft=-2.193
+k=7 done 12.7s
+  k=8 l=32 3.1s
+  k=8 l=39 0.2s
+k=08 gate1     : top1=0.5924 mean=   158.1 top128=0.9189 soft=-2.267
+k=08 gate1_diff: top1=0.5816 mean=   145.0 top128=0.9179 soft=-2.265
+k=8 done 14.5s
+  k=9 l=31 3.2s
+  k=9 l=39 0.2s
+k=09 gate1     : top1=0.5885 mean=   196.7 top128=0.9159 soft=-2.315
+k=09 gate1_diff: top1=0.5836 mean=   168.6 top128=0.9150 soft=-2.313
+k=9 done 19.0s
+  k=10 l=30 4.0s
+  k=10 l=39 0.2s
+k=10 gate1     : top1=0.5904 mean=   188.8 top128=0.9042 soft=-2.360
+k=10 gate1_diff: top1=0.5699 mean=   167.1 top128=0.9120 soft=-2.368
+k=10 done 21.5s
+  k=11 l=29 3.2s
+  k=11 l=39 0.2s
+k=11 gate1     : top1=0.5806 mean=   207.1 top128=0.9052 soft=-2.392
+k=11 gate1_diff: top1=0.5718 mean=   167.6 top128=0.9159 soft=-2.378
+k=11 done 22.6s
+  k=12 l=28 3.5s
+  k=12 l=39 0.2s
+k=12 gate1     : top1=0.5748 mean=   197.3 top128=0.9062 soft=-2.407
+k=12 gate1_diff: top1=0.5738 mean=   174.7 top128=0.9091 soft=-2.410
+k=12 done 28.1s
+  k=13 l=27 3.4s
+  k=13 l=39 0.2s
+k=13 gate1     : top1=0.5748 mean=   215.1 top128=0.9003 soft=-2.429
+k=13 gate1_diff: top1=0.5640 mean=   187.9 top128=0.9042 soft=-2.433
+k=13 done 29.3s
+  k=14 l=26 4.1s
+  k=14 l=39 0.2s
+k=14 gate1     : top1=0.5709 mean=   229.3 top128=0.8983 soft=-2.450
+k=14 gate1_diff: top1=0.5601 mean=   185.4 top128=0.9091 soft=-2.442
+k=14 done 34.1s
+  k=15 l=25 3.6s
+  k=15 l=39 0.2s
+k=15 gate1     : top1=0.5679 mean=   199.1 top128=0.9013 soft=-2.452
+k=15 gate1_diff: top1=0.5621 mean=   184.7 top128=0.9071 soft=-2.451
+k=15 done 37.9s
+  k=16 l=24 3.6s
+  k=16 l=39 0.2s
+k=16 gate1     : top1=0.5679 mean=   198.1 top128=0.9052 soft=-2.464
+k=16 gate1_diff: top1=0.5543 mean=   175.6 top128=0.9081 soft=-2.468
+k=16 done 40.9s
+  k=17 l=23 4.2s
+  k=17 l=39 0.2s
+k=17 gate1     : top1=0.5611 mean=   198.1 top128=0.8954 soft=-2.503
+k=17 gate1_diff: top1=0.5552 mean=   185.4 top128=0.9091 soft=-2.493
+k=17 done 46.0s
+  k=18 l=22 3.7s
+  k=18 l=39 0.2s
+k=18 gate1     : top1=0.5630 mean=   207.3 top128=0.8964 soft=-2.511
+k=18 gate1_diff: top1=0.5543 mean=   179.8 top128=0.9042 soft=-2.504
+k=18 done 49.0s
+  k=19 l=21 3.7s
+  k=19 l=39 0.2s
+k=19 gate1     : top1=0.5572 mean=   233.7 top128=0.8925 soft=-2.533
+k=19 gate1_diff: top1=0.5503 mean=   187.3 top128=0.9032 soft=-2.510
+k=19 done 51.4s
+  k=20 l=20 5.0s
+  k=20 l=39 0.2s
+k=20 gate1     : top1=0.5611 mean=   219.2 top128=0.8925 soft=-2.536
+k=20 gate1_diff: top1=0.5503 mean=   196.2 top128=0.8983 soft=-2.543
+k=20 done 55.9s
+  k=21 l=19 4.6s
+  k=21 l=39 0.2s
+k=21 gate1     : top1=0.5562 mean=   200.5 top128=0.8925 soft=-2.525
+k=21 gate1_diff: top1=0.5455 mean=   189.9 top128=0.8974 soft=-2.552
+k=21 done 62.5s
+  k=22 l=18 3.3s
+  k=22 l=39 0.2s
+k=22 gate1     : top1=0.5621 mean=   241.3 top128=0.8905 soft=-2.545
+k=22 gate1_diff: top1=0.5455 mean=   190.7 top128=0.8954 soft=-2.565
+k=22 done 65.8s
+  k=23 l=17 3.5s
+  k=23 l=39 0.2s
+k=23 gate1     : top1=0.5621 mean=   245.8 top128=0.8895 soft=-2.542
+k=23 gate1_diff: top1=0.5464 mean=   187.4 top128=0.8925 soft=-2.580
+k=23 done 68.9s
+  k=24 l=16 5.6s
+  k=24 l=39 0.2s
+k=24 gate1     : top1=0.5591 mean=   221.6 top128=0.8895 soft=-2.544
+k=24 gate1_diff: top1=0.5396 mean=   195.4 top128=0.8935 soft=-2.601
+k=24 done 72.3s
+  k=25 l=15 3.7s
+  k=25 l=39 0.2s
+k=25 gate1     : top1=0.5582 mean=   205.2 top128=0.8895 soft=-2.556
+k=25 gate1_diff: top1=0.5445 mean=   192.9 top128=0.8866 soft=-2.616
+k=25 done 72.6s
+  k=26 l=14 4.4s
+  k=26 l=39 0.2s
+k=26 gate1     : top1=0.5552 mean=   220.2 top128=0.8895 soft=-2.562
+k=26 gate1_diff: top1=0.5376 mean=   194.1 top128=0.8925 soft=-2.608
+k=26 done 73.4s
+  k=27 l=13 4.8s
+  k=27 l=39 0.2s
+k=27 gate1     : top1=0.5523 mean=   227.3 top128=0.8915 soft=-2.566
+k=27 gate1_diff: top1=0.5503 mean=   199.1 top128=0.8915 soft=-2.608
+k=27 done 83.0s
+  k=28 l=12 6.3s
+  k=28 l=39 0.2s
+k=28 gate1     : top1=0.5552 mean=   219.0 top128=0.8886 soft=-2.577
+k=28 gate1_diff: top1=0.5455 mean=   206.0 top128=0.8925 soft=-2.621
+k=28 done 92.3s
+  k=29 l=11 3.1s
+  k=29 l=39 0.2s
+k=29 gate1     : top1=0.5533 mean=   256.2 top128=0.8895 soft=-2.603
+k=29 gate1_diff: top1=0.5406 mean=   214.4 top128=0.8905 soft=-2.655
+k=29 done 83.8s
+  k=30 l=10 3.6s

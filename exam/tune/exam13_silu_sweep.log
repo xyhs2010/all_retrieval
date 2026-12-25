@@ -1,0 +1,61 @@
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  42%|████▏     | 436/1026 [00:00<00:00, 4331.34it/s]Loading weights:  85%|████████▍ | 870/1026 [00:00<00:00, 3877.01it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 3953.84it/s]
+normal top1= 0.6647116324535679
+k=01 exam13: top1=0.6540 mean=    71.7 top128=0.9629 soft=-1.628 (0.4s)
+new diff L38 done 6.4s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+k=02 exam13: top1=0.6491 mean=    80.2 top128=0.9619 soft=-1.723 (6.8s)
+new diff L37 done 6.4s
+k=03 exam13: top1=0.6452 mean=   126.9 top128=0.9511 soft=-1.758 (6.9s)
+new diff L36 done 6.4s
+k=04 exam13: top1=0.6295 mean=    98.4 top128=0.9521 soft=-1.772 (8.3s)
+new diff L35 done 6.5s
+k=05 exam13: top1=0.6334 mean=    90.8 top128=0.9482 soft=-1.805 (9.9s)
+new diff L34 done 6.4s
+k=06 exam13: top1=0.6256 mean=   146.9 top128=0.9453 soft=-1.887 (11.1s)
+new diff L33 done 6.6s
+k=07 exam13: top1=0.6227 mean=   147.9 top128=0.9404 soft=-1.924 (12.6s)
+new diff L32 done 6.4s
+k=08 exam13: top1=0.6080 mean=   304.6 top128=0.9335 soft=-2.024 (13.8s)
+new diff L31 done 6.5s
+k=09 exam13: top1=0.6080 mean=   158.7 top128=0.9365 soft=-2.003 (16.7s)
+new diff L30 done 6.6s
+k=10 exam13: top1=0.6139 mean=   178.1 top128=0.9326 soft=-2.010 (17.0s)
+new diff L29 done 6.6s
+k=11 exam13: top1=0.6070 mean=   157.6 top128=0.9326 soft=-2.056 (18.0s)
+new diff L28 done 6.7s
+k=12 exam13: top1=0.6041 mean=   139.1 top128=0.9326 soft=-2.068 (20.6s)
+new diff L27 done 6.8s
+k=13 exam13: top1=0.6012 mean=   133.1 top128=0.9316 soft=-2.073 (21.6s)
+new diff L26 done 6.9s
+k=14 exam13: top1=0.6041 mean=   101.9 top128=0.9267 soft=-2.115 (23.6s)
+new diff L25 done 7.1s
+k=15 exam13: top1=0.6022 mean=   187.0 top128=0.9277 soft=-2.144 (25.7s)
+new diff L24 done 7.0s
+k=16 exam13: top1=0.6051 mean=   209.1 top128=0.9286 soft=-2.151 (29.2s)
+new diff L23 done 7.5s
+k=17 exam13: top1=0.6012 mean=   317.8 top128=0.9267 soft=-2.173 (34.4s)
+new diff L22 done 7.8s
+k=18 exam13: top1=0.6002 mean=   234.6 top128=0.9345 soft=-2.123 (34.6s)
+new diff L21 done 7.4s
+k=19 exam13: top1=0.5943 mean=   208.9 top128=0.9306 soft=-2.142 (35.8s)
+new diff L20 done 7.5s
+k=20 exam13: top1=0.5885 mean=   220.1 top128=0.9306 soft=-2.192 (36.1s)
+new diff L19 done 7.6s
+k=21 exam13: top1=0.5934 mean=   353.7 top128=0.9238 soft=-2.236 (37.8s)
+new diff L18 done 7.7s
+k=22 exam13: top1=0.5924 mean=   483.5 top128=0.9150 soft=-2.254 (40.1s)
+new diff L17 done 7.9s
+k=23 exam13: top1=0.5914 mean=   315.2 top128=0.9228 soft=-2.265 (42.4s)
+new diff L16 done 8.0s
+k=24 exam13: top1=0.5826 mean=   366.4 top128=0.9228 soft=-2.268 (43.7s)
+new diff L15 done 9.2s
+k=25 exam13: top1=0.5836 mean=   238.1 top128=0.9179 soft=-2.349 (49.5s)
+new diff L14 done 13.3s
+k=26 exam13: top1=0.5826 mean=   351.3 top128=0.9198 soft=-2.317 (55.6s)
+new diff L13 done 8.4s
+k=27 exam13: top1=0.5855 mean=   390.3 top128=0.9081 soft=-2.382 (50.8s)
+new diff L12 done 7.8s
+k=28 exam13: top1=0.5679 mean=   697.7 top128=0.9062 soft=-2.466 (50.1s)
+new diff L11 done 8.1s
+k=29 exam13: top1=0.5582 mean=   831.8 top128=0.9052 soft=-2.538 (53.0s)

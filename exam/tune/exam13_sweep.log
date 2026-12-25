@@ -1,0 +1,30 @@
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  47%|████▋     | 485/1026 [00:00<00:00, 4828.18it/s]Loading weights:  94%|█████████▍| 968/1026 [00:00<00:00, 4457.94it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 4439.23it/s]
+normal top1= 0.6647116324535679
+new diff L38 done 6.9s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+k=02 exam13: top1=0.6500 mean=    78.1 top128=0.9648 soft=-1.657 (7.6s)
+new diff L37 done 6.7s
+k=03 exam13: top1=0.6530 mean=    75.8 top128=0.9629 soft=-1.646 (7.2s)
+new diff L36 done 6.7s
+k=04 exam13: top1=0.6520 mean=    86.0 top128=0.9580 soft=-1.658 (8.7s)
+new diff L35 done 6.9s
+k=05 exam13: top1=0.6393 mean=    90.2 top128=0.9541 soft=-1.713 (10.2s)
+new diff L34 done 6.8s
+k=06 exam13: top1=0.6403 mean=    90.8 top128=0.9560 soft=-1.763 (11.6s)
+new diff L33 done 6.8s
+k=07 exam13: top1=0.6383 mean=    96.0 top128=0.9501 soft=-1.812 (13.0s)
+new diff L32 done 6.8s
+k=08 exam13: top1=0.6237 mean=    98.2 top128=0.9443 soft=-1.892 (15.3s)
+new diff L31 done 7.0s
+k=09 exam13: top1=0.6217 mean=   108.2 top128=0.9365 soft=-1.975 (16.8s)
+new diff L30 done 7.0s
+k=10 exam13: top1=0.6100 mean=   102.3 top128=0.9394 soft=-1.979 (17.2s)
+new diff L29 done 7.0s
+k=11 exam13: top1=0.6139 mean=    97.2 top128=0.9355 soft=-2.001 (18.9s)
+new diff L28 done 6.9s
+k=12 exam13: top1=0.6168 mean=   105.0 top128=0.9365 soft=-2.014 (22.1s)
+new diff L27 done 6.9s
+k=13 exam13: top1=0.6168 mean=   103.4 top128=0.9365 soft=-1.998 (21.5s)
+new diff L26 done 6.9s
+k=14 exam13: top1=0.6158 mean=   107.0 top128=0.9394 soft=-2.011 (25.1s)

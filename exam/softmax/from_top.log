@@ -1,0 +1,1397 @@
+START Sat Dec 26 03:38:44 CST 2026
+scale1 init = 1.1003
+step    0 scale=1.5001 scale1=1.200 train rel=0.9917 cos=0.251 | val rel=0.9823 nr=0.066 cos=0.265 t=0.4s
+step   20 scale=1.5019 scale1=3.073 train rel=0.7220 cos=0.476 | val rel=0.8666 nr=0.344 cos=0.390 t=7.7s
+step   40 scale=1.5019 scale1=4.576 train rel=0.5881 cos=0.581 | val rel=0.8274 nr=0.509 cos=0.424 t=15.0s
+step   60 scale=1.5013 scale1=6.183 train rel=0.5168 cos=0.638 | val rel=0.8550 nr=0.662 cos=0.447 t=22.3s
+step   80 scale=1.5008 scale1=7.602 train rel=0.4693 cos=0.675 | val rel=0.9162 nr=0.787 cos=0.463 t=29.6s
+step  100 scale=1.5005 scale1=8.902 train rel=0.4315 cos=0.703 | val rel=1.0143 nr=0.910 cos=0.475 t=37.0s
+step  119 scale=1.5003 scale1=10.096 train rel=0.4005 cos=0.725 | val rel=1.1203 nr=1.014 cos=0.485 t=44.0s
+layer 37 saved best step 40: val rel_norm=0.8274 scale1=4.576
+layer 37 exam2 val: sparse rel=0.8280 cos=0.424 | combine rel=0.7222 cos=0.525
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  52%|█████▏    | 536/1026 [00:00<00:00, 5358.91it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 4965.48it/s]
+model loaded 1.7s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=3 layer 37 done 3.0s
+  k=3 layer 38 done 1.6s
+  k=3 layer 39 done 1.9s
+k=3: top1=0.6588 top10=0.8954 mean=74.7 soft=-1.6182 total=8.2s
+scale1 init = 1.0908
+step    0 scale=1.5001 scale1=1.191 train rel=0.9920 cos=0.264 | val rel=0.9876 nr=0.064 cos=0.311 t=0.5s
+step   20 scale=1.5019 scale1=2.944 train rel=0.6673 cos=0.492 | val rel=0.8792 nr=0.380 cos=0.424 t=7.8s
+step   40 scale=1.5021 scale1=3.950 train rel=0.5506 cos=0.582 | val rel=0.8610 nr=0.534 cos=0.450 t=15.1s
+step   60 scale=1.5018 scale1=5.256 train rel=0.4813 cos=0.639 | val rel=0.8930 nr=0.680 cos=0.471 t=22.5s
+step   80 scale=1.5014 scale1=6.596 train rel=0.4313 cos=0.676 | val rel=0.9641 nr=0.810 cos=0.483 t=29.8s
+step  100 scale=1.5011 scale1=7.819 train rel=0.3976 cos=0.704 | val rel=1.0395 nr=0.911 cos=0.494 t=37.1s
+step  119 scale=1.5009 scale1=8.936 train rel=0.3723 cos=0.725 | val rel=1.1115 nr=0.993 cos=0.504 t=44.1s
+layer 36 saved best step 40: val rel_norm=0.8610 scale1=3.950
+layer 36 exam2 val: sparse rel=0.8715 cos=0.450 | combine rel=0.7782 cos=0.547
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  52%|█████▏    | 530/1026 [00:00<00:00, 5234.04it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 4430.79it/s]
+model loaded 1.6s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=4 layer 36 done 2.0s
+  k=4 layer 37 done 1.6s
+  k=4 layer 38 done 1.6s
+  k=4 layer 39 done 1.9s
+k=4: top1=0.6559 top10=0.8915 mean=71.6 soft=-1.6300 total=8.7s
+scale1 init = 1.0037
+step    0 scale=1.5001 scale1=1.104 train rel=0.9778 cos=0.382 | val rel=0.9898 nr=0.035 cos=0.324 t=0.5s
+step   20 scale=1.5019 scale1=2.847 train rel=0.7006 cos=0.532 | val rel=0.8732 nr=0.325 cos=0.411 t=7.8s
+step   40 scale=1.5022 scale1=3.631 train rel=0.5732 cos=0.604 | val rel=0.8380 nr=0.485 cos=0.432 t=15.1s
+step   60 scale=1.5020 scale1=4.737 train rel=0.5073 cos=0.655 | val rel=0.8715 nr=0.644 cos=0.444 t=22.5s
+step   80 scale=1.5017 scale1=5.744 train rel=0.4605 cos=0.690 | val rel=0.9678 nr=0.797 cos=0.457 t=29.8s
+step  100 scale=1.5015 scale1=6.758 train rel=0.4246 cos=0.716 | val rel=1.0938 nr=0.939 cos=0.466 t=37.1s
+step  119 scale=1.5014 scale1=7.663 train rel=0.3982 cos=0.736 | val rel=1.2255 nr=1.056 cos=0.473 t=44.1s
+layer 35 saved best step 40: val rel_norm=0.8380 scale1=3.631
+layer 35 exam2 val: sparse rel=0.8430 cos=0.433 | combine rel=0.7964 cos=0.490
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  52%|█████▏    | 534/1026 [00:00<00:00, 5328.52it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 4511.99it/s]
+model loaded 1.6s
+  k=5 layer 35 done 1.9s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=5 layer 36 done 1.7s
+  k=5 layer 37 done 1.6s
+  k=5 layer 38 done 1.6s
+  k=5 layer 39 done 1.9s
+k=5: top1=0.6530 top10=0.8935 mean=69.7 soft=-1.6486 total=10.3s
+scale1 init = 0.8373
+step    0 scale=1.5001 scale1=0.937 train rel=0.9928 cos=0.315 | val rel=0.9938 nr=0.026 cos=0.222 t=0.5s
+step   20 scale=1.5020 scale1=2.844 train rel=0.7662 cos=0.492 | val rel=0.9172 nr=0.229 cos=0.384 t=7.8s
+step   40 scale=1.5025 scale1=3.862 train rel=0.6171 cos=0.599 | val rel=0.8575 nr=0.375 cos=0.418 t=15.1s
+step   60 scale=1.5023 scale1=5.417 train rel=0.5332 cos=0.660 | val rel=0.8395 nr=0.506 cos=0.434 t=22.5s
+step   80 scale=1.5019 scale1=6.977 train rel=0.4742 cos=0.698 | val rel=0.8493 nr=0.608 cos=0.445 t=29.8s
+step  100 scale=1.5015 scale1=8.303 train rel=0.4384 cos=0.726 | val rel=0.8659 nr=0.674 cos=0.457 t=37.2s
+step  119 scale=1.5012 scale1=9.449 train rel=0.4086 cos=0.748 | val rel=0.8828 nr=0.727 cos=0.467 t=44.1s
+layer 34 saved best step 60: val rel_norm=0.8395 scale1=5.417
+layer 34 exam2 val: sparse rel=0.8474 cos=0.434 | combine rel=0.7435 cos=0.546
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  52%|█████▏    | 533/1026 [00:00<00:00, 5329.37it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 4396.59it/s]
+model loaded 1.7s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=6 layer 34 done 1.9s
+  k=6 layer 35 done 1.6s
+  k=6 layer 36 done 1.6s
+  k=6 layer 37 done 1.6s
+  k=6 layer 38 done 1.6s
+Traceback (most recent call last):
+  File "/root/all_retrieval/exam/softmax/sweep.py", line 157, in <module>
+    main()
+  File "/root/all_retrieval/exam/softmax/sweep.py", line 133, in main
+    coef = torch.zeros_like(logits)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 512.00 MiB. GPU 0 has a total capacity of 23.56 GiB of which 445.06 MiB is free. Including non-PyTorch memory, this process has 23.12 GiB memory in use. Of the allocated memory 22.40 GiB is allocated by PyTorch, and 419.39 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+SWEEP_FAIL k=6
+DONE Sat Dec 26 03:43:18 CST 2026
+START Sat Dec 26 03:47:42 CST 2026
+scale1 init = 0.8301
+step    0 scale=1.5001 scale1=0.930 train rel=0.9876 cos=0.256 | val rel=0.9822 nr=0.050 cos=0.326 t=0.4s
+step   20 scale=1.5018 scale1=2.406 train rel=0.7484 cos=0.464 | val rel=0.8632 nr=0.316 cos=0.424 t=7.7s
+step   40 scale=1.5020 scale1=2.538 train rel=0.6208 cos=0.552 | val rel=0.8162 nr=0.395 cos=0.452 t=15.0s
+step   60 scale=1.5020 scale1=3.309 train rel=0.5587 cos=0.610 | val rel=0.8055 nr=0.510 cos=0.460 t=22.3s
+step   80 scale=1.5020 scale1=3.997 train rel=0.5200 cos=0.646 | val rel=0.8117 nr=0.581 cos=0.465 t=29.7s
+step  100 scale=1.5020 scale1=4.649 train rel=0.4927 cos=0.670 | val rel=0.8262 nr=0.636 cos=0.468 t=37.0s
+step  119 scale=1.5020 scale1=5.296 train rel=0.4700 cos=0.689 | val rel=0.8462 nr=0.687 cos=0.470 t=44.0s
+layer 33 saved best step 60: val rel_norm=0.8055 scale1=3.309
+layer 33 exam2 val: sparse rel=0.7951 cos=0.461 | combine rel=0.7343 cos=0.536
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  57%|█████▋    | 585/1026 [00:00<00:00, 5836.42it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 5514.33it/s]
+model loaded 1.7s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=7 layer 33 done 3.1s
+  k=7 layer 34 done 1.7s
+  k=7 layer 35 done 1.6s
+  k=7 layer 36 done 1.6s
+  k=7 layer 37 done 1.6s
+  k=7 layer 38 done 1.6s
+  k=7 layer 39 done 1.9s
+k=7: top1=0.6500 top10=0.8876 mean=65.9 soft=-1.6741 total=14.9s
+scale1 init = 0.7365
+step    0 scale=1.5001 scale1=0.836 train rel=0.9953 cos=0.319 | val rel=0.9947 nr=0.021 cos=0.322 t=0.5s
+step   20 scale=1.5020 scale1=2.784 train rel=0.6941 cos=0.523 | val rel=0.8983 nr=0.229 cos=0.433 t=7.8s
+step   40 scale=1.5022 scale1=3.015 train rel=0.5324 cos=0.599 | val rel=0.8457 nr=0.326 cos=0.433 t=15.1s
+step   60 scale=1.5022 scale1=3.991 train rel=0.4632 cos=0.653 | val rel=0.8256 nr=0.447 cos=0.430 t=22.4s
+step   80 scale=1.5021 scale1=4.964 train rel=0.4206 cos=0.689 | val rel=0.8265 nr=0.540 cos=0.438 t=29.7s
+step  100 scale=1.5020 scale1=5.905 train rel=0.3886 cos=0.715 | val rel=0.8443 nr=0.628 cos=0.449 t=37.0s
+step  119 scale=1.5020 scale1=6.750 train rel=0.3645 cos=0.734 | val rel=0.8700 nr=0.698 cos=0.457 t=44.0s
+layer 32 saved best step 60: val rel_norm=0.8256 scale1=3.991
+layer 32 exam2 val: sparse rel=0.8205 cos=0.430 | combine rel=0.7756 cos=0.490
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  48%|████▊     | 489/1026 [00:00<00:00, 4884.72it/s]Loading weights:  95%|█████████▌| 978/1026 [00:00<00:00, 4031.31it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 4130.24it/s]
+model loaded 1.6s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=8 layer 32 done 1.9s
+  k=8 layer 33 done 1.7s
+  k=8 layer 34 done 1.7s
+  k=8 layer 35 done 1.6s
+  k=8 layer 36 done 1.7s
+  k=8 layer 37 done 1.6s
+  k=8 layer 38 done 1.6s
+  k=8 layer 39 done 1.9s
+k=8: top1=0.6452 top10=0.8876 mean=67.7 soft=-1.7042 total=15.5s
+scale1 init = 0.6571
+step    0 scale=1.5001 scale1=0.757 train rel=0.9984 cos=0.265 | val rel=0.9979 nr=0.004 cos=0.294 t=0.5s
+step   20 scale=1.5021 scale1=2.847 train rel=0.8185 cos=0.492 | val rel=0.9481 nr=0.124 cos=0.435 t=7.8s
+step   40 scale=1.5027 scale1=3.777 train rel=0.6104 cos=0.558 | val rel=0.8835 nr=0.312 cos=0.425 t=15.1s
+step   60 scale=1.5028 scale1=5.010 train rel=0.5271 cos=0.623 | val rel=0.8736 nr=0.464 cos=0.434 t=22.4s
+step   80 scale=1.5027 scale1=6.294 train rel=0.4728 cos=0.665 | val rel=0.8892 nr=0.581 cos=0.444 t=29.7s
+step  100 scale=1.5027 scale1=7.512 train rel=0.4341 cos=0.695 | val rel=0.9227 nr=0.680 cos=0.457 t=37.1s
+step  119 scale=1.5027 scale1=8.622 train rel=0.4061 cos=0.716 | val rel=0.9532 nr=0.748 cos=0.467 t=44.1s
+layer 31 saved best step 60: val rel_norm=0.8736 scale1=5.010
+layer 31 exam2 val: sparse rel=0.8902 cos=0.436 | combine rel=0.8750 cos=0.454
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  63%|██████▎   | 643/1026 [00:00<00:00, 6396.12it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 5859.35it/s]
+model loaded 1.7s
+  k=9 layer 31 done 2.9s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=9 layer 32 done 1.8s
+  k=9 layer 33 done 1.6s
+  k=9 layer 34 done 1.6s
+  k=9 layer 35 done 1.6s
+  k=9 layer 36 done 1.6s
+  k=9 layer 37 done 1.6s
+  k=9 layer 38 done 1.7s
+  k=9 layer 39 done 1.9s
+k=9: top1=0.6442 top10=0.8866 mean=69.2 soft=-1.7210 total=18.2s
+scale1 init = 0.5570
+step    0 scale=1.5001 scale1=0.657 train rel=0.9988 cos=0.225 | val rel=0.9984 nr=0.008 cos=0.246 t=0.5s
+step   20 scale=1.5021 scale1=2.770 train rel=0.8900 cos=0.470 | val rel=0.9709 nr=0.071 cos=0.400 t=7.8s
+step   40 scale=1.5033 scale1=4.393 train rel=0.6185 cos=0.531 | val rel=0.8931 nr=0.209 cos=0.390 t=15.1s
+step   60 scale=1.5035 scale1=5.925 train rel=0.5075 cos=0.615 | val rel=0.8514 nr=0.319 cos=0.407 t=22.4s
+step   80 scale=1.5035 scale1=7.317 train rel=0.4503 cos=0.659 | val rel=0.8423 nr=0.418 cos=0.423 t=29.7s
+step  100 scale=1.5036 scale1=8.555 train rel=0.4142 cos=0.690 | val rel=0.8459 nr=0.494 cos=0.437 t=37.1s
+step  119 scale=1.5039 scale1=9.676 train rel=0.3888 cos=0.712 | val rel=0.8492 nr=0.544 cos=0.449 t=44.1s
+layer 30 saved best step 80: val rel_norm=0.8423 scale1=7.317
+layer 30 exam2 val: sparse rel=0.8538 cos=0.424 | combine rel=0.8499 cos=0.457
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  55%|█████▍    | 561/1026 [00:00<00:00, 5546.41it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 5414.89it/s]
+model loaded 1.7s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=10 layer 30 done 2.0s
+  k=10 layer 31 done 1.6s
+  k=10 layer 32 done 1.6s
+  k=10 layer 33 done 1.6s
+  k=10 layer 34 done 1.7s
+  k=10 layer 35 done 1.6s
+  k=10 layer 36 done 1.7s
+  k=10 layer 37 done 1.6s
+  k=10 layer 38 done 1.7s
+  k=10 layer 39 done 1.9s
+k=10: top1=0.6413 top10=0.8866 mean=71.2 soft=-1.7353 total=18.8s
+scale1 init = 0.5006
+step    0 scale=1.5001 scale1=0.601 train rel=0.9992 cos=0.184 | val rel=0.9992 nr=0.003 cos=0.232 t=0.5s
+step   20 scale=1.5021 scale1=2.719 train rel=0.9343 cos=0.487 | val rel=0.9796 nr=0.038 cos=0.400 t=7.8s
+step   40 scale=1.5034 scale1=4.586 train rel=0.6780 cos=0.527 | val rel=0.9006 nr=0.180 cos=0.409 t=15.1s
+step   60 scale=1.5037 scale1=6.143 train rel=0.5741 cos=0.605 | val rel=0.8529 nr=0.298 cos=0.416 t=22.4s
+step   80 scale=1.5039 scale1=7.585 train rel=0.5148 cos=0.653 | val rel=0.8298 nr=0.372 cos=0.429 t=29.7s
+step  100 scale=1.5042 scale1=8.907 train rel=0.4737 cos=0.687 | val rel=0.8198 nr=0.430 cos=0.442 t=37.1s
+step  119 scale=1.5046 scale1=10.087 train rel=0.4457 cos=0.709 | val rel=0.8159 nr=0.476 cos=0.453 t=44.1s
+layer 29 saved best step 119: val rel_norm=0.8159 scale1=10.087
+layer 29 exam2 val: sparse rel=0.8459 cos=0.451 | combine rel=0.8610 cos=0.458
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  47%|████▋     | 479/1026 [00:00<00:00, 4775.74it/s]Loading weights:  93%|█████████▎| 957/1026 [00:00<00:00, 3959.79it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 4022.70it/s]
+model loaded 1.6s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=11 layer 29 done 2.0s
+  k=11 layer 30 done 1.7s
+  k=11 layer 31 done 1.6s
+  k=11 layer 32 done 1.6s
+  k=11 layer 33 done 1.7s
+  k=11 layer 34 done 1.7s
+  k=11 layer 35 done 1.6s
+  k=11 layer 36 done 1.7s
+  k=11 layer 37 done 1.6s
+  k=11 layer 38 done 1.6s
+  k=11 layer 39 done 1.9s
+k=11: top1=0.6432 top10=0.8866 mean=70.6 soft=-1.7319 total=20.4s
+scale1 init = 0.4623
+step    0 scale=1.5001 scale1=0.562 train rel=0.9995 cos=0.166 | val rel=0.9995 nr=0.005 cos=0.215 t=0.5s
+step   20 scale=1.5021 scale1=2.682 train rel=0.9603 cos=0.465 | val rel=0.9875 nr=0.026 cos=0.366 t=7.8s
+step   40 scale=1.5038 scale1=4.813 train rel=0.6952 cos=0.503 | val rel=0.9188 nr=0.166 cos=0.390 t=15.1s
+step   60 scale=1.5040 scale1=6.596 train rel=0.5801 cos=0.588 | val rel=0.8673 nr=0.264 cos=0.400 t=22.4s
+step   80 scale=1.5044 scale1=8.288 train rel=0.5143 cos=0.640 | val rel=0.8378 nr=0.348 cos=0.417 t=29.7s
+step  100 scale=1.5048 scale1=9.806 train rel=0.4716 cos=0.675 | val rel=0.8179 nr=0.405 cos=0.433 t=37.1s
+step  119 scale=1.5054 scale1=11.133 train rel=0.4406 cos=0.700 | val rel=0.8082 nr=0.452 cos=0.445 t=44.1s
+layer 28 saved best step 119: val rel_norm=0.8082 scale1=11.133
+layer 28 exam2 val: sparse rel=0.8204 cos=0.443 | combine rel=0.8491 cos=0.440
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  56%|█████▋    | 579/1026 [00:00<00:00, 5776.73it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 5155.70it/s]
+model loaded 1.6s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=12 layer 28 done 2.0s
+  k=12 layer 29 done 1.7s
+  k=12 layer 30 done 1.6s
+  k=12 layer 31 done 1.6s
+  k=12 layer 32 done 1.6s
+  k=12 layer 33 done 1.6s
+  k=12 layer 34 done 1.6s
+  k=12 layer 35 done 1.6s
+  k=12 layer 36 done 1.6s
+  k=12 layer 37 done 1.6s
+  k=12 layer 38 done 1.6s
+  k=12 layer 39 done 1.9s
+k=12: top1=0.6442 top10=0.8827 mean=69.3 soft=-1.7327 total=21.8s
+scale1 init = 0.4833
+step    0 scale=1.5001 scale1=0.583 train rel=0.9980 cos=0.147 | val rel=0.9992 nr=0.002 cos=0.220 t=0.5s
+step   20 scale=1.5021 scale1=2.703 train rel=0.9657 cos=0.413 | val rel=0.9819 nr=0.033 cos=0.378 t=7.8s
+step   40 scale=1.5036 scale1=4.840 train rel=0.7753 cos=0.461 | val rel=0.9115 nr=0.171 cos=0.406 t=15.1s
+step   60 scale=1.5042 scale1=6.711 train rel=0.6924 cos=0.547 | val rel=0.8728 nr=0.326 cos=0.401 t=22.4s
+step   80 scale=1.5045 scale1=8.258 train rel=0.6484 cos=0.601 | val rel=0.8592 nr=0.421 cos=0.420 t=29.7s
+step  100 scale=1.5047 scale1=9.746 train rel=0.5248 cos=0.639 | val rel=0.8649 nr=0.503 cos=0.434 t=37.1s
+step  119 scale=1.5052 scale1=11.198 train rel=0.4908 cos=0.667 | val rel=0.8738 nr=0.564 cos=0.446 t=44.0s
+layer 27 saved best step 80: val rel_norm=0.8592 scale1=8.258
+layer 27 exam2 val: sparse rel=0.8608 cos=0.419 | combine rel=0.8879 cos=0.413
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  50%|█████     | 513/1026 [00:00<00:00, 5094.21it/s]Loading weights: 100%|█████████▉| 1023/1026 [00:00<00:00, 4395.98it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 4487.90it/s]
+model loaded 1.6s
+  k=13 layer 27 done 1.8s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=13 layer 28 done 1.8s
+  k=13 layer 29 done 1.6s
+  k=13 layer 30 done 1.6s
+  k=13 layer 31 done 1.6s
+  k=13 layer 32 done 1.6s
+  k=13 layer 33 done 1.6s
+  k=13 layer 34 done 1.6s
+  k=13 layer 35 done 1.6s
+  k=13 layer 36 done 1.6s
+  k=13 layer 37 done 1.6s
+  k=13 layer 38 done 1.6s
+  k=13 layer 39 done 1.9s
+k=13: top1=0.6432 top10=0.8807 mean=71.6 soft=-1.7320 total=23.4s
+scale1 init = 0.4415
+step    0 scale=1.5001 scale1=0.542 train rel=0.9994 cos=0.150 | val rel=0.9993 nr=0.002 cos=0.185 t=0.5s
+step   20 scale=1.5021 scale1=2.667 train rel=0.9508 cos=0.354 | val rel=0.9846 nr=0.025 cos=0.288 t=7.8s
+step   40 scale=1.5036 scale1=4.750 train rel=0.7313 cos=0.439 | val rel=0.9100 nr=0.160 cos=0.353 t=15.1s
+step   60 scale=1.5040 scale1=6.383 train rel=0.6306 cos=0.516 | val rel=0.8561 nr=0.258 cos=0.389 t=22.4s
+step   80 scale=1.5044 scale1=7.890 train rel=0.5707 cos=0.569 | val rel=0.8213 nr=0.321 cos=0.416 t=29.8s
+step  100 scale=1.5050 scale1=9.281 train rel=0.5289 cos=0.607 | val rel=0.7996 nr=0.371 cos=0.431 t=37.1s
+step  119 scale=1.5057 scale1=10.507 train rel=0.4969 cos=0.636 | val rel=0.7865 nr=0.408 cos=0.443 t=44.1s
+layer 26 saved best step 119: val rel_norm=0.7865 scale1=10.507
+layer 26 exam2 val: sparse rel=0.7695 cos=0.444 | combine rel=0.7947 cos=0.438
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  65%|██████▍   | 664/1026 [00:00<00:00, 6598.46it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 6390.39it/s]
+model loaded 1.7s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=14 layer 26 done 2.5s
+  k=14 layer 27 done 1.6s
+  k=14 layer 28 done 1.6s
+  k=14 layer 29 done 1.6s
+  k=14 layer 30 done 1.6s
+  k=14 layer 31 done 1.6s
+  k=14 layer 32 done 1.6s
+  k=14 layer 33 done 1.6s
+  k=14 layer 34 done 1.6s
+  k=14 layer 35 done 1.6s
+  k=14 layer 36 done 1.6s
+  k=14 layer 37 done 1.6s
+  k=14 layer 38 done 1.6s
+  k=14 layer 39 done 1.9s
+k=14: top1=0.6393 top10=0.8798 mean=73.3 soft=-1.7391 total=25.3s
+scale1 init = 0.4725
+step    0 scale=1.5001 scale1=0.572 train rel=0.9996 cos=0.111 | val rel=0.9995 nr=0.002 cos=0.136 t=0.5s
+step   20 scale=1.5021 scale1=2.686 train rel=0.9745 cos=0.366 | val rel=0.9813 nr=0.044 cos=0.299 t=7.8s
+step   40 scale=1.5036 scale1=4.275 train rel=0.7951 cos=0.424 | val rel=0.8864 nr=0.229 cos=0.368 t=15.1s
+step   60 scale=1.5041 scale1=5.784 train rel=0.6783 cos=0.511 | val rel=0.8267 nr=0.384 cos=0.383 t=22.4s
+step   80 scale=1.5044 scale1=7.260 train rel=0.6100 cos=0.570 | val rel=0.8008 nr=0.472 cos=0.409 t=29.8s
+step  100 scale=1.5047 scale1=8.605 train rel=0.5630 cos=0.611 | val rel=0.7820 nr=0.521 cos=0.428 t=37.1s
+step  119 scale=1.5051 scale1=9.771 train rel=0.5285 cos=0.640 | val rel=0.7699 nr=0.557 cos=0.442 t=44.1s
+layer 25 saved best step 119: val rel_norm=0.7699 scale1=9.771
+layer 25 exam2 val: sparse rel=0.7914 cos=0.443 | combine rel=0.8012 cos=0.462
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  56%|█████▌    | 572/1026 [00:00<00:00, 5715.17it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 4955.69it/s]
+model loaded 1.6s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=15 layer 25 done 3.3s
+  k=15 layer 26 done 1.7s
+  k=15 layer 27 done 1.5s
+  k=15 layer 28 done 1.6s
+  k=15 layer 29 done 1.6s
+  k=15 layer 30 done 1.6s
+  k=15 layer 31 done 1.5s
+  k=15 layer 32 done 1.6s
+  k=15 layer 33 done 1.6s
+  k=15 layer 34 done 1.6s
+  k=15 layer 35 done 1.6s
+  k=15 layer 36 done 1.6s
+  k=15 layer 37 done 1.6s
+  k=15 layer 38 done 1.6s
+  k=15 layer 39 done 1.9s
+k=15: top1=0.6422 top10=0.8768 mean=72.3 soft=-1.7415 total=27.5s
+scale1 init = 0.4554
+step    0 scale=1.5001 scale1=0.555 train rel=0.9995 cos=0.121 | val rel=0.9997 nr=0.002 cos=0.082 t=0.5s
+step   20 scale=1.5021 scale1=2.673 train rel=0.9600 cos=0.363 | val rel=0.9857 nr=0.023 cos=0.210 t=7.8s
+step   40 scale=1.5032 scale1=4.201 train rel=0.7360 cos=0.432 | val rel=0.9023 nr=0.180 cos=0.276 t=15.1s
+step   60 scale=1.5036 scale1=5.622 train rel=0.6357 cos=0.514 | val rel=0.8570 nr=0.279 cos=0.302 t=22.4s
+step   80 scale=1.5040 scale1=7.124 train rel=0.5762 cos=0.570 | val rel=0.8305 nr=0.343 cos=0.321 t=29.7s
+step  100 scale=1.5045 scale1=8.516 train rel=0.5328 cos=0.610 | val rel=0.8110 nr=0.387 cos=0.336 t=37.1s
+step  119 scale=1.5051 scale1=9.770 train rel=0.5015 cos=0.639 | val rel=0.8013 nr=0.418 cos=0.345 t=44.0s
+layer 24 saved best step 119: val rel_norm=0.8013 scale1=9.770
+layer 24 exam2 val: sparse rel=0.8060 cos=0.347 | combine rel=0.8421 cos=0.353
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  55%|█████▍    | 562/1026 [00:00<00:00, 5572.72it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 4984.88it/s]
+model loaded 1.7s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=16 layer 24 done 2.1s
+  k=16 layer 25 done 1.6s
+  k=16 layer 26 done 1.6s
+  k=16 layer 27 done 1.6s
+  k=16 layer 28 done 1.6s
+  k=16 layer 29 done 1.6s
+  k=16 layer 30 done 1.6s
+  k=16 layer 31 done 1.6s
+  k=16 layer 32 done 1.6s
+  k=16 layer 33 done 1.7s
+  k=16 layer 34 done 1.6s
+  k=16 layer 35 done 1.6s
+  k=16 layer 36 done 1.6s
+  k=16 layer 37 done 1.6s
+  k=16 layer 38 done 1.6s
+  k=16 layer 39 done 1.9s
+k=16: top1=0.6461 top10=0.8768 mean=72.8 soft=-1.7413 total=28.4s
+scale1 init = 0.4349
+step    0 scale=1.5001 scale1=0.535 train rel=0.9997 cos=0.114 | val rel=0.9995 nr=0.001 cos=0.165 t=0.5s
+step   20 scale=1.5021 scale1=2.662 train rel=0.9737 cos=0.408 | val rel=0.9915 nr=0.022 cos=0.286 t=7.8s
+step   40 scale=1.5036 scale1=4.711 train rel=0.7701 cos=0.448 | val rel=0.9508 nr=0.129 cos=0.324 t=15.1s
+step   60 scale=1.5038 scale1=6.291 train rel=0.6602 cos=0.537 | val rel=0.9268 nr=0.207 cos=0.337 t=22.4s
+step   80 scale=1.5042 scale1=7.880 train rel=0.5940 cos=0.594 | val rel=0.9093 nr=0.261 cos=0.353 t=29.7s
+step  100 scale=1.5048 scale1=9.338 train rel=0.5482 cos=0.632 | val rel=0.8950 nr=0.300 cos=0.367 t=37.0s
+step  119 scale=1.5054 scale1=10.636 train rel=0.5137 cos=0.660 | val rel=0.8839 nr=0.327 cos=0.376 t=44.0s
+layer 23 saved best step 119: val rel_norm=0.8839 scale1=10.636
+layer 23 exam2 val: sparse rel=0.8781 cos=0.372 | combine rel=0.9213 cos=0.367
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  53%|█████▎    | 545/1026 [00:00<00:00, 5438.06it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 4628.44it/s]
+model loaded 1.6s
+  k=17 layer 23 done 1.8s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=17 layer 24 done 1.7s
+  k=17 layer 25 done 1.6s
+  k=17 layer 26 done 1.6s
+  k=17 layer 27 done 1.6s
+  k=17 layer 28 done 1.6s
+  k=17 layer 29 done 1.6s
+  k=17 layer 30 done 1.6s
+  k=17 layer 31 done 1.6s
+  k=17 layer 32 done 1.6s
+  k=17 layer 33 done 1.6s
+  k=17 layer 34 done 1.6s
+  k=17 layer 35 done 1.6s
+  k=17 layer 36 done 1.6s
+  k=17 layer 37 done 1.6s
+  k=17 layer 38 done 1.6s
+  k=17 layer 39 done 1.9s
+k=17: top1=0.6442 top10=0.8788 mean=72.2 soft=-1.7387 total=29.6s
+scale1 init = 0.4254
+step    0 scale=1.5001 scale1=0.525 train rel=0.9991 cos=0.147 | val rel=0.9993 nr=0.005 cos=0.190 t=0.4s
+step   20 scale=1.5021 scale1=2.657 train rel=0.9599 cos=0.401 | val rel=0.9842 nr=0.035 cos=0.308 t=7.8s
+step   40 scale=1.5044 scale1=5.056 train rel=0.6055 cos=0.466 | val rel=0.9077 nr=0.197 cos=0.340 t=15.1s
+step   60 scale=1.5056 scale1=6.949 train rel=0.4656 cos=0.555 | val rel=0.8625 nr=0.302 cos=0.366 t=22.4s
+step   80 scale=1.5061 scale1=7.835 train rel=0.4143 cos=0.605 | val rel=0.8464 nr=0.349 cos=0.388 t=29.7s
+step  100 scale=1.5067 scale1=8.473 train rel=0.3847 cos=0.636 | val rel=0.8382 nr=0.388 cos=0.398 t=37.0s
+step  119 scale=1.5072 scale1=9.147 train rel=0.3648 cos=0.659 | val rel=0.8322 nr=0.415 cos=0.405 t=44.0s
+layer 22 saved best step 119: val rel_norm=0.8322 scale1=9.147
+layer 22 exam2 val: sparse rel=0.8346 cos=0.404 | combine rel=0.8521 cos=0.414
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  65%|██████▌   | 671/1026 [00:00<00:00, 6670.56it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 6635.53it/s]
+model loaded 1.5s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=18 layer 22 done 2.2s
+  k=18 layer 23 done 1.6s
+  k=18 layer 24 done 1.6s
+  k=18 layer 25 done 1.6s
+  k=18 layer 26 done 1.6s
+  k=18 layer 27 done 1.6s
+  k=18 layer 28 done 1.6s
+  k=18 layer 29 done 1.6s
+  k=18 layer 30 done 1.6s
+  k=18 layer 31 done 1.6s
+  k=18 layer 32 done 1.6s
+  k=18 layer 33 done 1.6s
+  k=18 layer 34 done 1.6s
+  k=18 layer 35 done 1.6s
+  k=18 layer 36 done 1.6s
+  k=18 layer 37 done 1.6s
+  k=18 layer 38 done 1.6s
+  k=18 layer 39 done 1.9s
+k=18: top1=0.6422 top10=0.8798 mean=71.0 soft=-1.7491 total=31.0s
+scale1 init = 0.4990
+step    0 scale=1.5001 scale1=0.599 train rel=0.9991 cos=0.134 | val rel=0.9990 nr=0.003 cos=0.165 t=0.4s
+step   20 scale=1.5021 scale1=2.719 train rel=0.9383 cos=0.369 | val rel=0.9703 nr=0.060 cos=0.316 t=7.8s
+step   40 scale=1.5030 scale1=4.144 train rel=0.7162 cos=0.473 | val rel=0.8806 nr=0.282 cos=0.395 t=15.1s
+step   60 scale=1.5032 scale1=5.262 train rel=0.6287 cos=0.546 | val rel=0.8501 nr=0.388 cos=0.426 t=22.4s
+step   80 scale=1.5034 scale1=6.497 train rel=0.5762 cos=0.594 | val rel=0.8451 nr=0.471 cos=0.443 t=29.7s
+step  100 scale=1.5037 scale1=7.676 train rel=0.5373 cos=0.628 | val rel=0.8475 nr=0.530 cos=0.455 t=37.0s
+step  119 scale=1.5042 scale1=8.770 train rel=0.5069 cos=0.653 | val rel=0.8505 nr=0.573 cos=0.462 t=44.0s
+layer 21 saved best step 80: val rel_norm=0.8451 scale1=6.497
+layer 21 exam2 val: sparse rel=0.8532 cos=0.448 | combine rel=0.8429 cos=0.470
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  63%|██████▎   | 642/1026 [00:00<00:00, 6415.22it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 5550.12it/s]
+model loaded 1.6s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=19 layer 21 done 3.2s
+  k=19 layer 22 done 1.8s
+  k=19 layer 23 done 1.5s
+  k=19 layer 24 done 1.6s
+  k=19 layer 25 done 1.6s
+  k=19 layer 26 done 1.6s
+  k=19 layer 27 done 1.6s
+  k=19 layer 28 done 1.6s
+  k=19 layer 29 done 1.6s
+  k=19 layer 30 done 1.6s
+  k=19 layer 31 done 1.5s
+  k=19 layer 32 done 1.6s
+  k=19 layer 33 done 1.6s
+  k=19 layer 34 done 1.6s
+  k=19 layer 35 done 1.6s
+  k=19 layer 36 done 1.6s
+  k=19 layer 37 done 1.6s
+  k=19 layer 38 done 1.6s
+  k=19 layer 39 done 1.9s
+k=19: top1=0.6452 top10=0.8778 mean=72.8 soft=-1.7494 total=33.7s
+scale1 init = 0.5526
+step    0 scale=1.5001 scale1=0.653 train rel=0.9988 cos=0.154 | val rel=0.9981 nr=0.004 cos=0.142 t=0.5s
+step   20 scale=1.5021 scale1=2.779 train rel=0.9067 cos=0.395 | val rel=0.9088 nr=0.205 cos=0.281 t=7.8s
+step   40 scale=1.5032 scale1=3.482 train rel=0.6283 cos=0.509 | val rel=0.7837 nr=0.419 cos=0.358 t=15.1s
+step   60 scale=1.5036 scale1=4.143 train rel=0.5308 cos=0.576 | val rel=0.7382 nr=0.533 cos=0.399 t=22.4s
+step   80 scale=1.5037 scale1=5.061 train rel=0.4804 cos=0.617 | val rel=0.7084 nr=0.608 cos=0.423 t=29.7s
+step  100 scale=1.5039 scale1=6.017 train rel=0.4474 cos=0.646 | val rel=0.6843 nr=0.665 cos=0.443 t=37.0s
+step  119 scale=1.5043 scale1=6.942 train rel=0.4227 cos=0.669 | val rel=0.6769 nr=0.711 cos=0.456 t=44.0s
+layer 20 saved best step 119: val rel_norm=0.6769 scale1=6.942
+layer 20 exam2 val: sparse rel=0.6906 cos=0.465 | combine rel=0.6417 cos=0.531
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  48%|████▊     | 489/1026 [00:00<00:00, 4888.30it/s]Loading weights:  95%|█████████▌| 978/1026 [00:00<00:00, 3940.61it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 4022.64it/s]
+model loaded 1.8s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=20 layer 20 done 3.3s
+  k=20 layer 21 done 1.6s
+  k=20 layer 22 done 1.6s
+  k=20 layer 23 done 1.6s
+  k=20 layer 24 done 1.6s
+  k=20 layer 25 done 1.6s
+  k=20 layer 26 done 1.6s
+  k=20 layer 27 done 1.6s
+  k=20 layer 28 done 1.6s
+  k=20 layer 29 done 1.6s
+  k=20 layer 30 done 1.6s
+  k=20 layer 31 done 1.6s
+  k=20 layer 32 done 1.6s
+  k=20 layer 33 done 1.6s
+  k=20 layer 34 done 1.6s
+  k=20 layer 35 done 1.6s
+  k=20 layer 36 done 1.6s
+  k=20 layer 37 done 1.6s
+  k=20 layer 38 done 1.8s
+  k=20 layer 39 done 2.8s
+k=20: top1=0.6461 top10=0.8778 mean=76.9 soft=-1.7613 total=36.8s
+scale1 init = 0.4584
+step    0 scale=1.5001 scale1=0.558 train rel=0.9994 cos=0.142 | val rel=0.9992 nr=0.002 cos=0.204 t=0.5s
+step   20 scale=1.5021 scale1=2.685 train rel=0.9548 cos=0.395 | val rel=0.9819 nr=0.027 cos=0.298 t=7.8s
+step   40 scale=1.5035 scale1=4.634 train rel=0.7190 cos=0.474 | val rel=0.9021 nr=0.192 cos=0.362 t=15.1s
+step   60 scale=1.5036 scale1=6.061 train rel=0.6079 cos=0.559 | val rel=0.8499 nr=0.273 cos=0.400 t=22.5s
+step   80 scale=1.5039 scale1=7.463 train rel=0.5461 cos=0.613 | val rel=0.8193 nr=0.355 cos=0.427 t=29.8s
+step  100 scale=1.5044 scale1=8.787 train rel=0.5017 cos=0.652 | val rel=0.7968 nr=0.398 cos=0.446 t=37.2s
+step  119 scale=1.5051 scale1=9.978 train rel=0.4675 cos=0.680 | val rel=0.7825 nr=0.435 cos=0.459 t=44.1s
+layer 19 saved best step 119: val rel_norm=0.7825 scale1=9.978
+layer 19 exam2 val: sparse rel=0.7718 cos=0.463 | combine rel=0.7994 cos=0.447
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  47%|████▋     | 481/1026 [00:00<00:00, 4794.07it/s]Loading weights:  94%|█████████▎| 961/1026 [00:00<00:00, 3989.72it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 4103.56it/s]
+model loaded 1.9s
+  k=21 layer 19 done 1.8s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=21 layer 20 done 1.8s
+  k=21 layer 21 done 1.6s
+  k=21 layer 22 done 1.6s
+  k=21 layer 23 done 1.6s
+  k=21 layer 24 done 1.6s
+  k=21 layer 25 done 1.6s
+  k=21 layer 26 done 1.6s
+  k=21 layer 27 done 1.6s
+  k=21 layer 28 done 1.6s
+  k=21 layer 29 done 1.6s
+  k=21 layer 30 done 1.6s
+  k=21 layer 31 done 1.6s
+  k=21 layer 32 done 1.6s
+  k=21 layer 33 done 1.6s
+  k=21 layer 34 done 1.6s
+  k=21 layer 35 done 1.6s
+  k=21 layer 36 done 1.8s
+  k=21 layer 37 done 2.1s
+  k=21 layer 38 done 2.3s
+  k=21 layer 39 done 2.2s
+k=21: top1=0.6422 top10=0.8749 mean=76.0 soft=-1.7704 total=37.8s
+scale1 init = 0.4180
+step    0 scale=1.5001 scale1=0.518 train rel=0.9967 cos=0.206 | val rel=0.9993 nr=0.002 cos=0.194 t=0.5s
+step   20 scale=1.5022 scale1=2.647 train rel=0.8962 cos=0.416 | val rel=0.9828 nr=0.030 cos=0.278 t=7.8s
+step   40 scale=1.5038 scale1=4.460 train rel=0.6276 cos=0.491 | val rel=0.9102 nr=0.195 cos=0.332 t=15.1s
+step   60 scale=1.5043 scale1=5.567 train rel=0.5149 cos=0.570 | val rel=0.8645 nr=0.275 cos=0.373 t=22.5s
+step   80 scale=1.5050 scale1=6.566 train rel=0.4633 cos=0.622 | val rel=0.8364 nr=0.333 cos=0.399 t=29.8s
+step  100 scale=1.5057 scale1=7.363 train rel=0.4350 cos=0.656 | val rel=0.8184 nr=0.367 cos=0.416 t=37.2s
+step  119 scale=1.5065 scale1=7.936 train rel=0.4163 cos=0.679 | val rel=0.8075 nr=0.393 cos=0.426 t=44.1s
+layer 18 saved best step 119: val rel_norm=0.8075 scale1=7.936
+layer 18 exam2 val: sparse rel=0.7947 cos=0.428 | combine rel=0.8212 cos=0.421
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  55%|█████▍    | 561/1026 [00:00<00:00, 5560.87it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 5047.77it/s]
+model loaded 1.9s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=22 layer 18 done 2.0s
+  k=22 layer 19 done 1.6s
+  k=22 layer 20 done 1.6s
+  k=22 layer 21 done 1.6s
+  k=22 layer 22 done 1.6s
+  k=22 layer 23 done 1.6s
+  k=22 layer 24 done 1.6s
+  k=22 layer 25 done 1.6s
+  k=22 layer 26 done 1.6s
+  k=22 layer 27 done 1.6s
+  k=22 layer 28 done 1.8s
+  k=22 layer 29 done 1.8s
+  k=22 layer 30 done 1.8s
+  k=22 layer 31 done 1.9s
+  k=22 layer 32 done 1.9s
+  k=22 layer 33 done 2.1s
+  k=22 layer 34 done 1.8s
+  k=22 layer 35 done 1.8s
+  k=22 layer 36 done 1.6s
+  k=22 layer 37 done 2.0s
+  k=22 layer 38 done 1.9s
+  k=22 layer 39 done 2.1s
+k=22: top1=0.6413 top10=0.8719 mean=74.5 soft=-1.7815 total=41.0s
+scale1 init = 0.3880
+step    0 scale=1.5001 scale1=0.488 train rel=0.9996 cos=0.122 | val rel=0.9996 nr=0.001 cos=0.138 t=0.5s
+step   20 scale=1.5022 scale1=2.618 train rel=0.9688 cos=0.361 | val rel=0.9919 nr=0.016 cos=0.245 t=7.8s
+step   40 scale=1.5040 scale1=4.548 train rel=0.7693 cos=0.436 | val rel=0.9405 nr=0.134 cos=0.312 t=15.1s
+step   60 scale=1.5049 scale1=5.360 train rel=0.6542 cos=0.518 | val rel=0.9030 nr=0.213 cos=0.339 t=22.5s
+step   80 scale=1.5062 scale1=5.867 train rel=0.5946 cos=0.570 | val rel=0.8833 nr=0.265 cos=0.354 t=29.8s
+step  100 scale=1.5073 scale1=6.658 train rel=0.5603 cos=0.602 | val rel=0.8702 nr=0.321 cos=0.362 t=37.2s
+step  119 scale=1.5075 scale1=8.205 train rel=0.5218 cos=0.632 | val rel=0.8592 nr=0.368 cos=0.372 t=44.1s
+layer 17 saved best step 119: val rel_norm=0.8592 scale1=8.205
+layer 17 exam2 val: sparse rel=0.8566 cos=0.371 | combine rel=0.8965 cos=0.369
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  53%|█████▎    | 547/1026 [00:00<00:00, 5421.08it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 4672.83it/s]
+model loaded 1.6s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=23 layer 17 done 2.0s
+  k=23 layer 18 done 1.7s
+  k=23 layer 19 done 1.6s
+  k=23 layer 20 done 1.8s
+  k=23 layer 21 done 1.8s
+  k=23 layer 22 done 1.8s
+  k=23 layer 23 done 1.8s
+  k=23 layer 24 done 1.8s
+  k=23 layer 25 done 1.8s
+  k=23 layer 26 done 1.9s
+  k=23 layer 27 done 1.8s
+  k=23 layer 28 done 1.6s
+  k=23 layer 29 done 1.6s
+  k=23 layer 30 done 1.6s
+  k=23 layer 31 done 1.6s
+  k=23 layer 32 done 1.6s
+  k=23 layer 33 done 1.6s
+  k=23 layer 34 done 1.6s
+  k=23 layer 35 done 1.6s
+  k=23 layer 36 done 1.6s
+  k=23 layer 37 done 1.9s
+  k=23 layer 38 done 2.3s
+  k=23 layer 39 done 2.9s
+k=23: top1=0.6403 top10=0.8749 mean=74.5 soft=-1.7899 total=42.9s
+scale1 init = 0.3815
+step    0 scale=1.5001 scale1=0.481 train rel=0.9996 cos=0.134 | val rel=0.9995 nr=0.001 cos=0.166 t=0.5s
+step   20 scale=1.5021 scale1=2.604 train rel=0.9732 cos=0.383 | val rel=0.9849 nr=0.023 cos=0.272 t=7.8s
+step   40 scale=1.5039 scale1=4.073 train rel=0.7756 cos=0.453 | val rel=0.8948 nr=0.179 cos=0.348 t=15.1s
+step   60 scale=1.5050 scale1=5.301 train rel=0.6537 cos=0.530 | val rel=0.8204 nr=0.423 cos=0.386 t=22.5s
+step   80 scale=1.5054 scale1=6.848 train rel=0.5858 cos=0.587 | val rel=0.7893 nr=0.538 cos=0.413 t=29.8s
+step  100 scale=1.5058 scale1=8.323 train rel=0.5382 cos=0.627 | val rel=0.7771 nr=0.613 cos=0.429 t=37.2s
+step  119 scale=1.5063 scale1=9.583 train rel=0.5029 cos=0.657 | val rel=0.7681 nr=0.646 cos=0.441 t=44.1s
+layer 16 saved best step 119: val rel_norm=0.7681 scale1=9.583
+layer 16 exam2 val: sparse rel=0.8411 cos=0.441 | combine rel=0.8602 cos=0.439
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  70%|███████   | 722/1026 [00:00<00:00, 7179.54it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 6770.97it/s]
+model loaded 1.7s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=24 layer 16 done 2.0s
+  k=24 layer 17 done 1.8s
+  k=24 layer 18 done 1.8s
+  k=24 layer 19 done 1.7s
+  k=24 layer 20 done 1.6s
+  k=24 layer 21 done 1.5s
+  k=24 layer 22 done 1.6s
+  k=24 layer 23 done 1.5s
+  k=24 layer 24 done 1.6s
+  k=24 layer 25 done 1.6s
+  k=24 layer 26 done 1.6s
+  k=24 layer 27 done 1.5s
+  k=24 layer 28 done 1.6s
+  k=24 layer 29 done 1.5s
+  k=24 layer 30 done 1.5s
+  k=24 layer 31 done 1.5s
+  k=24 layer 32 done 1.6s
+  k=24 layer 33 done 1.6s
+  k=24 layer 34 done 1.6s
+  k=24 layer 35 done 1.9s
+  k=24 layer 36 done 3.1s
+  k=24 layer 37 done 2.7s
+  k=24 layer 38 done 2.0s
+  k=24 layer 39 done 2.2s
+k=24: top1=0.6383 top10=0.8739 mean=75.1 soft=-1.7931 total=44.4s
+scale1 init = 0.4129
+step    0 scale=1.5001 scale1=0.513 train rel=0.9985 cos=0.139 | val rel=0.9993 nr=0.002 cos=0.171 t=0.5s
+step   20 scale=1.5021 scale1=2.646 train rel=0.9693 cos=0.376 | val rel=0.9860 nr=0.025 cos=0.267 t=7.8s
+step   40 scale=1.5039 scale1=4.842 train rel=0.7566 cos=0.462 | val rel=0.9106 nr=0.171 cos=0.344 t=15.1s
+step   60 scale=1.5043 scale1=6.493 train rel=0.6239 cos=0.552 | val rel=0.8630 nr=0.270 cos=0.380 t=22.5s
+step   80 scale=1.5048 scale1=8.126 train rel=0.5491 cos=0.610 | val rel=0.8335 nr=0.332 cos=0.403 t=29.8s
+step  100 scale=1.5056 scale1=9.659 train rel=0.5005 cos=0.651 | val rel=0.8167 nr=0.382 cos=0.419 t=37.2s
+step  119 scale=1.5066 scale1=11.028 train rel=0.4641 cos=0.680 | val rel=0.8054 nr=0.416 cos=0.431 t=44.2s
+layer 15 saved best step 119: val rel_norm=0.8054 scale1=11.028
+layer 15 exam2 val: sparse rel=0.7996 cos=0.433 | combine rel=0.8332 cos=0.416
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  58%|█████▊    | 594/1026 [00:00<00:00, 5930.01it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 5677.35it/s]
+model loaded 1.6s
+  k=25 layer 15 done 3.0s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=25 layer 16 done 1.9s
+  k=25 layer 17 done 1.6s
+  k=25 layer 18 done 1.6s
+  k=25 layer 19 done 1.8s
+  k=25 layer 20 done 1.6s
+  k=25 layer 21 done 1.6s
+  k=25 layer 22 done 1.6s
+  k=25 layer 23 done 1.6s
+  k=25 layer 24 done 1.6s
+  k=25 layer 25 done 1.6s
+  k=25 layer 26 done 1.6s
+  k=25 layer 27 done 1.6s
+  k=25 layer 28 done 2.1s
+  k=25 layer 29 done 2.7s
+  k=25 layer 30 done 2.5s
+  k=25 layer 31 done 1.6s
+  k=25 layer 32 done 1.6s
+  k=25 layer 33 done 1.6s
+  k=25 layer 34 done 1.6s
+  k=25 layer 35 done 3.4s
+  k=25 layer 36 done 2.0s
+  k=25 layer 37 done 2.0s
+  k=25 layer 38 done 2.0s
+  k=25 layer 39 done 2.3s
+k=25: top1=0.6364 top10=0.8749 mean=75.4 soft=-1.7911 total=50.0s
+scale1 init = 0.3976
+step    0 scale=1.5001 scale1=0.498 train rel=0.9991 cos=0.203 | val rel=0.9991 nr=0.002 cos=0.194 t=0.5s
+step   20 scale=1.5021 scale1=2.632 train rel=0.9651 cos=0.350 | val rel=0.9792 nr=0.038 cos=0.266 t=7.8s
+step   40 scale=1.5039 scale1=4.809 train rel=0.7209 cos=0.454 | val rel=0.8920 nr=0.204 cos=0.339 t=15.1s
+step   60 scale=1.5044 scale1=6.180 train rel=0.5995 cos=0.546 | val rel=0.8406 nr=0.305 cos=0.388 t=22.5s
+step   80 scale=1.5049 scale1=7.402 train rel=0.5329 cos=0.602 | val rel=0.8123 nr=0.362 cos=0.420 t=29.8s
+step  100 scale=1.5056 scale1=8.574 train rel=0.4883 cos=0.640 | val rel=0.7899 nr=0.404 cos=0.441 t=37.2s
+step  119 scale=1.5064 scale1=9.645 train rel=0.4560 cos=0.669 | val rel=0.7770 nr=0.437 cos=0.454 t=44.1s
+layer 14 saved best step 119: val rel_norm=0.7770 scale1=9.645
+layer 14 exam2 val: sparse rel=0.7730 cos=0.460 | combine rel=0.7830 cos=0.465
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  55%|█████▍    | 561/1026 [00:00<00:00, 5544.19it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 4425.24it/s]
+model loaded 1.6s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=26 layer 14 done 2.0s
+  k=26 layer 15 done 1.8s
+  k=26 layer 16 done 1.7s
+  k=26 layer 17 done 1.6s
+  k=26 layer 18 done 1.7s
+  k=26 layer 19 done 1.6s
+  k=26 layer 20 done 1.6s
+  k=26 layer 21 done 1.6s
+  k=26 layer 22 done 1.6s
+  k=26 layer 23 done 2.6s
+  k=26 layer 24 done 2.7s
+  k=26 layer 25 done 2.6s
+  k=26 layer 26 done 2.1s
+  k=26 layer 27 done 1.6s
+  k=26 layer 28 done 1.6s
+  k=26 layer 29 done 1.6s
+  k=26 layer 30 done 1.6s
+  k=26 layer 31 done 1.6s
+  k=26 layer 32 done 2.1s
+  k=26 layer 33 done 4.3s
+  k=26 layer 34 done 2.0s
+  k=26 layer 35 done 2.0s
+  k=26 layer 36 done 2.0s
+  k=26 layer 37 done 2.0s
+  k=26 layer 38 done 2.5s
+  k=26 layer 39 done 4.4s
+k=26: top1=0.6325 top10=0.8729 mean=76.9 soft=-1.7979 total=56.0s
+scale1 init = 0.4274
+step    0 scale=1.5001 scale1=0.527 train rel=0.9994 cos=0.130 | val rel=0.9994 nr=0.002 cos=0.156 t=0.5s
+step   20 scale=1.5021 scale1=2.657 train rel=0.9724 cos=0.337 | val rel=0.9803 nr=0.030 cos=0.235 t=7.8s
+step   40 scale=1.5037 scale1=4.698 train rel=0.7728 cos=0.442 | val rel=0.8459 nr=0.332 cos=0.322 t=15.1s
+step   60 scale=1.5041 scale1=6.001 train rel=0.6571 cos=0.532 | val rel=0.7516 nr=0.435 cos=0.381 t=22.5s
+step   80 scale=1.5044 scale1=7.422 train rel=0.5901 cos=0.590 | val rel=0.6968 nr=0.525 cos=0.421 t=29.8s
+step  100 scale=1.5049 scale1=8.794 train rel=0.5417 cos=0.630 | val rel=0.6689 nr=0.578 cos=0.443 t=37.1s
+step  119 scale=1.5056 scale1=10.039 train rel=0.5054 cos=0.660 | val rel=0.6534 nr=0.617 cos=0.459 t=44.1s
+layer 13 saved best step 119: val rel_norm=0.6534 scale1=10.039
+layer 13 exam2 val: sparse rel=0.6508 cos=0.466 | combine rel=0.6243 cos=0.489
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  26%|██▌       | 263/1026 [00:00<00:00, 2613.39it/s]Loading weights:  51%|█████     | 525/1026 [00:00<00:00, 2487.02it/s]Loading weights:  76%|███████▌  | 775/1026 [00:00<00:00, 2487.15it/s]Loading weights: 100%|█████████▉| 1024/1026 [00:00<00:00, 2473.99it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 2488.49it/s]
+model loaded 2.7s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=27 layer 13 done 2.0s
+  k=27 layer 14 done 1.8s
+  k=27 layer 15 done 1.6s
+  k=27 layer 16 done 1.7s
+  k=27 layer 17 done 1.7s
+  k=27 layer 18 done 2.7s
+  k=27 layer 19 done 2.3s
+  k=27 layer 20 done 2.1s
+  k=27 layer 21 done 1.8s
+  k=27 layer 22 done 1.7s
+  k=27 layer 23 done 1.7s
+  k=27 layer 24 done 1.7s
+  k=27 layer 25 done 1.7s
+  k=27 layer 26 done 1.7s
+  k=27 layer 27 done 1.7s
+  k=27 layer 28 done 1.9s
+  k=27 layer 29 done 1.9s
+  k=27 layer 30 done 2.2s
+  k=27 layer 31 done 2.3s
+  k=27 layer 32 done 3.1s
+  k=27 layer 33 done 3.3s
+  k=27 layer 34 done 2.5s
+  k=27 layer 35 done 2.3s
+  k=27 layer 36 done 2.4s
+  k=27 layer 37 done 3.7s
+  k=27 layer 38 done 2.6s
+  k=27 layer 39 done 3.3s
+k=27: top1=0.6354 top10=0.8719 mean=79.0 soft=-1.8086 total=62.3s
+scale1 init = 0.4047
+step    0 scale=1.5001 scale1=0.505 train rel=0.9993 cos=0.167 | val rel=0.9995 nr=0.002 cos=0.107 t=0.5s
+step   20 scale=1.5021 scale1=2.632 train rel=0.9490 cos=0.364 | val rel=0.9914 nr=0.021 cos=0.186 t=7.8s
+step   40 scale=1.5035 scale1=4.449 train rel=0.7225 cos=0.453 | val rel=0.9497 nr=0.132 cos=0.262 t=15.1s
+step   60 scale=1.5038 scale1=5.666 train rel=0.6135 cos=0.536 | val rel=0.9225 nr=0.217 cos=0.298 t=22.5s
+step   80 scale=1.5043 scale1=6.902 train rel=0.5518 cos=0.588 | val rel=0.9007 nr=0.266 cos=0.323 t=29.9s
+step  100 scale=1.5048 scale1=8.166 train rel=0.5077 cos=0.626 | val rel=0.8878 nr=0.310 cos=0.341 t=37.2s
+step  119 scale=1.5055 scale1=9.315 train rel=0.4743 cos=0.655 | val rel=0.8796 nr=0.349 cos=0.354 t=44.2s
+layer 12 saved best step 119: val rel_norm=0.8796 scale1=9.315
+layer 12 exam2 val: sparse rel=0.8675 cos=0.363 | combine rel=0.9304 cos=0.352
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  52%|█████▏    | 530/1026 [00:00<00:00, 5297.62it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 4411.57it/s]
+model loaded 1.8s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=28 layer 12 done 2.3s
+  k=28 layer 13 done 1.9s
+  k=28 layer 14 done 1.8s
+  k=28 layer 15 done 2.2s
+  k=28 layer 16 done 1.9s
+  k=28 layer 17 done 1.9s
+  k=28 layer 18 done 1.9s
+  k=28 layer 19 done 1.8s
+  k=28 layer 20 done 1.8s
+  k=28 layer 21 done 1.7s
+  k=28 layer 22 done 1.7s
+  k=28 layer 23 done 1.7s
+  k=28 layer 24 done 1.7s
+  k=28 layer 25 done 1.7s
+  k=28 layer 26 done 2.1s
+  k=28 layer 27 done 2.6s
+  k=28 layer 28 done 2.8s
+  k=28 layer 29 done 4.7s
+  k=28 layer 30 done 2.9s
+  k=28 layer 31 done 2.0s
+  k=28 layer 32 done 1.9s
+  k=28 layer 33 done 1.9s
+  k=28 layer 34 done 2.2s
+  k=28 layer 35 done 3.0s
+  k=28 layer 36 done 3.0s
+  k=28 layer 37 done 2.9s
+  k=28 layer 38 done 2.3s
+  k=28 layer 39 done 3.2s
+k=28: top1=0.6334 top10=0.8690 mean=76.8 soft=-1.8136 total=65.3s
+scale1 init = 0.3729
+step    0 scale=1.5001 scale1=0.473 train rel=0.9996 cos=0.169 | val rel=0.9995 nr=0.001 cos=0.178 t=0.5s
+step   20 scale=1.5021 scale1=2.603 train rel=0.9637 cos=0.413 | val rel=0.9909 nr=0.018 cos=0.262 t=7.8s
+step   40 scale=1.5037 scale1=4.575 train rel=0.6905 cos=0.480 | val rel=0.9409 nr=0.126 cos=0.316 t=15.1s
+step   60 scale=1.5039 scale1=5.619 train rel=0.5790 cos=0.560 | val rel=0.9071 nr=0.198 cos=0.332 t=22.5s
+step   80 scale=1.5041 scale1=6.802 train rel=0.5161 cos=0.610 | val rel=0.8833 nr=0.239 cos=0.353 t=29.8s
+step  100 scale=1.5043 scale1=7.913 train rel=0.4754 cos=0.645 | val rel=0.8652 nr=0.274 cos=0.368 t=37.2s
+step  119 scale=1.5047 scale1=8.910 train rel=0.4451 cos=0.670 | val rel=0.8521 nr=0.299 cos=0.381 t=44.1s
+layer 11 saved best step 119: val rel_norm=0.8521 scale1=8.910
+layer 11 exam2 val: sparse rel=0.8256 cos=0.384 | combine rel=0.8986 cos=0.350
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:   6%|▋         | 65/1026 [00:00<00:01, 579.42it/s]Loading weights:  13%|█▎        | 129/1026 [00:00<00:01, 613.15it/s]Loading weights:  24%|██▍       | 250/1026 [00:00<00:00, 877.96it/s]Loading weights:  43%|████▎     | 437/1026 [00:00<00:00, 1262.91it/s]Loading weights:  71%|███████   | 725/1026 [00:00<00:00, 1839.27it/s]Loading weights:  90%|████████▉ | 920/1026 [00:00<00:00, 1876.27it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 1642.27it/s]
+model loaded 3.2s
+  k=29 layer 11 done 2.8s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=29 layer 12 done 2.0s
+  k=29 layer 13 done 2.1s
+  k=29 layer 14 done 1.8s
+  k=29 layer 15 done 1.8s
+  k=29 layer 16 done 2.6s
+  k=29 layer 17 done 2.7s
+  k=29 layer 18 done 2.6s
+  k=29 layer 19 done 2.3s
+  k=29 layer 20 done 2.1s
+  k=29 layer 21 done 1.8s
+  k=29 layer 22 done 1.7s
+  k=29 layer 23 done 1.7s
+  k=29 layer 24 done 1.6s
+  k=29 layer 25 done 1.6s
+  k=29 layer 26 done 1.6s
+  k=29 layer 27 done 1.5s
+  k=29 layer 28 done 1.7s
+  k=29 layer 29 done 1.8s
+  k=29 layer 30 done 3.4s
+  k=29 layer 31 done 3.4s
+  k=29 layer 32 done 2.3s
+  k=29 layer 33 done 3.2s
+  k=29 layer 34 done 2.7s
+  k=29 layer 35 done 2.5s
+  k=29 layer 36 done 2.3s
+  k=29 layer 37 done 2.4s
+  k=29 layer 38 done 3.4s
+  k=29 layer 39 done 4.2s
+k=29: top1=0.6325 top10=0.8680 mean=80.8 soft=-1.8243 total=70.9s
+scale1 init = 0.3616
+step    0 scale=1.5001 scale1=0.462 train rel=0.9994 cos=0.195 | val rel=0.9993 nr=0.002 cos=0.206 t=0.5s
+step   20 scale=1.5021 scale1=2.595 train rel=0.9462 cos=0.389 | val rel=0.9883 nr=0.021 cos=0.261 t=7.8s
+step   40 scale=1.5039 scale1=4.744 train rel=0.6788 cos=0.490 | val rel=0.9184 nr=0.161 cos=0.316 t=15.1s
+step   60 scale=1.5042 scale1=5.842 train rel=0.5547 cos=0.569 | val rel=0.8755 nr=0.275 cos=0.340 t=22.5s
+step   80 scale=1.5044 scale1=6.868 train rel=0.4955 cos=0.620 | val rel=0.8561 nr=0.329 cos=0.364 t=29.8s
+step  100 scale=1.5048 scale1=7.860 train rel=0.4575 cos=0.654 | val rel=0.8418 nr=0.361 cos=0.382 t=37.2s
+step  119 scale=1.5053 scale1=8.763 train rel=0.4303 cos=0.678 | val rel=0.8306 nr=0.381 cos=0.395 t=44.2s
+layer 10 saved best step 119: val rel_norm=0.8306 scale1=8.763
+layer 10 exam2 val: sparse rel=0.8335 cos=0.403 | combine rel=0.8891 cos=0.373
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  56%|█████▌    | 574/1026 [00:00<00:00, 5725.00it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 4782.48it/s]
+model loaded 1.7s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=30 layer 10 done 3.3s
+  k=30 layer 11 done 1.8s
+  k=30 layer 12 done 1.8s
+  k=30 layer 13 done 1.8s
+  k=30 layer 14 done 1.8s
+  k=30 layer 15 done 2.6s
+  k=30 layer 16 done 2.1s
+  k=30 layer 17 done 1.6s
+  k=30 layer 18 done 1.6s
+  k=30 layer 19 done 1.8s
+  k=30 layer 20 done 1.7s
+  k=30 layer 21 done 1.7s
+  k=30 layer 22 done 2.6s
+  k=30 layer 23 done 2.5s
+  k=30 layer 24 done 2.6s
+  k=30 layer 25 done 2.6s
+  k=30 layer 26 done 2.5s
+  k=30 layer 27 done 3.9s
+  k=30 layer 28 done 3.2s
+  k=30 layer 29 done 3.3s
+  k=30 layer 30 done 2.4s
+  k=30 layer 31 done 2.4s
+  k=30 layer 32 done 3.9s
+  k=30 layer 33 done 2.2s
+  k=30 layer 34 done 3.3s
+  k=30 layer 35 done 2.9s
+  k=30 layer 36 done 2.9s
+  k=30 layer 37 done 2.9s
+  k=30 layer 38 done 2.3s
+  k=30 layer 39 done 4.2s
+k=30: top1=0.6285 top10=0.8690 mean=78.1 soft=-1.8344 total=78.0s
+scale1 init = 0.3937
+step    0 scale=1.5001 scale1=0.494 train rel=0.9993 cos=0.167 | val rel=0.9992 nr=0.002 cos=0.166 t=0.5s
+step   20 scale=1.5021 scale1=2.625 train rel=0.9571 cos=0.387 | val rel=0.9857 nr=0.022 cos=0.265 t=7.8s
+step   40 scale=1.5034 scale1=4.372 train rel=0.6853 cos=0.493 | val rel=0.8964 nr=0.183 cos=0.363 t=15.1s
+step   60 scale=1.5035 scale1=5.224 train rel=0.5853 cos=0.565 | val rel=0.8489 nr=0.250 cos=0.397 t=22.5s
+step   80 scale=1.5038 scale1=6.179 train rel=0.5313 cos=0.610 | val rel=0.8154 nr=0.309 cos=0.423 t=29.8s
+step  100 scale=1.5041 scale1=7.149 train rel=0.4921 cos=0.643 | val rel=0.7926 nr=0.363 cos=0.439 t=37.1s
+step  119 scale=1.5045 scale1=8.055 train rel=0.4624 cos=0.668 | val rel=0.7734 nr=0.381 cos=0.453 t=44.1s
+layer 09 saved best step 119: val rel_norm=0.7734 scale1=8.055
+layer 09 exam2 val: sparse rel=0.7722 cos=0.457 | combine rel=0.7957 cos=0.466
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  30%|██▉       | 304/1026 [00:00<00:00, 3039.60it/s]Loading weights:  59%|█████▉    | 608/1026 [00:00<00:00, 2880.79it/s]Loading weights:  87%|████████▋ | 897/1026 [00:00<00:00, 2656.69it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 2795.10it/s]
+model loaded 2.8s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=31 layer 9 done 2.0s
+  k=31 layer 10 done 1.9s
+  k=31 layer 11 done 2.7s
+  k=31 layer 12 done 1.8s
+  k=31 layer 13 done 2.5s
+  k=31 layer 14 done 1.8s
+  k=31 layer 15 done 1.9s
+  k=31 layer 16 done 2.6s
+  k=31 layer 17 done 2.6s
+  k=31 layer 18 done 2.6s
+  k=31 layer 19 done 2.3s
+  k=31 layer 20 done 2.1s
+  k=31 layer 21 done 1.7s
+  k=31 layer 22 done 1.7s
+  k=31 layer 23 done 1.7s
+  k=31 layer 24 done 1.6s
+  k=31 layer 25 done 1.6s
+  k=31 layer 26 done 1.8s
+  k=31 layer 27 done 2.2s
+  k=31 layer 28 done 3.5s
+  k=31 layer 29 done 3.4s
+  k=31 layer 30 done 2.9s
+  k=31 layer 31 done 3.2s
+  k=31 layer 32 done 2.2s
+  k=31 layer 33 done 3.0s
+  k=31 layer 34 done 2.7s
+  k=31 layer 35 done 2.6s
+  k=31 layer 36 done 2.2s
+  k=31 layer 37 done 2.2s
+  k=31 layer 38 done 2.2s
+  k=31 layer 39 done 3.9s
+k=31: top1=0.6276 top10=0.8680 mean=79.2 soft=-1.8565 total=75.9s
+scale1 init = 0.4182
+step    0 scale=1.5001 scale1=0.518 train rel=0.9990 cos=0.177 | val rel=0.9992 nr=0.003 cos=0.130 t=0.5s
+step   20 scale=1.5021 scale1=2.646 train rel=0.9184 cos=0.369 | val rel=0.9497 nr=0.083 cos=0.202 t=7.8s
+step   40 scale=1.5032 scale1=4.147 train rel=0.6558 cos=0.478 | val rel=0.8556 nr=0.297 cos=0.282 t=15.1s
+step   60 scale=1.5034 scale1=4.981 train rel=0.5602 cos=0.546 | val rel=0.8156 nr=0.422 cos=0.326 t=22.5s
+step   80 scale=1.5037 scale1=5.943 train rel=0.5078 cos=0.594 | val rel=0.7809 nr=0.477 cos=0.365 t=29.8s
+step  100 scale=1.5042 scale1=6.889 train rel=0.4706 cos=0.630 | val rel=0.7596 nr=0.522 cos=0.394 t=37.1s
+step  119 scale=1.5048 scale1=7.787 train rel=0.4417 cos=0.657 | val rel=0.7389 nr=0.539 cos=0.413 t=44.1s
+layer 08 saved best step 119: val rel_norm=0.7389 scale1=7.787
+layer 08 exam2 val: sparse rel=0.7540 cos=0.424 | combine rel=0.7494 cos=0.454
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  28%|██▊       | 285/1026 [00:00<00:00, 2800.12it/s]Loading weights:  55%|█████▌    | 566/1026 [00:00<00:00, 2233.09it/s]Loading weights:  78%|███████▊  | 797/1026 [00:00<00:00, 2117.11it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 2396.81it/s]
+model loaded 2.2s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=32 layer 8 done 2.0s
+  k=32 layer 9 done 1.9s
+  k=32 layer 10 done 1.9s
+  k=32 layer 11 done 1.8s
+  k=32 layer 12 done 2.6s
+  k=32 layer 13 done 1.8s
+  k=32 layer 14 done 2.7s
+  k=32 layer 15 done 2.6s
+  k=32 layer 16 done 1.9s
+  k=32 layer 17 done 1.8s
+  k=32 layer 18 done 2.0s
+  k=32 layer 19 done 1.8s
+  k=32 layer 20 done 2.4s
+  k=32 layer 21 done 2.5s
+  k=32 layer 22 done 2.0s
+  k=32 layer 23 done 2.4s
+  k=32 layer 24 done 2.6s
+  k=32 layer 25 done 3.2s
+  k=32 layer 26 done 3.5s
+  k=32 layer 27 done 3.5s
+  k=32 layer 28 done 2.3s
+  k=32 layer 29 done 2.9s
+  k=32 layer 30 done 3.2s
+  k=32 layer 31 done 2.6s
+  k=32 layer 32 done 3.6s
+  k=32 layer 33 done 2.9s
+  k=32 layer 34 done 3.2s
+  k=32 layer 35 done 2.8s
+  k=32 layer 36 done 3.3s
+  k=32 layer 37 done 3.3s
+  k=32 layer 38 done 3.1s
+  k=32 layer 39 done 4.8s
+k=32: top1=0.6237 top10=0.8671 mean=82.6 soft=-1.8680 total=87.3s
+scale1 init = 0.3642
+step    0 scale=1.5001 scale1=0.464 train rel=0.9987 cos=0.207 | val rel=0.9993 nr=0.002 cos=0.165 t=0.5s
+step   20 scale=1.5021 scale1=2.596 train rel=0.9380 cos=0.385 | val rel=0.9912 nr=0.018 cos=0.228 t=7.8s
+step   40 scale=1.5037 scale1=4.387 train rel=0.6109 cos=0.498 | val rel=0.9418 nr=0.133 cos=0.305 t=15.1s
+step   60 scale=1.5037 scale1=4.937 train rel=0.4831 cos=0.569 | val rel=0.9078 nr=0.197 cos=0.334 t=22.4s
+step   80 scale=1.5038 scale1=5.565 train rel=0.4308 cos=0.612 | val rel=0.8828 nr=0.234 cos=0.361 t=29.8s
+step  100 scale=1.5040 scale1=6.185 train rel=0.3962 cos=0.643 | val rel=0.8623 nr=0.266 cos=0.382 t=37.1s
+step  119 scale=1.5042 scale1=6.783 train rel=0.3728 cos=0.667 | val rel=0.8475 nr=0.294 cos=0.396 t=44.1s
+layer 07 saved best step 119: val rel_norm=0.8475 scale1=6.783
+layer 07 exam2 val: sparse rel=0.8164 cos=0.415 | combine rel=0.9384 cos=0.365
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  48%|████▊     | 493/1026 [00:00<00:00, 4926.81it/s]Loading weights:  96%|█████████▌| 986/1026 [00:00<00:00, 4108.82it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 4280.38it/s]
+model loaded 2.8s
+  k=33 layer 7 done 2.9s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=33 layer 8 done 1.9s
+  k=33 layer 9 done 2.5s
+  k=33 layer 10 done 1.9s
+  k=33 layer 11 done 2.6s
+  k=33 layer 12 done 1.8s
+  k=33 layer 13 done 2.4s
+  k=33 layer 14 done 1.8s
+  k=33 layer 15 done 2.0s
+  k=33 layer 16 done 2.6s
+  k=33 layer 17 done 2.6s
+  k=33 layer 18 done 2.4s
+  k=33 layer 19 done 2.4s
+  k=33 layer 20 done 2.2s
+  k=33 layer 21 done 1.7s
+  k=33 layer 22 done 2.4s
+  k=33 layer 23 done 2.5s
+  k=33 layer 24 done 2.4s
+  k=33 layer 25 done 2.0s
+  k=33 layer 26 done 2.0s
+  k=33 layer 27 done 2.4s
+  k=33 layer 28 done 4.0s
+  k=33 layer 29 done 3.4s
+  k=33 layer 30 done 3.1s
+  k=33 layer 31 done 3.9s
+  k=33 layer 32 done 3.1s
+  k=33 layer 33 done 3.0s
+  k=33 layer 34 done 3.7s
+  k=33 layer 35 done 2.6s
+  k=33 layer 36 done 2.2s
+  k=33 layer 37 done 2.2s
+  k=33 layer 38 done 4.0s
+  k=33 layer 39 done 3.8s
+k=33: top1=0.6276 top10=0.8661 mean=83.9 soft=-1.8792 total=89.1s
+scale1 init = 0.3172
+step    0 scale=1.5001 scale1=0.417 train rel=0.9993 cos=0.184 | val rel=0.9994 nr=0.001 cos=0.200 t=0.5s
+step   20 scale=1.5021 scale1=2.546 train rel=0.9456 cos=0.338 | val rel=0.9921 nr=0.015 cos=0.243 t=7.8s
+step   40 scale=1.5040 scale1=3.945 train rel=0.6526 cos=0.437 | val rel=0.9538 nr=0.113 cos=0.305 t=15.1s
+step   60 scale=1.5042 scale1=4.233 train rel=0.5491 cos=0.494 | val rel=0.9233 nr=0.163 cos=0.331 t=22.4s
+step   80 scale=1.5042 scale1=4.925 train rel=0.4956 cos=0.541 | val rel=0.8978 nr=0.206 cos=0.351 t=29.8s
+step  100 scale=1.5043 scale1=5.555 train rel=0.4599 cos=0.574 | val rel=0.8817 nr=0.238 cos=0.366 t=37.1s
+step  119 scale=1.5045 scale1=6.125 train rel=0.4353 cos=0.599 | val rel=0.8705 nr=0.256 cos=0.378 t=44.1s
+layer 06 saved best step 119: val rel_norm=0.8705 scale1=6.125
+layer 06 exam2 val: sparse rel=0.8385 cos=0.397 | combine rel=0.9850 cos=0.310
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  27%|██▋       | 280/1026 [00:00<00:00, 2790.02it/s]Loading weights:  55%|█████▍    | 560/1026 [00:00<00:00, 2410.25it/s]Loading weights:  78%|███████▊  | 805/1026 [00:00<00:00, 2349.86it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 2478.29it/s]
+model loaded 2.9s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=34 layer 6 done 2.0s
+  k=34 layer 7 done 1.9s
+  k=34 layer 8 done 1.9s
+  k=34 layer 9 done 1.9s
+  k=34 layer 10 done 2.6s
+  k=34 layer 11 done 2.6s
+  k=34 layer 12 done 2.1s
+  k=34 layer 13 done 2.4s
+  k=34 layer 14 done 2.7s
+  k=34 layer 15 done 2.6s
+  k=34 layer 16 done 1.9s
+  k=34 layer 17 done 1.8s
+  k=34 layer 18 done 2.0s
+  k=34 layer 19 done 1.8s
+  k=34 layer 20 done 2.4s
+  k=34 layer 21 done 3.4s
+  k=34 layer 22 done 2.1s
+  k=34 layer 23 done 2.9s
+  k=34 layer 24 done 3.1s
+  k=34 layer 25 done 3.2s
+  k=34 layer 26 done 2.7s
+  k=34 layer 27 done 2.1s
+  k=34 layer 28 done 2.4s
+  k=34 layer 29 done 3.8s
+  k=34 layer 30 done 3.4s
+  k=34 layer 31 done 3.0s
+  k=34 layer 32 done 2.3s
+  k=34 layer 33 done 3.5s
+  k=34 layer 34 done 3.2s
+  k=34 layer 35 done 3.5s
+  k=34 layer 36 done 3.4s
+  k=34 layer 37 done 3.3s
+  k=34 layer 38 done 3.0s
+  k=34 layer 39 done 6.9s
+k=34: top1=0.6305 top10=0.8622 mean=86.1 soft=-1.8715 total=96.6s
+scale1 init = 0.3143
+step    0 scale=1.5001 scale1=0.414 train rel=0.9994 cos=0.190 | val rel=0.9994 nr=0.001 cos=0.225 t=0.5s
+step   20 scale=1.5021 scale1=2.542 train rel=0.8515 cos=0.343 | val rel=0.9915 nr=0.013 cos=0.294 t=7.8s
+step   40 scale=1.5038 scale1=3.943 train rel=0.5264 cos=0.432 | val rel=0.9392 nr=0.122 cos=0.366 t=15.1s
+step   60 scale=1.5040 scale1=3.933 train rel=0.4245 cos=0.495 | val rel=0.8960 nr=0.200 cos=0.395 t=22.4s
+step   80 scale=1.5040 scale1=4.342 train rel=0.3829 cos=0.542 | val rel=0.8624 nr=0.267 cos=0.418 t=29.7s
+step  100 scale=1.5041 scale1=4.841 train rel=0.3581 cos=0.575 | val rel=0.8407 nr=0.299 cos=0.434 t=37.1s
+step  119 scale=1.5042 scale1=5.291 train rel=0.3412 cos=0.599 | val rel=0.8270 nr=0.323 cos=0.445 t=44.0s
+layer 05 saved best step 119: val rel_norm=0.8270 scale1=5.291
+layer 05 exam2 val: sparse rel=0.8030 cos=0.454 | combine rel=0.9077 cos=0.395
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  27%|██▋       | 279/1026 [00:00<00:00, 2778.56it/s]Loading weights:  54%|█████▍    | 557/1026 [00:00<00:00, 2041.97it/s]Loading weights:  76%|███████▌  | 777/1026 [00:00<00:00, 2096.64it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 2322.60it/s]
+model loaded 3.3s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=35 layer 5 done 2.7s
+  k=35 layer 6 done 2.3s
+  k=35 layer 7 done 2.5s
+  k=35 layer 8 done 2.5s
+  k=35 layer 9 done 2.5s
+  k=35 layer 10 done 1.9s
+  k=35 layer 11 done 1.8s
+  k=35 layer 12 done 2.7s
+  k=35 layer 13 done 2.3s
+  k=35 layer 14 done 2.3s
+  k=35 layer 15 done 2.5s
+  k=35 layer 16 done 2.4s
+  k=35 layer 17 done 2.9s
+  k=35 layer 18 done 2.6s
+  k=35 layer 19 done 2.4s
+  k=35 layer 20 done 2.4s
+  k=35 layer 21 done 2.0s
+  k=35 layer 22 done 2.3s
+  k=35 layer 23 done 1.7s
+  k=35 layer 24 done 2.5s
+  k=35 layer 25 done 2.1s
+  k=35 layer 26 done 2.4s
+  k=35 layer 27 done 4.3s
+  k=35 layer 28 done 3.9s
+  k=35 layer 29 done 3.4s
+  k=35 layer 30 done 4.0s
+  k=35 layer 31 done 3.3s
+  k=35 layer 32 done 2.4s
+  k=35 layer 33 done 2.7s
+  k=35 layer 34 done 3.8s
+  k=35 layer 35 done 2.3s
+  k=35 layer 36 done 3.0s
+  k=35 layer 37 done 2.4s
+  k=35 layer 38 done 3.1s
+  k=35 layer 39 done 3.7s
+k=35: top1=0.6217 top10=0.8651 mean=90.5 soft=-1.8789 total=97.7s
+scale1 init = 0.3002
+step    0 scale=1.5001 scale1=0.400 train rel=0.9996 cos=0.201 | val rel=0.9995 nr=0.001 cos=0.202 t=0.5s
+step   20 scale=1.5021 scale1=2.527 train rel=0.9298 cos=0.388 | val rel=0.9910 nr=0.018 cos=0.282 t=7.8s
+step   40 scale=1.5039 scale1=3.913 train rel=0.5640 cos=0.501 | val rel=0.9279 nr=0.176 cos=0.354 t=15.1s
+step   60 scale=1.5041 scale1=4.009 train rel=0.4423 cos=0.557 | val rel=0.8829 nr=0.248 cos=0.389 t=22.4s
+step   80 scale=1.5042 scale1=4.742 train rel=0.3939 cos=0.603 | val rel=0.8539 nr=0.298 cos=0.407 t=29.8s
+step  100 scale=1.5042 scale1=5.398 train rel=0.3649 cos=0.637 | val rel=0.8343 nr=0.322 cos=0.423 t=37.1s
+step  119 scale=1.5043 scale1=5.898 train rel=0.3463 cos=0.660 | val rel=0.8192 nr=0.339 cos=0.436 t=44.1s
+layer 04 saved best step 119: val rel_norm=0.8192 scale1=5.898
+layer 04 exam2 val: sparse rel=0.8246 cos=0.440 | combine rel=0.9478 cos=0.389
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  27%|██▋       | 277/1026 [00:00<00:00, 2766.26it/s]Loading weights:  54%|█████▍    | 554/1026 [00:00<00:00, 2396.66it/s]Loading weights:  78%|███████▊  | 798/1026 [00:00<00:00, 2413.28it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 2530.20it/s]
+model loaded 2.7s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=36 layer 4 done 2.7s
+  k=36 layer 5 done 2.1s
+  k=36 layer 6 done 2.4s
+  k=36 layer 7 done 2.3s
+  k=36 layer 8 done 2.5s
+  k=36 layer 9 done 2.4s
+  k=36 layer 10 done 2.6s
+  k=36 layer 11 done 2.7s
+  k=36 layer 12 done 2.6s
+  k=36 layer 13 done 2.3s
+  k=36 layer 14 done 2.3s
+  k=36 layer 15 done 2.6s
+  k=36 layer 16 done 2.5s
+  k=36 layer 17 done 2.5s
+  k=36 layer 18 done 2.4s
+  k=36 layer 19 done 1.8s
+  k=36 layer 20 done 2.2s
+  k=36 layer 21 done 2.4s
+  k=36 layer 22 done 2.7s
+  k=36 layer 23 done 2.0s
+  k=36 layer 24 done 3.1s
+  k=36 layer 25 done 2.5s
+  k=36 layer 26 done 2.2s
+  k=36 layer 27 done 3.3s
+  k=36 layer 28 done 3.1s
+  k=36 layer 29 done 3.3s
+  k=36 layer 30 done 3.4s
+  k=36 layer 31 done 3.3s
+  k=36 layer 32 done 2.4s
+  k=36 layer 33 done 2.6s
+  k=36 layer 34 done 3.4s
+  k=36 layer 35 done 2.5s
+  k=36 layer 36 done 3.4s
+  k=36 layer 37 done 2.3s
+  k=36 layer 38 done 3.4s
+  k=36 layer 39 done 4.2s
+k=36: top1=0.6266 top10=0.8631 mean=90.4 soft=-1.8796 total=99.0s
+scale1 init = 0.2711
+step    0 scale=1.5001 scale1=0.371 train rel=0.9997 cos=0.176 | val rel=0.9997 nr=0.001 cos=0.144 t=0.5s
+step   20 scale=1.5020 scale1=2.460 train rel=0.8844 cos=0.362 | val rel=0.9951 nr=0.011 cos=0.219 t=7.8s
+step   40 scale=1.5040 scale1=3.600 train rel=0.5720 cos=0.450 | val rel=0.9559 nr=0.124 cos=0.294 t=15.1s
+step   60 scale=1.5041 scale1=3.900 train rel=0.4484 cos=0.492 | val rel=0.9125 nr=0.247 cos=0.332 t=22.4s
+step   80 scale=1.5037 scale1=5.022 train rel=0.4009 cos=0.532 | val rel=0.8875 nr=0.279 cos=0.358 t=29.8s
+step  100 scale=1.5035 scale1=6.017 train rel=0.3715 cos=0.563 | val rel=0.8712 nr=0.304 cos=0.379 t=37.1s
+step  119 scale=1.5034 scale1=6.783 train rel=0.3508 cos=0.588 | val rel=0.8575 nr=0.322 cos=0.396 t=44.1s
+layer 03 saved best step 119: val rel_norm=0.8575 scale1=6.783
+layer 03 exam2 val: sparse rel=1.1090 cos=0.406 | combine rel=1.4961 cos=0.302
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  31%|███       | 314/1026 [00:00<00:00, 3113.25it/s]Loading weights:  61%|██████    | 626/1026 [00:00<00:00, 2259.23it/s]Loading weights:  84%|████████▍ | 866/1026 [00:00<00:00, 1077.51it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 1489.64it/s]
+model loaded 2.6s
+  k=37 layer 3 done 2.5s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=37 layer 4 done 2.2s
+  k=37 layer 5 done 1.9s
+  k=37 layer 6 done 3.2s
+  k=37 layer 7 done 2.3s
+  k=37 layer 8 done 2.5s
+  k=37 layer 9 done 2.4s
+  k=37 layer 10 done 1.9s
+  k=37 layer 11 done 1.8s
+  k=37 layer 12 done 2.8s
+  k=37 layer 13 done 2.3s
+  k=37 layer 14 done 2.7s
+  k=37 layer 15 done 1.9s
+  k=37 layer 16 done 1.9s
+  k=37 layer 17 done 1.8s
+  k=37 layer 18 done 1.5s
+  k=37 layer 19 done 1.7s
+  k=37 layer 20 done 2.0s
+  k=37 layer 21 done 2.6s
+  k=37 layer 22 done 3.1s
+  k=37 layer 23 done 3.4s
+  k=37 layer 24 done 3.5s
+  k=37 layer 25 done 4.0s
+  k=37 layer 26 done 3.0s
+  k=37 layer 27 done 3.1s
+  k=37 layer 28 done 3.1s
+  k=37 layer 29 done 3.3s
+  k=37 layer 30 done 3.3s
+  k=37 layer 31 done 3.2s
+  k=37 layer 32 done 4.1s
+  k=37 layer 33 done 3.1s
+  k=37 layer 34 done 3.4s
+  k=37 layer 35 done 3.3s
+  k=37 layer 36 done 3.2s
+  k=37 layer 37 done 3.0s
+  k=37 layer 38 done 4.0s
+  k=37 layer 39 done 5.4s
+k=37: top1=0.6207 top10=0.8631 mean=91.9 soft=-1.8934 total=107.1s
+scale1 init = 0.2199
+step    0 scale=1.5001 scale1=0.320 train rel=0.9998 cos=0.149 | val rel=0.9997 nr=0.001 cos=0.145 t=0.5s
+step   20 scale=1.5021 scale1=2.452 train rel=0.9715 cos=0.294 | val rel=0.9922 nr=0.014 cos=0.193 t=7.8s
+step   40 scale=1.5042 scale1=4.727 train rel=0.4936 cos=0.446 | val rel=0.9123 nr=0.260 cos=0.263 t=15.1s
+step   60 scale=1.5042 scale1=5.142 train rel=0.3875 cos=0.514 | val rel=0.8814 nr=0.280 cos=0.303 t=22.5s
+step   80 scale=1.5041 scale1=5.815 train rel=0.3469 cos=0.568 | val rel=0.8678 nr=0.308 cos=0.331 t=29.8s
+step  100 scale=1.5041 scale1=6.581 train rel=0.3233 cos=0.603 | val rel=0.8585 nr=0.322 cos=0.349 t=37.1s
+step  119 scale=1.5041 scale1=7.214 train rel=0.3050 cos=0.631 | val rel=0.8511 nr=0.335 cos=0.366 t=44.1s
+layer 02 saved best step 119: val rel_norm=0.8511 scale1=7.214
+layer 02 exam2 val: sparse rel=1.1836 cos=0.380 | combine rel=1.6661 cos=0.217
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  27%|██▋       | 280/1026 [00:00<00:00, 2759.78it/s]Loading weights:  54%|█████▍    | 556/1026 [00:00<00:00, 1692.38it/s]Loading weights:  73%|███████▎  | 748/1026 [00:00<00:00, 1646.89it/s]Loading weights:  90%|█████████ | 925/1026 [00:00<00:00, 1484.00it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 1665.08it/s]
+model loaded 3.1s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=38 layer 2 done 2.0s
+  k=38 layer 3 done 2.2s
+  k=38 layer 4 done 2.5s
+  k=38 layer 5 done 2.5s
+  k=38 layer 6 done 2.3s
+  k=38 layer 7 done 2.4s
+  k=38 layer 8 done 2.5s
+  k=38 layer 9 done 2.4s
+  k=38 layer 10 done 2.3s
+  k=38 layer 11 done 1.8s
+  k=38 layer 12 done 2.6s
+  k=38 layer 13 done 2.3s
+  k=38 layer 14 done 2.6s
+  k=38 layer 15 done 2.0s
+  k=38 layer 16 done 2.1s
+  k=38 layer 17 done 2.5s
+  k=38 layer 18 done 2.8s
+  k=38 layer 19 done 2.4s
+  k=38 layer 20 done 2.4s
+  k=38 layer 21 done 2.3s
+  k=38 layer 22 done 2.5s
+  k=38 layer 23 done 2.6s
+  k=38 layer 24 done 3.2s
+  k=38 layer 25 done 3.2s
+  k=38 layer 26 done 3.3s
+  k=38 layer 27 done 3.3s
+  k=38 layer 28 done 3.3s
+  k=38 layer 29 done 3.5s
+  k=38 layer 30 done 3.5s
+  k=38 layer 31 done 3.2s
+  k=38 layer 32 done 3.3s
+  k=38 layer 33 done 2.9s
+  k=38 layer 34 done 3.6s
+  k=38 layer 35 done 3.3s
+  k=38 layer 36 done 3.3s
+  k=38 layer 37 done 3.0s
+  k=38 layer 38 done 3.2s
+  k=38 layer 39 done 4.4s
+k=38: top1=0.6197 top10=0.8641 mean=93.5 soft=-1.8845 total=108.8s
+scale1 init = 0.2106
+step    0 scale=1.5001 scale1=0.311 train rel=0.9995 cos=0.269 | val rel=0.9995 nr=0.001 cos=0.230 t=0.5s
+step   20 scale=1.5021 scale1=2.443 train rel=0.9493 cos=0.430 | val rel=0.9878 nr=0.015 cos=0.316 t=7.8s
+step   40 scale=1.5041 scale1=4.595 train rel=0.3355 cos=0.534 | val rel=0.8583 nr=0.383 cos=0.380 t=15.1s
+step   60 scale=1.5039 scale1=4.724 train rel=0.2395 cos=0.590 | val rel=0.8124 nr=0.392 cos=0.421 t=22.5s
+step   80 scale=1.5038 scale1=4.863 train rel=0.2054 cos=0.633 | val rel=0.7972 nr=0.398 cos=0.446 t=29.8s
+step  100 scale=1.5038 scale1=5.097 train rel=0.1906 cos=0.668 | val rel=0.7863 nr=0.407 cos=0.467 t=37.1s
+step  119 scale=1.5038 scale1=5.338 train rel=0.1808 cos=0.691 | val rel=0.7781 nr=0.419 cos=0.480 t=44.1s
+layer 01 saved best step 119: val rel_norm=0.7781 scale1=5.338
+layer 01 exam2 val: sparse rel=2.0339 cos=0.487 | combine rel=2.9088 cos=0.281
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  28%|██▊       | 285/1026 [00:00<00:00, 2793.54it/s]Loading weights:  55%|█████▌    | 565/1026 [00:00<00:00, 2580.41it/s]Loading weights:  82%|████████▏ | 840/1026 [00:00<00:00, 2653.26it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 2387.12it/s]
+model loaded 3.2s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=39 layer 1 done 2.0s
+  k=39 layer 2 done 1.9s
+  k=39 layer 3 done 2.2s
+  k=39 layer 4 done 2.5s
+  k=39 layer 5 done 2.6s
+  k=39 layer 6 done 2.3s
+  k=39 layer 7 done 2.4s
+  k=39 layer 8 done 2.5s
+  k=39 layer 9 done 2.5s
+  k=39 layer 10 done 2.6s
+  k=39 layer 11 done 2.0s
+  k=39 layer 12 done 2.7s
+  k=39 layer 13 done 2.3s
+  k=39 layer 14 done 2.6s
+  k=39 layer 15 done 1.9s
+  k=39 layer 16 done 2.2s
+  k=39 layer 17 done 2.6s
+  k=39 layer 18 done 3.0s
+  k=39 layer 19 done 2.8s
+  k=39 layer 20 done 2.8s
+  k=39 layer 21 done 2.6s
+  k=39 layer 22 done 2.7s
+  k=39 layer 23 done 3.2s
+  k=39 layer 24 done 3.7s
+  k=39 layer 25 done 3.5s
+  k=39 layer 26 done 3.3s
+  k=39 layer 27 done 3.2s
+  k=39 layer 28 done 3.6s
+  k=39 layer 29 done 3.5s
+  k=39 layer 30 done 3.4s
+  k=39 layer 31 done 3.2s
+  k=39 layer 32 done 3.5s
+  k=39 layer 33 done 2.8s
+  k=39 layer 34 done 3.6s
+  k=39 layer 35 done 3.3s
+  k=39 layer 36 done 3.3s
+  k=39 layer 37 done 3.6s
+  k=39 layer 38 done 4.0s
+  k=39 layer 39 done 4.1s
+k=39: top1=0.6256 top10=0.8592 mean=92.8 soft=-1.9185 total=115.8s
+scale1 init = 0.1488
+step    0 scale=1.5001 scale1=0.249 train rel=0.9997 cos=0.270 | val rel=0.9997 nr=0.001 cos=0.232 t=0.5s
+step   20 scale=1.5021 scale1=2.376 train rel=0.9825 cos=0.445 | val rel=0.9906 nr=0.012 cos=0.355 t=7.8s
+step   40 scale=1.5046 scale1=5.013 train rel=0.7242 cos=0.565 | val rel=0.8629 nr=0.218 cos=0.435 t=15.1s
+step   60 scale=1.5052 scale1=6.342 train rel=0.4285 cos=0.686 | val rel=0.6964 nr=0.548 cos=0.518 t=22.4s
+step   80 scale=1.5052 scale1=6.703 train rel=0.3295 cos=0.752 | val rel=0.6420 nr=0.550 cos=0.567 t=29.8s
+step  100 scale=1.5055 scale1=7.124 train rel=0.2899 cos=0.786 | val rel=0.6117 nr=0.566 cos=0.603 t=37.1s
+step  119 scale=1.5058 scale1=7.532 train rel=0.2647 cos=0.806 | val rel=0.5906 nr=0.583 cos=0.625 t=44.0s
+layer 00 saved best step 119: val rel_norm=0.5906 scale1=7.532
+layer 00 exam2 val: sparse rel=1.0325 cos=0.631 | combine rel=0.8278 cos=0.587
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  27%|██▋       | 272/1026 [00:00<00:00, 2691.29it/s]Loading weights:  53%|█████▎    | 542/1026 [00:00<00:00, 2444.58it/s]Loading weights:  80%|███████▉  | 820/1026 [00:00<00:00, 2588.31it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 2562.87it/s]
+model loaded 2.9s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+  k=40 layer 0 done 2.1s
+  k=40 layer 1 done 2.0s
+  k=40 layer 2 done 1.9s
+  k=40 layer 3 done 2.2s
+  k=40 layer 4 done 2.5s
+  k=40 layer 5 done 2.6s
+  k=40 layer 6 done 2.3s
+  k=40 layer 7 done 2.4s
+  k=40 layer 8 done 2.6s
+  k=40 layer 9 done 2.4s
+  k=40 layer 10 done 2.6s
+  k=40 layer 11 done 2.3s
+  k=40 layer 12 done 2.7s
+  k=40 layer 13 done 2.3s
+  k=40 layer 14 done 2.7s
+  k=40 layer 15 done 1.9s
+  k=40 layer 16 done 2.1s
+  k=40 layer 17 done 2.8s
+  k=40 layer 18 done 2.8s
+  k=40 layer 19 done 2.8s
+  k=40 layer 20 done 2.8s
+  k=40 layer 21 done 2.9s
+  k=40 layer 22 done 4.0s
+  k=40 layer 23 done 3.2s
+  k=40 layer 24 done 3.2s
+  k=40 layer 25 done 3.1s
+  k=40 layer 26 done 3.2s
+  k=40 layer 27 done 3.2s
+  k=40 layer 28 done 3.2s
+  k=40 layer 29 done 3.3s
+  k=40 layer 30 done 3.6s
+  k=40 layer 31 done 3.0s
+  k=40 layer 32 done 2.9s
+  k=40 layer 33 done 2.9s
+  k=40 layer 34 done 4.0s
+  k=40 layer 35 done 3.3s
+  k=40 layer 36 done 3.5s
+  k=40 layer 37 done 3.1s
+  k=40 layer 38 done 3.1s
+  k=40 layer 39 done 3.9s
+k=40: top1=0.6325 top10=0.8612 mean=84.8 soft=-1.9034 total=116.4s
+DONE Sat Dec 26 04:53:50 CST 2026

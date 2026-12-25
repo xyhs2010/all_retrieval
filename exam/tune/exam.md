@@ -23,3 +23,37 @@
 
 ## exam5
 - 在 exam4 基础上，用 gt logit  finetune 一下看看能不能更好
+
+## exam6
+- 在 exam3 基础上，加上 ffn_norm - ffn_dist 做loss，ffn_dist 是按 dot 距离选出 topk 且按 dot 距离加权计算的 ffn。前期 topk loss 权重大，后期 ffn diff loss 权重
+
+## exam7
+- 在 exam3 基础上，加上 ffn_norm - diff - ffn_dist 做loss，ffn_dist 是按 dot 距离选出 topk 且按 dot 距离加权计算的 ffn。前期 topk loss 权重大，后期 ffn diff loss 权重，diff 的权重也可训
+
+## exam8
+- 在 exam7 基础上，不加 topk loss
+
+## exam9
+- 在 exam8 基础上，加权平均时不用距离，而是距离乘一个系数后的 softmax
+
+## exam10
+- 我希望 linear(log_w, x) 可以拟合 log(linear(gate_w, x)) (可以差一个 bias), 这样，exp(linear(log_w + 2 * router_w, x)) 就可以和 （exp(linear(router_w, x)) ** 2） * linear(gate_w, x) 对齐了
+- linear(log_w, x) 不需要在所有值域都拟合 log(linear(gate_w, x)) ，只需要在 linear(gate_w, x) > 0.5 的范围能对上就差不多了。再加上 linear(gate_w, x) 本身有上限，所以区间应该不至于太大
+- 我的感觉，可以先让 log_w = gate_w * scale + randn(2048) * scale1 试一试，也许在那个范围 log 函数比较接近线性。randn(2048) * scale1 是一个随机扰动，其大小用来调整截距
+- 具体做法，选择比较多的x，对每一个 gate_w，找到 exp(linear(router_w, x)) ** 2） * linear(gate_w, x) 相对大的那些 x，选出来，用最小二乘找到合适的 scale 和 scale1 （或者先试更简单的，用 linear(gate_w, x) 比较大和比较小的两个 x 标定 scale 和 scale1 即可）。
+- 这么做和之前的 ffn_sparse 差一个归一化项（sum(exp(linear(router_w, x)) ** 2)）, 我觉得可以考虑用 exp(linear(log_w + 2 * router_w, x)) 做归一化再乘一个常数，常数大小使得新 ffn_log 和 旧 ffn 量级保持一致
+
+## exam11
+- 让 log_w 固定等于 gate_w * scale。计算权重时，当 linear(log_w, x) 小于 2 时用 exp，大于2 时用线性。加上diff
+
+## exam12
+- exam11 基础上，重算 diff（按 exam1 方法）
+
+## exam13
+- 让 log_w 固定等于 gate_w * scale，用 linear(log_w + 2 * router_w, x) 来选 topk，但权重还是exam2的rw * linear(gate_w, x)，加同样的 diff
+
+## exam14
+- 尝试一下这样：对某一个神经元的 gate_w, 找到离它最近的那些 x，按照 exp(linear(gate_w, x)) 加权平均得到 x_mean ，试一下 log_w = gate_w - s * x_mean + b0，选择合适的 s 使得 exp(linear(log_w, x)) 和 linear(gate_w, x) 匹配的比较好。b0 对所有神经元为定值。先测试一些神经元找一找规律，再并行化计算 log_w
+
+## exam15
+- log_w = gate_w - s * x_mean，s = rate * norm(gate_w) / norm(x_mean)。同时计算加权平均的权重时加入逐神经元的 bias，加在 linear(log_w + 2 * router_w, x) 上。rate 可以取 0.1, 0.01, 0.03，测试一下 topk 重合率

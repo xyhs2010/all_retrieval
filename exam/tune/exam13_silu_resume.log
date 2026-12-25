@@ -1,0 +1,9 @@
+Loading weights:   0%|          | 0/1026 [00:00<?, ?it/s]Loading weights:  27%|██▋       | 274/1026 [00:00<00:00, 2709.66it/s]Loading weights:  53%|█████▎    | 545/1026 [00:00<00:00, 1951.32it/s]Loading weights:  73%|███████▎  | 753/1026 [00:00<00:00, 1929.77it/s]Loading weights: 100%|██████████| 1026/1026 [00:00<00:00, 2165.69it/s]
+normal top1= 0.6647116324535679
+new diff L10 done 8.2s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+k=30 exam13: top1=0.5445 mean=  1248.5 top128=0.9022 soft=-2.555 (84.4s)
+new diff L09 done 7.0s
+k=31 exam13: top1=0.5357 mean=   886.0 top128=0.9032 soft=-2.572 (64.4s)
+new diff L08 done 8.5s
