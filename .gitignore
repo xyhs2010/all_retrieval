@@ -13,3 +13,7 @@ __pycache__/
 /exam/**/*.json
 /exam/**/*.csv
 /exam/**/*.npz
+
+.claude
+
+*.log

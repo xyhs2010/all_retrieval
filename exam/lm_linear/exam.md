@@ -30,3 +30,6 @@
 为什么 sparse_bw_exam2 比 sparse_bw_exam 差？
 
 ### 尝试1: rw = rw ** 2 奏效
+
+## exam3
+按照 sparse_bw_exam2 的方法，得到新 ffn ，从 39 层开始逐层替代原来的 ffn，看看 logits top1 表现如何

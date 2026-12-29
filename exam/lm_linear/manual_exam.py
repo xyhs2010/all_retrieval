@@ -1,11 +1,13 @@
 import numpy as np
 
-base = np.load("data/lm_linear/base.npy")  # (1023, 128, 131072) fp16
-C = np.load("data/lm_linear/C.npy")  # (1023, 128) fp16
-bare_w = np.load("data/lm_linear/barew.npy")  # (1023, 131072) fp16
-router_topk = np.load("data/lm_linear/router_topk.npy")  # (1023, 8) int
-router_w = np.load("data/lm_linear/router_w.npy")  # (1023, 256) fp16
-old_logits = np.load("data/lm_linear/normal_top_logits.npy")  # (1023, 128) fp16
+NToken = 1023
+
+base = np.load("data/lm_linear/base.npy")  # (NToken, 128, 131072) fp16
+C = np.load("data/lm_linear/C.npy")  # (NToken, 128) fp16
+bare_w = np.load("data/lm_linear/barew.npy")  # (NToken, 131072) fp16
+router_topk = np.load("data/lm_linear/router_topk.npy")  # (NToken, 8) int
+router_w = np.load("data/lm_linear/router_w.npy")  # (NToken, 256) fp16
+old_logits = np.load("data/lm_linear/normal_top_logits.npy")  # (NToken, 128) fp16
 
 def sparse_linear(base, ww):
   import scipy.sparse as sp
@@ -37,7 +39,7 @@ def all_expert_exam():
   # logits = C + np.sum(base * ww[:, None, :], axis=-1)
   logits = C + sparse_linear(base, ww)
 
-  score = lambda _: np.mean(_ < _[:, :1])
+  score = lambda _: np.mean(_[:, 1:] < _[:, :1])
   print(score(old_logits))
   print(score(logits))
 
@@ -62,12 +64,12 @@ def sparse_bw_exam():
   if os.path.exists(mean_b_path):
     mean_b = np.load(mean_b_path)
   else:
-    mean_b = base.reshape((1023, 128, 256, 512)).mean(axis=-1)
+    mean_b = base.reshape((NToken, 128, 256, 512)).mean(axis=-1)
     np.save(mean_b_path, mean_b)
-  sum_bw = np.minimum(bare_w, 0).astype(np.float32).reshape((1023, 256, 512)).sum(axis=-1)
+  sum_bw = np.minimum(bare_w, 0).astype(np.float32).reshape((NToken, 256, 512)).sum(axis=-1)
   logits1 = logits + 2 * np.sum(mean_b * sum_bw[:, None, :] * rw[:, None, :], axis=-1)
 
-  score = lambda _: np.mean(_ < _[:, :1])
+  score = lambda _: np.mean((_[:, 1:] < _[:, :1]).all(axis=1))
   print(score(old_logits))
   print(score(logits))
   print(score(logits1))
@@ -92,12 +94,12 @@ def sparse_bw_exam2():
   if os.path.exists(mean_b_path):
     mean_b = np.load(mean_b_path)
   else:
-    mean_b = base.reshape((1023, 128, 256, 512)).mean(axis=-1)
+    mean_b = base.reshape((NToken, 128, 256, 512)).mean(axis=-1)
     np.save(mean_b_path, mean_b)
-  sum_bw = np.minimum(bare_w, 0).astype(np.float32).reshape((1023, 256, 512)).sum(axis=-1)
+  sum_bw = np.minimum(bare_w, 0).astype(np.float32).reshape((NToken, 256, 512)).sum(axis=-1)
   logits1 = logits + 2 * np.sum(mean_b * sum_bw[:, None, :] * rw[:, None, :], axis=-1)
 
-  score = lambda _: np.mean(_ < _[:, :1])
+  score = lambda _: np.mean((_[:, 1:] < _[:, :1]).all(axis=1))
   print(score(old_logits))
   print(score(logits))
   print(score(logits1))
@@ -107,5 +109,5 @@ def sparse_bw_exam2():
 
 
 # all_expert_exam()
-# sparse_bw_exam()
-sparse_bw_exam2()
+sparse_bw_exam()
+# sparse_bw_exam2()
