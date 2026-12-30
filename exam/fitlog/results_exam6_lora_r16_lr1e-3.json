@@ -1,0 +1,84 @@
+{
+  "args": {
+    "steps_a": 50,
+    "steps_b1": 150,
+    "steps_b2": 150,
+    "loss_tokens": 1024,
+    "lr": 0.003,
+    "lr_scale": 0.03,
+    "kd": 0.5,
+    "hidden_mse": 0.0,
+    "loss_chunk": 1024,
+    "loss_ckpt": 0,
+    "lr39": null,
+    "seq_len": 4096,
+    "eval_every": 25,
+    "seed": 0,
+    "scheme": "A",
+    "nsamples": 199,
+    "init38": null,
+    "init_state": "data/fitlog/exam4/schemeA_best_top1",
+    "select_top1": false,
+    "train_router": false,
+    "lora_r": 16,
+    "lr_router": null,
+    "lr_lora": 0.001,
+    "wd_router": 0.0,
+    "wd_lora": 0.0,
+    "freeze_s": true,
+    "out_root": "data/fitlog/exam6/lora_r16_lr1e-3",
+    "res_file": "exam/fitlog/results_exam6_lora_r16_lr1e-3.json"
+  },
+  "init_scale38": 58.30044381404026,
+  "before": {
+    "top1": 0.5865961199294533,
+    "top10": 0.8728530728530729,
+    "mean": 72.05909645909647,
+    "soft_mean": -1.8725249767303467
+  },
+  "schemes": {
+    "A": {
+      "best": {
+        "top1": 0.5865961199294533,
+        "top10": 0.8728530728530729,
+        "mean": 72.05909645909647,
+        "soft_mean": -1.8725249767303467
+      },
+      "best_phase": [
+        "init",
+        {
+          "top1": 0.5865961199294533,
+          "top10": 0.8728530728530729,
+          "mean": 72.05909645909647,
+          "soft_mean": -1.8725249767303467
+        }
+      ],
+      "history": [
+        {
+          "phase": "phase1",
+          "step": 25,
+          "loss": 1.0131725072860718,
+          "val9": {
+            "top1": 0.5857549857549857,
+            "top10": 0.8729887396554064,
+            "mean": 73.11235924569257,
+            "soft_mean": -1.8740793466567993
+          },
+          "time": 76.2
+        },
+        {
+          "phase": "phase1",
+          "step": 50,
+          "loss": 1.0305042266845703,
+          "val9": {
+            "top1": 0.5862705196038529,
+            "top10": 0.8728259394926061,
+            "mean": 79.91409578076245,
+            "soft_mean": -1.8732452392578125
+          },
+          "time": 114.0
+        }
+      ]
+    }
+  }
+}

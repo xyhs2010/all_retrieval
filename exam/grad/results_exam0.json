@@ -1,0 +1,36 @@
+{
+  "layer": 39,
+  "samples": 8,
+  "tokens": 32760,
+  "k1pct": 1311,
+  "score_dist_sampled": {
+    "mean": -0.0002672378703099455,
+    "std": 0.09004742743813036,
+    "min": -5.928317070007324,
+    "p1": -0.25090141236782076,
+    "p25": -0.018894577864557505,
+    "median": 6.836614829808241e-08,
+    "p75": 0.018914660438895226,
+    "p99": 0.24396773159503915,
+    "max": 3.720817804336548
+  },
+  "top1pct_in_selected_experts_total_frac": 0.07377063990336302,
+  "top1pct_not_in_selected_experts_total_frac": 0.9262293600966369,
+  "top1pct_in_selected_experts_per_token": {
+    "mean": 0.0737706420981875,
+    "std": 0.053950749658167006,
+    "min": 0.0022883296478539705,
+    "p1": 0.01525553036481142,
+    "p25": 0.040427155792713165,
+    "median": 0.05797101557254791,
+    "p75": 0.08695652335882187,
+    "p99": 0.29443174600601196,
+    "max": 0.4546148180961609
+  },
+  "baseline_expert_coverage": 0.03125,
+  "top1pct_score_mean": 0.22457409946218831,
+  "top1pct_neg_grad_in_selected_experts_total_frac": 0.07372048664954843,
+  "top1pct_neg_grad_not_in_selected_experts_total_frac": 0.9262795133504516,
+  "top1pct_neg_grad_mean_score": -0.22474467146093957,
+  "selected_experts_score_mean": 2.1719910733963843e-05
+}

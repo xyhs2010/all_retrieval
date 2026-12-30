@@ -1,0 +1,29 @@
+{
+  "args": {
+    "k": 6,
+    "steps": 0,
+    "loss_tokens": 1024,
+    "lr": 3e-06,
+    "eval_every": 20,
+    "full_every": 100,
+    "seed": 0,
+    "save_dir": "",
+    "train_samples": 32,
+    "eval_samples": 32,
+    "n_samples": 32,
+    "load_dir": "data/softmax/exam7/32x_k6"
+  },
+  "before": {
+    "top1": 0.5386497064579256,
+    "top10": 0.8337206457925636,
+    "mean": 57.57436399217221,
+    "soft_mean": -2.196737289428711,
+    "train_s0": {
+      "top1": 0.58984375,
+      "soft_mean": -1.806488275527954
+    }
+  },
+  "history": [],
+  "best_val_soft": -2.196737289428711,
+  "full_val": null
+}

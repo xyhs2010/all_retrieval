@@ -1,0 +1,22 @@
+{
+  "layer39_q0.75_y0.5_seed0": {
+    "layer": 39,
+    "tokens": 4096,
+    "val_tokens": 512,
+    "select_quantile": 0.75,
+    "y_thresh": 0.5,
+    "valid_neurons": 109226,
+    "selected_min": 0.0,
+    "selected_median": 44.0,
+    "rmse_single": 0.09657265685480557,
+    "rmse_randdir": 0.09681940278680158,
+    "rmse_nobias": 0.372911961511494,
+    "b1_mean": -0.8823829459516703,
+    "b1_std": 0.42099535165478513,
+    "a1_abs_median": 0.9576740982344573,
+    "c2_std": 0.0003125535994333738,
+    "b2_mean": -0.8823265290543679,
+    "b2_std": 0.42120406005689304,
+    "eval_count": 1609504
+  }
+}

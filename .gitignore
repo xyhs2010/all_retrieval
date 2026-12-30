@@ -10,7 +10,7 @@ __pycache__/
 
 /exam/**/*.jpg
 /exam/**/*.npy
-/exam/**/*.json
+# /exam/**/*.json
 /exam/**/*.csv
 /exam/**/*.npz
 

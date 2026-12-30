@@ -152,6 +152,21 @@ out = scale * (scatter(w * up_proj·x, top) @ down_proj) + shared_expert(x)
 - v30+v31（`run_soup_3031`）：`top1≈0.5549, soft≈-2.0648` → 有效
 - v32 从 soup 出发，step1 达到最终最优 `0.55515 / -2.06483`（后续步略回落，best checkpoint 为 step1）
 
+### 公开 benchmark 对照（val9 之外的通用能力评测）
+使用 `exam/fitlog/eval_benchmark.py`（数据在 `data/bench/`，本次下载）对比 Teacher 与最终 `run_v32`（top_pct=0.03）：
+
+| Benchmark | Teacher | run_v32 | 差距 |
+|---|---:|---:|---:|
+| WikiText-103 test PPL（2048 窗口，296,815 tok） | 6.38 | 7.29 | +14.1% PPL（CE 1.854→1.986，+0.132 nat/tok） |
+| LAMBADA（5153 题）last-token top1 | 78.32% | 64.16% | -14.2 pt |
+| LAMBADA last-word 所有 token 均预测对 | 75.72% | 60.73% | -15.0 pt |
+| LAMBADA 目标词 NLL (nat/tok) | 0.956 | 1.792 | +0.836 |
+| PIQA valid（1838 题，2 选 1，sum logp） | 82.75% | 70.78% | -12.0 pt |
+
+- 口径：WikiText-103 raw-v1 test 按 2048 token 无重叠切窗；LAMBADA 用 OpenAI 版 5153 条，teacher-forcing 计算最后一个词各 token 的对数似然；PIQA 用 `Question: {goal}\nAnswer: {sol}` 的累计 logp 选择。
+- 结论：相对 Teacher 的退化比 val9 上 top1 59%→55% 更明显，LAMBADA / PIQA 掉 12~15 pt，WikiText-103 PPL +14%；误差集中在高信息量/难预测 token（LAMBADA NLL 差 0.84 远大于 WikiText 平均 CE 差 0.13）。
+- 结果文件：`exam/fitlog/results_bench_teacher.json`、`results_bench_run_v32_p0.03.json`。
+
 ---
 
 ## 7. 关键结论

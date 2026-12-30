@@ -1,0 +1,84 @@
+{
+  "args": {
+    "steps_a": 50,
+    "steps_b1": 150,
+    "steps_b2": 150,
+    "loss_tokens": 1024,
+    "lr": 0.003,
+    "lr_scale": 0.03,
+    "kd": 0.5,
+    "hidden_mse": 0.0,
+    "loss_chunk": 1024,
+    "loss_ckpt": 0,
+    "lr39": null,
+    "seq_len": 4096,
+    "eval_every": 25,
+    "seed": 0,
+    "scheme": "A",
+    "nsamples": 199,
+    "init38": null,
+    "init_state": "data/fitlog/exam4/schemeA_best_top1",
+    "select_top1": false,
+    "train_router": true,
+    "lora_r": 0,
+    "lr_router": 1e-05,
+    "lr_lora": null,
+    "wd_router": 0.0,
+    "wd_lora": 0.0,
+    "freeze_s": true,
+    "out_root": "data/fitlog/exam5/router_lr1e-5",
+    "res_file": "exam/fitlog/results_exam5_router_lr1e-5.json"
+  },
+  "init_scale38": 58.30044381404026,
+  "before": {
+    "top1": 0.5865961199294533,
+    "top10": 0.8728530728530729,
+    "mean": 72.05909645909647,
+    "soft_mean": -1.8725249767303467
+  },
+  "schemes": {
+    "A": {
+      "best": {
+        "top1": 0.5865961199294533,
+        "top10": 0.8728530728530729,
+        "mean": 72.05909645909647,
+        "soft_mean": -1.8725249767303467
+      },
+      "best_phase": [
+        "init",
+        {
+          "top1": 0.5865961199294533,
+          "top10": 0.8728530728530729,
+          "mean": 72.05909645909647,
+          "soft_mean": -1.8725249767303467
+        }
+      ],
+      "history": [
+        {
+          "phase": "phase1",
+          "step": 25,
+          "loss": 1.0125499963760376,
+          "val9": {
+            "top1": 0.5862705196038529,
+            "top10": 0.8727716727716728,
+            "mean": 73.1076109076109,
+            "soft_mean": -1.8736984729766846
+          },
+          "time": 75.3
+        },
+        {
+          "phase": "phase1",
+          "step": 50,
+          "loss": 1.0302456617355347,
+          "val9": {
+            "top1": 0.5861891195224529,
+            "top10": 0.8726902726902727,
+            "mean": 75.89347442680776,
+            "soft_mean": -1.873169183731079
+          },
+          "time": 111.9
+        }
+      ]
+    }
+  }
+}

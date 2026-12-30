@@ -1,0 +1,106 @@
+{
+  "args": {
+    "steps_a": 50,
+    "steps_b1": 150,
+    "steps_b2": 150,
+    "loss_tokens": 1024,
+    "lr": 0.003,
+    "lr_scale": 0.03,
+    "kd": 0.5,
+    "hidden_mse": 0.0,
+    "loss_chunk": 1024,
+    "loss_ckpt": 0,
+    "lr39": null,
+    "seq_len": 4096,
+    "eval_every": 25,
+    "seed": 0,
+    "scheme": "A",
+    "nsamples": 32,
+    "init38": null,
+    "init_state": "data/fitlog/exam4/init39_exam7_topk03",
+    "select_top1": false,
+    "train_router": true,
+    "lora_r": 16,
+    "lr_router": 1e-05,
+    "lr_lora": 0.001,
+    "wd_router": 0.0,
+    "wd_lora": 0.0,
+    "freeze_s": false,
+    "out_root": "data/fitlog/exam7/l38_pct0.03",
+    "res_file": "exam/fitlog/results_exam7_l38_pct0.03.json",
+    "softmax_topk": true,
+    "top_pct38": 0.03,
+    "top_pct39": 0.03,
+    "train_eval_n": 2
+  },
+  "init_scale38": 130.27384879668017,
+  "before": {
+    "top1": 0.5811965811965812,
+    "top10": 0.8715235381902049,
+    "mean": 202.6362501695835,
+    "soft_mean": -1.9051146507263184
+  },
+  "train_before": {
+    "top1": 0.5844932844932845,
+    "top10": 0.8715506715506716,
+    "mean": 89.67448107448108,
+    "soft_mean": -1.8921715021133423
+  },
+  "schemes": {
+    "A": {
+      "best": {
+        "top1": 0.5818477818477819,
+        "top10": 0.8721747388414055,
+        "mean": 160.52185592185592,
+        "soft_mean": -1.892950415611267
+      },
+      "best_phase": [
+        "phase1",
+        {
+          "top1": 0.5818477818477819,
+          "top10": 0.8721747388414055,
+          "mean": 160.52185592185592,
+          "soft_mean": -1.892950415611267
+        }
+      ],
+      "history": [
+        {
+          "phase": "phase1",
+          "step": 25,
+          "loss": 0.9789418578147888,
+          "val9": {
+            "top1": 0.5818477818477819,
+            "top10": 0.8721747388414055,
+            "mean": 160.52185592185592,
+            "soft_mean": -1.892950415611267
+          },
+          "train": {
+            "top1": 0.5847374847374848,
+            "top10": 0.8703296703296703,
+            "mean": 61.03931623931624,
+            "soft_mean": -1.8882704973220825
+          },
+          "time": 68.8
+        },
+        {
+          "phase": "phase1",
+          "step": 50,
+          "loss": 0.875900387763977,
+          "val9": {
+            "top1": 0.581929181929182,
+            "top10": 0.8721204721204722,
+            "mean": 211.94147334147334,
+            "soft_mean": -1.8998662233352661
+          },
+          "train": {
+            "top1": 0.5932844932844933,
+            "top10": 0.872039072039072,
+            "mean": 54.3053724053724,
+            "soft_mean": -1.8508985042572021
+          },
+          "time": 109.2
+        }
+      ]
+    }
+  }
+}
