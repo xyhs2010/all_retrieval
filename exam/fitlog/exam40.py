@@ -16,6 +16,7 @@ DATA = ROOT / "data"
 MODEL = DATA / "model/Qwen3.5-35B-A3B"
 TOKENS = DATA / "text/tokens455.npy"
 TOKENS738 = DATA / "text/tokens738.npy"
+TOKENS5738 = DATA / "text/tokens5738.npy"
 TOKENS_VAL8 = DATA / "text/tokens_val8.npy"
 PREP = DATA / "fitlog/exam40"
 Z_FILES = [
@@ -27,6 +28,9 @@ Z_FILES = [
 Z_EXTRA283 = DATA / "fitlog/exam40/z_more283.npy"
 if Z_EXTRA283.exists():
     Z_FILES.append((738, Z_EXTRA283))
+Z_EXTRA5000 = DATA / "fitlog/exam40/z_more5000.npy"
+if Z_EXTRA5000.exists():
+    Z_FILES.append((5738, Z_EXTRA5000))
 HIDDEN, INTER, NE, TOPK = 2048, 512, 256, 8
 NK = NE * INTER
 THR = 0.7
@@ -65,9 +69,11 @@ def main():
     ap.add_argument("--loss-tokens", type=int, default=1024)
     ap.add_argument("--loss-chunk", type=int, default=0)
     ap.add_argument("--chunk", type=int, default=512)
+    ap.add_argument("--bf16-down", action=argparse.BooleanOptionalAction, default=True)
     ap.add_argument("--kd", type=float, default=0.5)
     ap.add_argument("--kd-temp", type=float, default=1.0)
     ap.add_argument("--hidden-mse", type=float, default=0.0)
+    ap.add_argument("--hmse-min-ratio", type=float, default=1.0)
     ap.add_argument("--clip", type=float, default=0.0)
     ap.add_argument("--lr-min-ratio", type=float, default=1.0)
     ap.add_argument("--shuffle", action="store_true")
@@ -89,7 +95,8 @@ def main():
     K = max(1, int(round(NK * args.top_pct)))
     R = args.lora_r
 
-    tokens_all = np.load(TOKENS738 if args.nsamples > 455 else TOKENS)[:args.nsamples]
+    tok_path = TOKENS5738 if args.nsamples > 738 else (TOKENS738 if args.nsamples > 455 else TOKENS)
+    tokens_all = np.load(tok_path)[:args.nsamples]
     tokens_val8 = np.load(TOKENS_VAL8)
     train_samples = [s for s in range(args.nsamples) if s != VAL_S]
 
@@ -185,7 +192,11 @@ def main():
         vals, top = torch.topk(logits, K, dim=-1, sorted=False)
         w = torch.softmax(vals, dim=-1)
         up_x = F.linear(xbc, U)
-        coef = torch.zeros_like(logits).scatter_(1, top, w * up_x.gather(1, top).float())
+        sel = w * up_x.gather(1, top).float()
+        if Df.dtype == torch.bfloat16:
+            coef = torch.zeros_like(logits, dtype=torch.bfloat16).scatter_(1, top, sel.to(torch.bfloat16))
+            return (coef @ Df).float() * scale
+        coef = torch.zeros_like(logits).scatter_(1, top, sel)
         return scale * (coef @ Df)
 
     def layer_fn(info, masks):
@@ -205,7 +216,7 @@ def main():
             sh = (layer.mlp.shared_expert(x2d)
                   * torch.sigmoid(layer.mlp.shared_expert_gate(x2d)))
             chunks = []
-            Df = info["D"].float()
+            Df = info["D"] if args.bf16_down else info["D"].float()
             for st in range(0, x2d.shape[0], args.chunk):
                 xbc = x2d[st:st + args.chunk]
                 chunks.append(sparse_chunk(xbc, info, Df, sg, sr, bias, scale, wr, lu, lv))
@@ -369,12 +380,16 @@ def main():
         else:
             loss, ce_loss, kd_loss = token_loss(hs, zt, tgt)
             ce_val, kd_val = float(ce_loss), float(kd_loss)
-        hmse_val = None
+        hmse_val = hmse_w = None
         if args.hidden_mse > 0:
             hsf = hs.float()
             hmse = ((hsf - zt).pow(2).sum(-1) / zt.pow(2).sum(-1).clamp_min(1e-8)).mean()
             hmse_val = float(hmse.item())
-            loss = loss + args.hidden_mse * hmse
+            hmse_w = args.hidden_mse
+            if args.hmse_min_ratio < 1.0:
+                frac = 0.5 * (1 + np.cos(np.pi * step / args.steps))
+                hmse_w *= args.hmse_min_ratio + (1.0 - args.hmse_min_ratio) * frac
+            loss = loss + hmse_w * hmse
             hmse = None
         if zt is not None:
             del zt
@@ -405,10 +420,11 @@ def main():
         if step % args.eval_every == 0 or step == 1 or step == args.steps:
             ev = eval_all()
             row = {"step": step, "loss": float(loss.item()), "ce": ce_val,
-                   "kd": kd_val, "hmse": hmse_val, "time": round(time.time() - t0, 1), **ev}
+                   "kd": kd_val, "hmse": hmse_val, "hw": hmse_w,
+                   "time": round(time.time() - t0, 1), **ev}
             history.append(row)
             print(f"step {step:4d} loss={loss.item():.4f} ce={ce_val:.4f} kd={kd_val:.4f} "
-                  f"hmse={hmse_val} train={ev.get('train')} val9={ev['val9']} "
+                  f"hmse={hmse_val} hw={hmse_w} train={ev.get('train')} val9={ev['val9']} "
                   f"t={time.time()-t0:.1f}s", flush=True)
             score = ev["val9"]["top1"] if args.select_top1 else ev["val9"]["soft_mean"]
             if score > best:
