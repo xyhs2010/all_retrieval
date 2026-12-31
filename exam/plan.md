@@ -8,3 +8,4 @@
 - 用 softmax 直接finetune gate_w ，并祈祷自动学出稀疏性（softmax）
 - 用 grad 来判断哪些神经元值得被激活，由此来寻找更合适的权重匹配策略 (grad)
 - log 距离的优化(fitlog)
+- 对长尾权重的拟合(tail)
