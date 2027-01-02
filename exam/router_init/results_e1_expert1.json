@@ -1,0 +1,88 @@
+{
+  "args": {
+    "mode": "router",
+    "K": "512",
+    "K_eval": "",
+    "K_sched": "const",
+    "init_lam": "0.0",
+    "init_dnorm": "False",
+    "oracle": "False",
+    "mask8": "False",
+    "eval_only": "False",
+    "rank_w": "0.0",
+    "rank_steps": "50",
+    "T": "1.0",
+    "rank": "16",
+    "steps": "300",
+    "lr": "0.001",
+    "lr_router": "1e-05",
+    "warmup": "20",
+    "lr_min_ratio": "0.1",
+    "seq_len": "4096",
+    "chunk": "512",
+    "eval_every": "100",
+    "dev_n": "1000",
+    "seed": "0",
+    "tokens_file": "/root/all_retrieval/data/clean_pilot/tokens_train.npy",
+    "weights_file": "/root/all_retrieval/data/clean_pilot/weights_train.npy",
+    "init_dir": "None",
+    "hs_n": "2000",
+    "test_only": "False",
+    "train_spans": "",
+    "out_dir": "/root/autodl-tmp/data/router_init/e1_expert1",
+    "res_file": "exam/router_init/results_e1_expert1.json"
+  },
+  "history": [
+    {
+      "step": 0,
+      "K": {
+        "512": {
+          "lambada_acc": 0.708,
+          "lambada_nll": 1.6674432754516602,
+          "piqa_acc": 0.727,
+          "val_ce": 2.3730686593634114,
+          "dev_score": 0.7175
+        }
+      }
+    },
+    {
+      "step": 100,
+      "loss": 2.0144906044006348,
+      "K": {
+        "512": {
+          "lambada_acc": 0.712,
+          "lambada_nll": 1.6217519044876099,
+          "piqa_acc": 0.725,
+          "val_ce": 2.337723244581979,
+          "dev_score": 0.7184999999999999
+        }
+      }
+    },
+    {
+      "step": 200,
+      "loss": 3.3791098594665527,
+      "K": {
+        "512": {
+          "lambada_acc": 0.715,
+          "lambada_nll": 1.6011391878128052,
+          "piqa_acc": 0.735,
+          "val_ce": 2.3248198678267498,
+          "dev_score": 0.725
+        }
+      }
+    },
+    {
+      "step": 300,
+      "loss": 1.9829610586166382,
+      "K": {
+        "512": {
+          "lambada_acc": 0.712,
+          "lambada_nll": 1.5895413160324097,
+          "piqa_acc": 0.723,
+          "val_ce": 2.322016069723386,
+          "dev_score": 0.7175
+        }
+      }
+    }
+  ]
+}

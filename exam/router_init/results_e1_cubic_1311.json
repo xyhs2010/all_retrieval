@@ -1,0 +1,87 @@
+{
+  "args": {
+    "mode": "neuron",
+    "K": "1311",
+    "K_eval": "",
+    "K_sched": "cubic",
+    "init_lam": "0.0",
+    "init_dnorm": "False",
+    "oracle": "False",
+    "eval_only": "False",
+    "rank_w": "0.0",
+    "rank_steps": "50",
+    "T": "1.0",
+    "rank": "16",
+    "steps": "300",
+    "lr": "0.0003",
+    "lr_router": "1e-05",
+    "warmup": "20",
+    "lr_min_ratio": "0.1",
+    "seq_len": "4096",
+    "chunk": "512",
+    "eval_every": "100",
+    "dev_n": "1000",
+    "seed": "0",
+    "tokens_file": "/root/all_retrieval/data/clean_pilot/tokens_train.npy",
+    "weights_file": "/root/all_retrieval/data/clean_pilot/weights_train.npy",
+    "init_dir": "None",
+    "hs_n": "2000",
+    "test_only": "False",
+    "train_spans": "",
+    "out_dir": "/root/autodl-tmp/data/router_init/e1_cubic_1311",
+    "res_file": "exam/router_init/results_e1_cubic_1311.json"
+  },
+  "history": [
+    {
+      "step": 0,
+      "K": {
+        "1311": {
+          "lambada_acc": 0.788,
+          "lambada_nll": 0.9599258899688721,
+          "piqa_acc": 0.783,
+          "val_ce": 1.875092694574102,
+          "dev_score": 0.7855000000000001
+        }
+      }
+    },
+    {
+      "step": 100,
+      "loss": 0.9822895526885986,
+      "K": {
+        "1311": {
+          "lambada_acc": 0.796,
+          "lambada_nll": 0.9470037221908569,
+          "piqa_acc": 0.785,
+          "val_ce": 1.8403914794036145,
+          "dev_score": 0.7905
+        }
+      }
+    },
+    {
+      "step": 200,
+      "loss": 2.7513880729675293,
+      "K": {
+        "1311": {
+          "lambada_acc": 0.798,
+          "lambada_nll": 0.9688287973403931,
+          "piqa_acc": 0.782,
+          "val_ce": 1.829131164893375,
+          "dev_score": 0.79
+        }
+      }
+    },
+    {
+      "step": 300,
+      "loss": 1.6071670055389404,
+      "K": {
+        "1311": {
+          "lambada_acc": 0.802,
+          "lambada_nll": 0.9758076667785645,
+          "piqa_acc": 0.785,
+          "val_ce": 1.8254258517374,
+          "dev_score": 0.7935000000000001
+        }
+      }
+    }
+  ]
+}

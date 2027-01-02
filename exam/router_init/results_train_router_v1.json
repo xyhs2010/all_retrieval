@@ -1,0 +1,57 @@
+{
+  "args": {
+    "mode": "router",
+    "K": "4096",
+    "T": "1.0",
+    "rank": "16",
+    "steps": "300",
+    "lr": "0.001",
+    "lr_router": "1e-05",
+    "warmup": "20",
+    "lr_min_ratio": "0.1",
+    "seq_len": "4096",
+    "chunk": "512",
+    "eval_every": "100",
+    "dev_n": "1000",
+    "seed": "0",
+    "out_dir": "/root/autodl-tmp/data/router_init/router_v1",
+    "res_file": "exam/router_init/results_train_router_v1.json"
+  },
+  "history": [
+    {
+      "step": 0,
+      "lambada_acc": 0.823,
+      "lambada_nll": 0.8273059129714966,
+      "piqa_acc": 0.804,
+      "val_ce": 1.7594106762036195,
+      "dev_score": 0.8135
+    },
+    {
+      "step": 100,
+      "loss": 0.5774328708648682,
+      "lambada_acc": 0.826,
+      "lambada_nll": 0.8255862593650818,
+      "piqa_acc": 0.802,
+      "val_ce": 1.7224642698921866,
+      "dev_score": 0.8140000000000001
+    },
+    {
+      "step": 200,
+      "loss": 2.5999035835266113,
+      "lambada_acc": 0.827,
+      "lambada_nll": 0.8287122249603271,
+      "piqa_acc": 0.808,
+      "val_ce": 1.7111589701137435,
+      "dev_score": 0.8175
+    },
+    {
+      "step": 300,
+      "loss": 1.579936146736145,
+      "lambada_acc": 0.819,
+      "lambada_nll": 0.8303408622741699,
+      "piqa_acc": 0.807,
+      "val_ce": 1.7060764672676423,
+      "dev_score": 0.813
+    }
+  ]
+}

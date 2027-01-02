@@ -1,0 +1,102 @@
+{
+  "args": {
+    "mode": "neuron",
+    "K": "655",
+    "K_eval": "",
+    "K_sched": "cubic",
+    "init_lam": "0.1",
+    "init_dnorm": "True",
+    "oracle": "False",
+    "mask8": "False",
+    "eval_only": "False",
+    "rank_w": "0.0",
+    "rank_steps": "50",
+    "recon_w": "0.0",
+    "T": "1.0",
+    "rank": "16",
+    "steps": "600",
+    "lr": "0.0003",
+    "lr_router": "1e-05",
+    "warmup": "20",
+    "lr_min_ratio": "0.1",
+    "seq_len": "4096",
+    "chunk": "512",
+    "eval_every": "100",
+    "dev_n": "1000",
+    "seed": "0",
+    "tokens_file": "/root/all_retrieval/data/clean_pilot/tokens_train.npy",
+    "weights_file": "/root/all_retrieval/data/clean_pilot/weights_train.npy",
+    "init_dir": "None",
+    "hs_n": "2000",
+    "test_only": "False",
+    "train_spans": "",
+    "out_dir": "/root/autodl-tmp/data/router_init/e1_cubic_655",
+    "res_file": "exam/router_init/results_e1_cubic_655.json"
+  },
+  "history": [
+    {
+      "step": 0,
+      "K": {
+        "655": {
+          "lambada_acc": 0.762,
+          "lambada_nll": 1.0579736232757568,
+          "piqa_acc": 0.792,
+          "val_ce": 1.9144912792005477,
+          "dev_score": 0.777
+        }
+      }
+    },
+    {
+      "step": 100,
+      "loss": 0.7126739621162415,
+      "K": {
+        "655": {
+          "lambada_acc": 0.771,
+          "lambada_nll": 1.038818120956421,
+          "piqa_acc": 0.79,
+          "val_ce": 1.8995741765892498,
+          "dev_score": 0.7805
+        }
+      }
+    },
+    {
+      "step": 200,
+      "loss": 2.7203011512756348,
+      "K": {
+        "655": {
+          "lambada_acc": 0.77,
+          "lambada_nll": 1.0398708581924438,
+          "piqa_acc": 0.781,
+          "val_ce": 1.9011699982967913,
+          "dev_score": 0.7755000000000001
+        }
+      }
+    },
+    {
+      "step": 300,
+      "loss": 1.6566659212112427,
+      "K": {
+        "655": {
+          "lambada_acc": 0.772,
+          "lambada_nll": 1.0539449453353882,
+          "piqa_acc": 0.782,
+          "val_ce": 1.9138696740617707,
+          "dev_score": 0.777
+        }
+      }
+    },
+    {
+      "step": 400,
+      "loss": 2.2166144847869873,
+      "K": {
+        "655": {
+          "lambada_acc": 0.772,
+          "lambada_nll": 1.0870208740234375,
+          "piqa_acc": 0.773,
+          "val_ce": 1.928454549359202,
+          "dev_score": 0.7725
+        }
+      }
+    }
+  ]
+}

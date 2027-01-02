@@ -1,0 +1,70 @@
+{
+  "args": {
+    "mode": "router",
+    "K": "4096",
+    "K_eval": "",
+    "K_sched": "const",
+    "init_lam": "0.0",
+    "init_dnorm": "False",
+    "oracle": "False",
+    "mask8": "False",
+    "eval_only": "True",
+    "act_grid": "1:0.32,1:0.16",
+    "beta_max": "100.0",
+    "anneal": "300",
+    "l1": "0.0",
+    "lora_ffn": "0",
+    "lora_exp": "0",
+    "comp": "0",
+    "kd": "0.0",
+    "lr_lora": "0.0003",
+    "keep_train": "1.0",
+    "keep_by": "absc",
+    "keep_mode": "thresh",
+    "cand_mult": "2.0",
+    "keep_eval": "1,0.32,0.16",
+    "keep_sel": "0.16",
+    "act_stats": "False",
+    "rank_w": "0.0",
+    "rank_steps": "50",
+    "recon_w": "0.0",
+    "T": "1.0",
+    "rank": "16",
+    "steps": "300",
+    "lr": "0.001",
+    "lr_router": "1e-05",
+    "warmup": "20",
+    "lr_min_ratio": "0.1",
+    "seq_len": "4096",
+    "chunk": "512",
+    "eval_every": "100",
+    "dev_n": "1000",
+    "seed": "0",
+    "tokens_file": "/root/all_retrieval/data/clean_pilot/tokens_train.npy",
+    "weights_file": "/root/all_retrieval/data/clean_pilot/weights_train.npy",
+    "init_dir": "None",
+    "hs_n": "2000",
+    "test_only": "False",
+    "train_spans": "",
+    "out_dir": "/root/all_retrieval/data/router_init/exam1_run",
+    "res_file": "exam/router_init/results_keepdiag_absc_thr.json"
+  },
+  "1:0.32": {
+    "4096": {
+      "lambada_acc": 0.816,
+      "lambada_nll": 0.8300351500511169,
+      "piqa_acc": 0.801,
+      "val_ce": 1.7658629797876002,
+      "dev_score": 0.8085
+    }
+  },
+  "1:0.16": {
+    "4096": {
+      "lambada_acc": 0.806,
+      "lambada_nll": 0.8734204769134521,
+      "piqa_acc": 0.803,
+      "val_ce": 1.7667496417322228,
+      "dev_score": 0.8045
+    }
+  }
+}

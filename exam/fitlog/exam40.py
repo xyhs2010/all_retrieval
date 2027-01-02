@@ -38,8 +38,12 @@ VAL_S = 7
 T_FULL, N_POS = 4096, 4095
 
 
-def z_sample(s, idx_np, seq_len):
+def z_sample(s, idx_np, seq_len, z_file=None):
     """Return normal final hidden rows idx_np (<seq_len) for sample s."""
+    if z_file is not None:
+        arr = np.load(z_file, mmap_mode="r")
+        return torch.from_numpy(np.array(arr[s][idx_np], dtype=np.float32)).to(
+            "cuda", torch.bfloat16)
     prev = 0
     for hi, path in Z_FILES:
         if s < hi:
@@ -54,6 +58,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--start-layer", type=int, default=0)
     ap.add_argument("--nsamples", type=int, default=455)
+    ap.add_argument("--tokens-file", type=Path, default=None)
+    ap.add_argument("--z-file", type=Path, default=None)
+    ap.add_argument("--val-file", type=Path, default=None)
+    ap.add_argument("--weights-file", type=Path, default=None)
+    ap.add_argument("--val-weights-file", type=Path, default=None)
     ap.add_argument("--seq-len", type=int, default=4096)
     ap.add_argument("--steps", type=int, default=300)
     ap.add_argument("--lr", type=float, default=3e-3)
@@ -95,10 +104,18 @@ def main():
     K = max(1, int(round(NK * args.top_pct)))
     R = args.lora_r
 
-    tok_path = TOKENS5738 if args.nsamples > 738 else (TOKENS738 if args.nsamples > 455 else TOKENS)
+    if args.tokens_file is not None:
+        tok_path = args.tokens_file
+    else:
+        tok_path = TOKENS5738 if args.nsamples > 738 else (TOKENS738 if args.nsamples > 455 else TOKENS)
     tokens_all = np.load(tok_path)[:args.nsamples]
+    weights_all = np.load(args.weights_file, mmap_mode="r") if args.weights_file is not None else None
     tokens_val8 = np.load(TOKENS_VAL8)
-    train_samples = [s for s in range(args.nsamples) if s != VAL_S]
+    val_tokens = np.load(args.val_file) if args.val_file is not None else None
+    val_weights = (np.load(args.val_weights_file, mmap_mode="r")
+                   if args.val_weights_file is not None else None)
+    train_samples = (list(range(args.nsamples)) if args.val_file is not None
+                     else [s for s in range(args.nsamples) if s != VAL_S])
 
     model = Qwen3_5MoeForConditionalGeneration.from_pretrained(
         str(MODEL), dtype=torch.bfloat16, low_cpu_mem_usage=True, use_kernels=False)
@@ -249,7 +266,7 @@ def main():
             return lm.embed_tokens(ids)
         return torch.from_numpy(np.array(arr)).to("cuda", torch.bfloat16).unsqueeze(0)
 
-    def eval_tokens(tok_arr, idxs, masks, h_arr=None):
+    def eval_tokens(tok_arr, idxs, masks, h_arr=None, w_arr=None):
         ranks, soft = [], []
         with torch.no_grad():
             for j in idxs:
@@ -261,6 +278,7 @@ def main():
                     h = lm.embed_tokens(ids)
                 h = forward_hidden(h, masks, False).squeeze(0)[:N_POS]
                 tgt = torch.from_numpy(tok_arr[j, 1:N_POS + 1].astype(np.int64)).cuda()
+                wj = w_arr[j, 1:N_POS + 1] if w_arr is not None else None
                 for st in range(0, N_POS, 512):
                     en = min(st + 512, N_POS)
                     hb = h[st:en].to(torch.bfloat16)
@@ -269,14 +287,27 @@ def main():
                     lg = F.linear(hn, lm_head).float()
                     t = tgt[st:en]
                     tl = lg.gather(1, t[:, None])
-                    ranks.append((lg > tl).sum(1).cpu())
-                    soft.append((tl.squeeze(1) - torch.logsumexp(lg, -1)).cpu())
+                    rk_c = (lg > tl).sum(1).cpu()
+                    sf_c = (tl.squeeze(1) - torch.logsumexp(lg, -1)).cpu()
+                    if wj is not None:
+                        keep = torch.from_numpy(np.asarray(wj[st:en]) > 0)
+                        rk_c = rk_c[keep]
+                        sf_c = sf_c[keep]
+                    ranks.append(rk_c)
+                    soft.append(sf_c)
         rk = torch.cat(ranks).numpy()
         ss = torch.cat(soft).numpy()
         return {"top1": float((rk < 1).mean()), "top10": float((rk < 10).mean()),
                 "mean": float(rk.mean()), "soft_mean": float(ss.mean())}
 
     def eval_all():
+        if val_tokens is not None:
+            e = eval_tokens(val_tokens, list(range(len(val_tokens))), ev_masks, None, val_weights)
+            res = {"val": e, "val9": e}
+            if args.train_eval_n > 0:
+                res["train"] = eval_tokens(tokens_all, train_samples[:args.train_eval_n], ev_masks,
+                                           None, weights_all)
+            return res
         with torch.no_grad():
             s7 = eval_tokens(tokens_all, [VAL_S], ev_masks,
                              h_in_main if h_in_main is not None else None)
@@ -314,19 +345,25 @@ def main():
             cap = {k: state[l][k].detach().cpu() for k in ("sg", "sr", "bias", "scale", "wr", "lu", "lv")}
             torch.save(cap, args.out_root / f"layer_{l:02d}.pt")
 
-    def token_loss(hc, zc, tc):
+    def token_loss(hc, zc, tc, wc=None):
         hb = hc.to(torch.bfloat16)
         hf = hb.float()
         hn = (hf * torch.rsqrt(hf.pow(2).mean(-1, keepdim=True) + 1e-6) * gamma).to(torch.bfloat16)
         lg = F.linear(hn, lm_head).float()
-        ce = F.cross_entropy(lg, tc)
+        ce_vec = F.cross_entropy(lg, tc, reduction="none")
+        if wc is not None:
+            wsum = wc.sum().clamp_min(1e-8)
+            ce = (ce_vec * wc).sum() / wsum
+        else:
+            ce = ce_vec.mean()
         if args.kd > 0:
             with torch.no_grad():
                 ztn = (zc * torch.rsqrt(zc.pow(2).mean(-1, keepdim=True) + 1e-6) * gamma).to(torch.bfloat16)
                 teacher = F.linear(ztn, lm_head).float()
             T = args.kd_temp
-            kd = F.kl_div(F.log_softmax(lg / T, dim=-1), F.softmax(teacher / T, dim=-1),
-                          reduction="batchmean") * (T * T)
+            kd_vec = F.kl_div(F.log_softmax(lg / T, dim=-1), F.softmax(teacher / T, dim=-1),
+                              reduction="none").sum(-1) * (T * T)
+            kd = (kd_vec * wc).sum() / wsum if wc is not None else kd_vec.mean()
             out = (1.0 - args.kd) * ce + args.kd * kd
             return out, ce.detach(), kd.detach()
         return ce, ce.detach(), ce.detach() * 0
@@ -360,30 +397,40 @@ def main():
         sel_t = torch.from_numpy(sel).cuda()
         hs = h[sel_t]
         tgt = torch.from_numpy(tokens_all[s, sel + 1].astype(np.int64)).cuda()
-        zt = z_sample(s, sel, LTR).float() if (args.kd > 0 or args.hidden_mse > 0) else None
+        if weights_all is not None:
+            wt_all = torch.from_numpy(
+                np.asarray(weights_all[s, sel + 1], dtype=np.float32)).cuda()
+        else:
+            wt_all = torch.ones(len(sel), device="cuda", dtype=torch.float32)
+        zt = z_sample(s, sel, LTR, args.z_file).float() if (args.kd > 0 or args.hidden_mse > 0) else None
         if args.loss_chunk > 0:
             loss = torch.zeros((), device="cuda")
             ce_val = kd_val = 0.0
             total = len(sel)
+            wt_sum = wt_all.sum().clamp_min(1e-8)
             for cs in range(0, total, args.loss_chunk):
                 en = min(cs + args.loss_chunk, total)
-                w = (en - cs) / total
+                wc = wt_all[cs:en]
+                w = float(wc.sum().detach()) / float(wt_sum)
+                if w == 0.0:
+                    continue
                 zc = zt[cs:en] if zt is not None else None
                 if torch.is_grad_enabled():
-                    out_c, ce_c, kd_c = checkpoint(token_loss, hs[cs:en], zc, tgt[cs:en],
+                    out_c, ce_c, kd_c = checkpoint(token_loss, hs[cs:en], zc, tgt[cs:en], wc,
                                                    use_reentrant=True)
                 else:
-                    out_c, ce_c, kd_c = token_loss(hs[cs:en], zc, tgt[cs:en])
+                    out_c, ce_c, kd_c = token_loss(hs[cs:en], zc, tgt[cs:en], wc)
                 loss = loss + out_c * w
                 ce_val += float(ce_c.detach()) * w
                 kd_val += float(kd_c.detach()) * w
         else:
-            loss, ce_loss, kd_loss = token_loss(hs, zt, tgt)
+            loss, ce_loss, kd_loss = token_loss(hs, zt, tgt, wt_all)
             ce_val, kd_val = float(ce_loss), float(kd_loss)
         hmse_val = hmse_w = None
         if args.hidden_mse > 0:
             hsf = hs.float()
-            hmse = ((hsf - zt).pow(2).sum(-1) / zt.pow(2).sum(-1).clamp_min(1e-8)).mean()
+            hv = ((hsf - zt).pow(2).sum(-1) / zt.pow(2).sum(-1).clamp_min(1e-8))
+            hmse = (hv * wt_all).sum() / wt_all.sum().clamp_min(1e-8)
             hmse_val = float(hmse.item())
             hmse_w = args.hidden_mse
             if args.hmse_min_ratio < 1.0:

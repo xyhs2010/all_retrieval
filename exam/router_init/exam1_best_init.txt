@@ -1,0 +1,1 @@
+--init-lam 0.1 --init-dnorm 

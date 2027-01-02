@@ -1,0 +1,58 @@
+{
+  "args": {
+    "mode": "neuron",
+    "K": "1536",
+    "K_eval": "1311,655",
+    "K_sched": "const",
+    "init_lam": "0.1",
+    "init_dnorm": "True",
+    "oracle": "False",
+    "mask8": "False",
+    "eval_only": "True",
+    "rank_w": "0.0",
+    "rank_steps": "50",
+    "T": "1.0",
+    "rank": "16",
+    "steps": "300",
+    "lr": "0.001",
+    "lr_router": "1e-05",
+    "warmup": "20",
+    "lr_min_ratio": "0.1",
+    "seq_len": "4096",
+    "chunk": "512",
+    "eval_every": "100",
+    "dev_n": "1000",
+    "seed": "0",
+    "tokens_file": "/root/all_retrieval/data/clean_pilot/tokens_train.npy",
+    "weights_file": "/root/all_retrieval/data/clean_pilot/weights_train.npy",
+    "init_dir": "None",
+    "hs_n": "2000",
+    "test_only": "False",
+    "train_spans": "",
+    "out_dir": "/root/autodl-tmp/data/router_init/e1_sweep_lam0.1d",
+    "res_file": "exam/router_init/results_e1_sweep_lam0.1d.json"
+  },
+  "eval": {
+    "1536": {
+      "lambada_acc": 0.798,
+      "lambada_nll": 0.9190487265586853,
+      "piqa_acc": 0.806,
+      "val_ce": 1.7678788185485201,
+      "dev_score": 0.802
+    },
+    "1311": {
+      "lambada_acc": 0.792,
+      "lambada_nll": 0.9422228336334229,
+      "piqa_acc": 0.803,
+      "val_ce": 1.7990676709003761,
+      "dev_score": 0.7975000000000001
+    },
+    "655": {
+      "lambada_acc": 0.762,
+      "lambada_nll": 1.0579736232757568,
+      "piqa_acc": 0.792,
+      "val_ce": 1.9144912792005477,
+      "dev_score": 0.777
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "args": {
+    "mode": "neuron",
+    "K": "1311",
+    "K_eval": "",
+    "K_sched": "const",
+    "init_lam": "0.1",
+    "init_dnorm": "True",
+    "oracle": "False",
+    "mask8": "False",
+    "eval_only": "False",
+    "rank_w": "1.0",
+    "rank_steps": "100",
+    "recon_w": "0.0",
+    "T": "1.0",
+    "rank": "16",
+    "steps": "300",
+    "lr": "0.001",
+    "lr_router": "1e-05",
+    "warmup": "20",
+    "lr_min_ratio": "0.1",
+    "seq_len": "4096",
+    "chunk": "512",
+    "eval_every": "100",
+    "dev_n": "1000",
+    "seed": "0",
+    "tokens_file": "/root/all_retrieval/data/clean_pilot/tokens_train.npy",
+    "weights_file": "/root/all_retrieval/data/clean_pilot/weights_train.npy",
+    "init_dir": "None",
+    "hs_n": "2000",
+    "test_only": "False",
+    "train_spans": "",
+    "out_dir": "/root/autodl-tmp/data/router_init/e1_rank_1311",
+    "res_file": "exam/router_init/results_e1_rank_1311.json"
+  },
+  "history": [
+    {
+      "step": 0,
+      "K": {
+        "1311": {
+          "lambada_acc": 0.792,
+          "lambada_nll": 0.9422228336334229,
+          "piqa_acc": 0.803,
+          "val_ce": 1.7990676709003761,
+          "dev_score": 0.7975000000000001
+        }
+      }
+    }
+  ]
+}

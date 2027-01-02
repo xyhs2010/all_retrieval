@@ -1,0 +1,75 @@
+{
+  "args": {
+    "mode": "neuron",
+    "K": "1311",
+    "K_eval": "",
+    "K_sched": "const",
+    "init_lam": "0.0",
+    "init_dnorm": "False",
+    "oracle": "False",
+    "mask8": "False",
+    "eval_only": "False",
+    "rank_w": "0.0",
+    "rank_steps": "50",
+    "T": "1.0",
+    "rank": "16",
+    "steps": "300",
+    "lr": "0.0003",
+    "lr_router": "1e-05",
+    "warmup": "20",
+    "lr_min_ratio": "0.1",
+    "seq_len": "4096",
+    "chunk": "512",
+    "eval_every": "100",
+    "dev_n": "1000",
+    "seed": "0",
+    "tokens_file": "/root/all_retrieval/data/clean_pilot/tokens_train.npy",
+    "weights_file": "/root/all_retrieval/data/clean_pilot/weights_train.npy",
+    "init_dir": "/root/autodl-tmp/data/router_init/neuron_lr3e-4/step300",
+    "hs_n": "2000",
+    "test_only": "False",
+    "train_spans": "",
+    "out_dir": "/root/autodl-tmp/data/router_init/e1_ck_1311",
+    "res_file": "exam/router_init/results_e1_ck_1311.json"
+  },
+  "history": [
+    {
+      "step": 0,
+      "K": {
+        "1311": {
+          "lambada_acc": 0.799,
+          "lambada_nll": 0.943797767162323,
+          "piqa_acc": 0.789,
+          "val_ce": 1.8599570861201409,
+          "dev_score": 0.794
+        }
+      }
+    },
+    {
+      "step": 100,
+      "loss": 1.1074713468551636,
+      "K": {
+        "1311": {
+          "lambada_acc": 0.787,
+          "lambada_nll": 0.9807536005973816,
+          "piqa_acc": 0.775,
+          "val_ce": 1.9189290405527457,
+          "dev_score": 0.781
+        }
+      }
+    },
+    {
+      "step": 200,
+      "loss": 2.9247491359710693,
+      "K": {
+        "1311": {
+          "lambada_acc": 0.781,
+          "lambada_nll": 1.1293792724609375,
+          "piqa_acc": 0.779,
+          "val_ce": 2.0088519359638966,
+          "dev_score": 0.78
+        }
+      }
+    }
+  ]
+}

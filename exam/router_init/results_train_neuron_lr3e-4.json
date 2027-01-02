@@ -1,0 +1,58 @@
+{
+  "args": {
+    "mode": "neuron",
+    "K": "4096",
+    "T": "1.0",
+    "rank": "16",
+    "steps": "300",
+    "lr": "0.0003",
+    "lr_router": "1e-05",
+    "warmup": "20",
+    "lr_min_ratio": "0.1",
+    "seq_len": "4096",
+    "chunk": "512",
+    "eval_every": "100",
+    "dev_n": "1000",
+    "seed": "0",
+    "train_spans": "",
+    "out_dir": "/root/autodl-tmp/data/router_init/neuron_lr3e-4",
+    "res_file": "exam/router_init/results_train_neuron_lr3e-4.json"
+  },
+  "history": [
+    {
+      "step": 0,
+      "lambada_acc": 0.823,
+      "lambada_nll": 0.8273059129714966,
+      "piqa_acc": 0.804,
+      "val_ce": 1.7594106762036195,
+      "dev_score": 0.8135
+    },
+    {
+      "step": 100,
+      "loss": 0.5525919795036316,
+      "lambada_acc": 0.82,
+      "lambada_nll": 0.82733154296875,
+      "piqa_acc": 0.807,
+      "val_ce": 1.683732939356618,
+      "dev_score": 0.8135
+    },
+    {
+      "step": 200,
+      "loss": 2.585041046142578,
+      "lambada_acc": 0.821,
+      "lambada_nll": 0.8326776623725891,
+      "piqa_acc": 0.81,
+      "val_ce": 1.6764970476986003,
+      "dev_score": 0.8155
+    },
+    {
+      "step": 300,
+      "loss": 1.5021796226501465,
+      "lambada_acc": 0.822,
+      "lambada_nll": 0.8352537155151367,
+      "piqa_acc": 0.815,
+      "val_ce": 1.6742931000080905,
+      "dev_score": 0.8185
+    }
+  ]
+}

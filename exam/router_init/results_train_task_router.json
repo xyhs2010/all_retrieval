@@ -1,0 +1,62 @@
+{
+  "args": {
+    "mode": "router",
+    "K": "4096",
+    "T": "1.0",
+    "rank": "16",
+    "steps": "300",
+    "lr": "0.001",
+    "lr_router": "1e-05",
+    "warmup": "20",
+    "lr_min_ratio": "0.1",
+    "seq_len": "4096",
+    "chunk": "512",
+    "eval_every": "100",
+    "dev_n": "1000",
+    "seed": "0",
+    "tokens_file": "/root/autodl-tmp/data/router_init/task/tokens_train.npy",
+    "weights_file": "/root/autodl-tmp/data/router_init/task/weights_train.npy",
+    "init_dir": "None",
+    "test_only": "False",
+    "train_spans": "",
+    "out_dir": "/root/autodl-tmp/data/router_init/task_router",
+    "res_file": "exam/router_init/results_train_task_router.json"
+  },
+  "history": [
+    {
+      "step": 0,
+      "lambada_acc": 0.823,
+      "lambada_nll": 0.8273059129714966,
+      "piqa_acc": 0.804,
+      "val_ce": 1.7594106762036195,
+      "dev_score": 0.8135
+    },
+    {
+      "step": 100,
+      "loss": 2.03037166595459,
+      "lambada_acc": 0.818,
+      "lambada_nll": 0.8344839811325073,
+      "piqa_acc": 0.807,
+      "val_ce": 1.7412500627447824,
+      "dev_score": 0.8125
+    },
+    {
+      "step": 200,
+      "loss": 1.9367927312850952,
+      "lambada_acc": 0.82,
+      "lambada_nll": 0.8361751437187195,
+      "piqa_acc": 0.811,
+      "val_ce": 1.7383515249500596,
+      "dev_score": 0.8155
+    },
+    {
+      "step": 300,
+      "loss": 1.875364899635315,
+      "lambada_acc": 0.816,
+      "lambada_nll": 0.8340519070625305,
+      "piqa_acc": 0.81,
+      "val_ce": 1.7364777314898596,
+      "dev_score": 0.813
+    }
+  ]
+}

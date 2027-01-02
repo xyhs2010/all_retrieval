@@ -1,0 +1,23 @@
+{
+  "teacher": false,
+  "top_pct": 0.03,
+  "init_dir": "data/fitlog/exam40/run_clean_v1",
+  "wikitext": {
+    "ce": 2.0031797885894775,
+    "ppl": 7.412589130404872,
+    "n_tok": 296815,
+    "time": 139.2
+  },
+  "lambada": {
+    "word_tok_acc": 0.6187583749187402,
+    "last_tok_acc": 0.6528235979041335,
+    "nll": 1.725488305091858,
+    "n": 5153,
+    "time": 201.6
+  },
+  "piqa": {
+    "acc": 0.720892274211099,
+    "n": 1838,
+    "time": 71.2
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "args": {
+    "mode": "router",
+    "K": "1536",
+    "K_eval": "",
+    "K_sched": "const",
+    "init_lam": "0.0",
+    "oracle": "False",
+    "eval_only": "False",
+    "rank_w": "0.0",
+    "rank_steps": "50",
+    "T": "1.0",
+    "rank": "16",
+    "steps": "300",
+    "lr": "0.001",
+    "lr_router": "1e-05",
+    "warmup": "20",
+    "lr_min_ratio": "0.1",
+    "seq_len": "4096",
+    "chunk": "512",
+    "eval_every": "100",
+    "dev_n": "1000",
+    "seed": "0",
+    "tokens_file": "/root/all_retrieval/data/clean_pilot/tokens_train.npy",
+    "weights_file": "/root/all_retrieval/data/clean_pilot/weights_train.npy",
+    "init_dir": "None",
+    "hs_n": "2000",
+    "test_only": "False",
+    "train_spans": "",
+    "out_dir": "/root/autodl-tmp/data/router_init/e1_expert3",
+    "res_file": "exam/router_init/results_e1_expert3.json"
+  },
+  "history": [
+    {
+      "step": 0,
+      "K": {
+        "1536": {
+          "lambada_acc": 0.805,
+          "lambada_nll": 0.9154297709465027,
+          "piqa_acc": 0.802,
+          "val_ce": 1.8280413486461284,
+          "dev_score": 0.8035000000000001
+        }
+      }
+    },
+    {
+      "step": 100,
+      "loss": 1.0110836029052734,
+      "K": {
+        "1536": {
+          "lambada_acc": 0.797,
+          "lambada_nll": 0.9112011790275574,
+          "piqa_acc": 0.798,
+          "val_ce": 1.8078905019629048,
+          "dev_score": 0.7975000000000001
+        }
+      }
+    },
+    {
+      "step": 200,
+      "loss": 2.7213335037231445,
+      "K": {
+        "1536": {
+          "lambada_acc": 0.809,
+          "lambada_nll": 0.910387396812439,
+          "piqa_acc": 0.8,
+          "val_ce": 1.804789116737596,
+          "dev_score": 0.8045
+        }
+      }
+    },
+    {
+      "step": 300,
+      "loss": 1.662958025932312,
+      "K": {
+        "1536": {
+          "lambada_acc": 0.802,
+          "lambada_nll": 0.9094429016113281,
+          "piqa_acc": 0.804,
+          "val_ce": 1.805298749930913,
+          "dev_score": 0.803
+        }
+      }
+    }
+  ]
+}
